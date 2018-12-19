@@ -1,3 +1,7 @@
 # Welcome to the scripts wiki!
 
 This page gives instructions on some useful linux commands, some python programs and installation of various packages
+
+* [Octomap building](https://github.com/shyamashi/Utilities/wiki/Octomap-building-in-ROS)
+* [MoveIt](https://github.com/shyamashi/Utilities/wiki/MoveIt-Installation)
+* [Useful commands](https://github.com/shyamashi/Utilities/wiki/_new)
