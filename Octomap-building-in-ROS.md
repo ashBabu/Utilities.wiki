@@ -20,5 +20,5 @@ The procedures for building an octmap for visualization in Rviz are follows:
 1. Close all the above
 2. ``` roscore```  
 3. ``` rosrun rviz rviz ```
-4. ``` roslaunch octomap_server octomap_server_node map_name.bt ```
+4. ``` rosrun octomap_server octomap_server_node map_name.bt ```
 5. Add MarkerArray in Rviz and select the topic as '/occupied_cells_vis_array'. Set the same frame_id as it was recorded in the Global option --> Fixed frame in Rviz. There might be a chance that the octomap wont show up. Then write frame id as map which should solve the problem
