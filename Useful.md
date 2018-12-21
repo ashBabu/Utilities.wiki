@@ -52,4 +52,5 @@ to close type 'exit' or press ctrl+D
 ### To have meld compare on right click menu
 
 ```sudo apt-get install nautilus-compare```
+``` nautilus -q ```
 
