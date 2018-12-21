@@ -54,3 +54,11 @@ to close type 'exit' or press ctrl+D
 ```sudo apt-get install nautilus-compare```
 ``` nautilus -q ```
 
+### Some useful rqt functionalities for debugging
+
+``` rosrun rqt_tf_tfree rqt_tf_tfree ```  # to see the tf_tree
+
+``` rosrun rqt_graph rqt_graph ```  # to see the nodes publishing and subscribing to topics
+
+``` rosrun rqt_logger_level rqt_logger_level``` # to debug nodes
+
