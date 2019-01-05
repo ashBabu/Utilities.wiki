@@ -49,6 +49,19 @@ to close type 'exit' or press ctrl+D
 
 (size could be  qcif 176x144, cif 352x288, 4cif 704x576, 16cif i408x1152, qqvga 160x120, qvga 320x240, vga 640x480, svga 800x600, xga 1024x768, uxga 1600x1200, qxga 2048x1536, sxga 1280x1024, qsxga 2560x2048, hsxga   5120x4096, wvga 852x480, wxga 1366x768, wsxga 1600x1024, wuxga 1920x1200, woxga 2560x1600, wqsxga   3200x2048, wquxga 3840x2400 )
 
+
+### To crop in time of videos
+```ffmpeg -i source.mp4 -ss 00:00:00 -t 00:00:00 -vcodec copy -acodec copy splice.wmv```
+
+This will take source.mp4 and, using the same audio and video codecs and not degrading quality, take **-t** time after **-ss** start time and output as splice.wmv. Also, in some distributions, **ffmpeg **has been replaced with **avconv**. To run this install 
+
+```sudo apt-get install libav-tools ```
+
+Example:
+
+```avconv -i originalFile.wmv -ss 00:00:00 -t 00:00:10 -vcodec copy -acodec copy croppedFile.mp4```
+
+
 ### To have meld compare on right click menu
 
 ```sudo apt-get install nautilus-compare```
