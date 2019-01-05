@@ -53,7 +53,7 @@ to close type 'exit' or press ctrl+D
 ### To crop in time of videos
 ```ffmpeg -i source.mp4 -ss 00:00:00 -t 00:00:00 -vcodec copy -acodec copy splice.wmv```
 
-This will take source.mp4 and, using the same audio and video codecs and not degrading quality, take **-t** time after **-ss** start time and output as splice.wmv. Also, in some distributions, **ffmpeg **has been replaced with **avconv**. To run this install 
+This will take source.mp4 and, using the same audio and video codecs and not degrading quality, take **-t** time after **-ss** start time and output as splice.wmv. Also, in some distributions, **ffmpeg** has been replaced with **avconv**. To run this install 
 
 ```sudo apt-get install libav-tools ```
 
@@ -61,10 +61,13 @@ Example:
 
 ```avconv -i originalFile.wmv -ss 00:00:00 -t 00:00:10 -vcodec copy -acodec copy croppedFile.mp4```
 
+A similar thing can be done using VLC media player and the detailed instructions are [here](https://www.cnet.com/how-to/how-to-create-video-clips-in-vlc/)
+
 
 ### To have meld compare on right click menu
 
 ```sudo apt-get install nautilus-compare```
+
 ``` nautilus -q ```
 
 ### Some useful rqt functionalities for debugging
