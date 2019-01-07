@@ -4,6 +4,8 @@
 ``` rosrun xacro xacro --inorder -o model.urdf model.urdf.xacro```
 ### To get the transformation between parent and child frame
 ``` rosrun tf tf_echo /parent /child_frame ```
+#### To create a catkin_ignore
+``` touch /path/to/catkin_ws/your/package/CATKIN_IGNORE ```
 
 ### General
 * If you have a CMakeLists.txt, cd to the directory and use 'cmake CMakeLists.txt' in terminal first and then 'make' to get the executable file. Note that the CMakeLists.txt should contain a file_name.cpp whose contents are to be there inside the same folder containing CMakeLists.txt as a separate file
