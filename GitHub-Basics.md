@@ -1,0 +1,14 @@
+### How to do Forking and operate
+1. Go to github.com and use fork button to fork the desired repository (orig_repo) to add to your local repositories (local_repo)
+2. ``` git clone https:github.com/../local_repo.git ```   Clone the local_repo to your PC.
+3. ``` git remote add upstream https:github.com/.../orig_repo.git ```
+4. ``` git fetch --all ```
+5. ``` git checkout -b _name_of_ur_branch_ ```
+6. Make changes to the code and commit it
+7. ``` git push origin _name_of_ur_branch_ ```
+
+8. Make pull request to upstream master (on github)
+9. Wait for it to be merged
+10. ``` git checkout master ```
+11. git pull upstream/master ```
+12. Go to step 5
