@@ -12,5 +12,5 @@ Refer [github1](https://help.github.com/articles/configuring-a-remote-for-a-fork
 8. Make pull request to upstream master (on github)
 9. Wait for it to be merged
 10. ``` git checkout master ```
-11. git pull upstream/master ```
+11. ``` git pull upstream/master ```
 12. Go to step 5
