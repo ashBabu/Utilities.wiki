@@ -14,3 +14,10 @@ Refer [github1](https://help.github.com/articles/configuring-a-remote-for-a-fork
 10. ``` git checkout master ```
 11. ``` git pull upstream/master ```
 12. Go to step 5
+
+### Merging a branch with the master
+
+1. ``` git checkout master ```
+2. ``` git pull origin master ```
+3. ``` git merge test ``` # test is the name of the branch
+4. ``` git push origin master ```
