@@ -76,6 +76,15 @@ Example:
 
 A similar thing can be done using VLC media player and the detailed instructions are [here](https://www.cnet.com/how-to/how-to-create-video-clips-in-vlc/)
 
+### To convert videos to images
+
+``` ffmpeg -i DSC_0183.MOV -qscale:v 2 -s -s 1920x1080  thumb%04d.jpg -hide_banner ``` # -qscale to control quality of images
+
+``` rename 's/\d+/sprintf("%04d", $&)/e' *.jpg ```  # to rename continuously to 4 digits (%4d 0001, 0002 ...)
+### To convert images to videos
+``` ffmpeg -framerate 30 -pattern_type glob -i '*.jpg' -c:v libx264 -r 30 -pix_fmt yuv420p out.mp4 ``` 
+
+
 
 ### To have meld compare on right click menu
 
