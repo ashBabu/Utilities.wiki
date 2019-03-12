@@ -9,7 +9,7 @@
 ### Add the following files
 1. ```detectors_test.yaml ``` in ``` bayes_people_tracker/config```
 2. ``` tracker_simulation.launch ``` in ``` bayes_people_tracker/launch```
-3. Create a folder ``` bayes_people_tracker/scripts``` and add ``` virtual_people_detector.py ``` and ```virtual_people_gt.py``` from the code {https://github.com/shyamashi/Utilities}
+3. Create a folder ``` bayes_people_tracker/scripts``` and add ``` virtual_people_detector.py ``` and ```virtual_people_gt.py``` from the code {https://github.com/shyamashi/Utilities/tree/master/bayes_people_tracker}
 ### Finally:
 1. ``` roscore ```
 2. ``` rosrun rviz rviz ```. 
