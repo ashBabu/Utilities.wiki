@@ -9,7 +9,7 @@
 ### Add the following files
 1. ```detectors_test.yaml ``` in ``` bayes_people_tracker/config```
 2. ``` tracker_simulation.launch ``` in ``` bayes_people_tracker/launch```
-3. Create a folder ``` bayes_people_tracker/scripts``` and add ``` virtual_people_detector.py ``` and ```virtual_people_gt.py``` from the code {https://github.com/shyamashi/Utilities/tree/master/bayes_people_tracker}
+3. Create a folder ``` bayes_people_tracker/scripts``` and add ``` virtual_people_detector.py ``` and ```virtual_people_gt.py``` from the code (https://github.com/shyamashi/Utilities/tree/master/bayes_people_tracker)
 ### Finally:
 1. ``` roscore ```
 2. ``` rosrun rviz rviz ```. 
@@ -18,8 +18,8 @@
 
 The simulation runs only for a few seconds. Might have to restart the launch file to see it again
 ### Some useful libraries on people perception
-{https://github.com/strands-project/?utf8=%E2%9C%93&q=&type=&language=}
-{https://github.com/strands-project/strands_perception_people}
-{https://github.com/LCAS/bayestracking}
+({https://github.com/strands-project/?utf8=%E2%9C%93&q=&type=&language=)
+(https://github.com/strands-project/strands_perception_people)
+(https://github.com/LCAS/bayestracking)
 
 
