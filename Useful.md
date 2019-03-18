@@ -1,3 +1,32 @@
+### python pip installation/uninstall
+
+``` sudo python -m pip uninstall pip && sudo apt install python-pip --reinstall ``` 
+
+``` sudo apt-get remove python-pip ``` # to remove pip
+
+```pip install pip==9.0.1 ``` # to install specific pip version
+
+**Note**: Do not upgrade pip using ``` pip install upgrade --pip ``` as it throws some error as of 18/03/2019
+
+### Python control system installation (matplotlib, numpy and scipy are essential)
+``` sudo apt-get install python-numpy python-scipy python-matplotlib ```
+
+``` pip install slycot ```
+
+``` pip install control ```
+
+If the above slycot installation doesnt work, follow
+
+``` pip install scikit-build ``` 
+
+``` sudo apt-get install gfortran liblapack-dev ```
+
+``` git clone https://github.com/python-control/Slycot.git slycot ```
+
+``` cd slycot ```
+
+``` sudo python setup.py install ```
+
 ### Install sublime text
 * ``` wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add - ```
 * ``` echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list ```
