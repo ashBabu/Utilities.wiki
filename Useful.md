@@ -1,3 +1,7 @@
+### General Notes
+* ``` pip install --upgrade scipy=1.2.0 ```  # to have scipy.interpolate (not available in 0.17.0)
+* while running ```catkin_make```, warehouseConfig.cmake error due to files missing in MoveIt. Reinstall MoveIt from [here](https://moveit.ros.org/install/source/)
+
 ### python pip installation/uninstall
 
 ``` sudo python -m pip uninstall pip && sudo apt install python-pip --reinstall ``` 
