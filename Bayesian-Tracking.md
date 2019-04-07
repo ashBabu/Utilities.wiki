@@ -2,6 +2,9 @@
 ``` curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add - ```
 ### Add the L-CAS repository:
 ``` sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main ```
+
+**Note:** if the above fails use ``` cd /usr/lib/python3/dist-packages ```.  
+``` sudo cp apt_pkg.cpython-35m-x86_64-linux-gnu.so apt_pkg.so ```
 ### Install the packages
 ``` sudo apt-get install ros-kinetic-bayes-tracking ```
 
