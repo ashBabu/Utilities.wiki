@@ -3,7 +3,8 @@
 * Download Eigen3 linear algebra library from [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org) and extract it
 * ```cd``` into the above folder. ```mkdir build``` ```cd build``` ```cmake ../``` ```make install```
 
-In the rbdl\CmakeLists.txt, change ```OPTION (RBDL_BUILD_PYTHON_WRAPPER "Build experimental python wrapper" ON)```
+In the rbdl\CmakeLists.txt, change ```OPTION (RBDL_BUILD_PYTHON_WRAPPER "Build experimental python wrapper" ON)``` ```OPTION (RBDL_BUILD_ADDON_URDFREADER "Build the (experimental) urdf reader" ON)```
+
  * ```mkdir build```  ```cd build/``` ```cmake -D CMAKE_BUILD_TYPE=Release ../``` ```make```
 The above will create a setup.py file in /path/rbdl/python/python. I copied the file to /path/rbdl/python and ran 
 ``` sudo ./setup.py install```
