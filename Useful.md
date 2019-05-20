@@ -2,12 +2,14 @@
 **Pre-requisite:**
 * Download Eigen3 linear algebra library from [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org) and extract it
 * ```cd``` into the above folder. ```mkdir build``` ```cd build``` ```cmake ../``` ```make install```
+* ``` git clone https://github.com/ros/urdfdom_headers.git``` ```mkdir build``` ```cd build``` ```cmake -D CMAKE_BUILD_TYPE=Release ../``` ```sudo make install```
+* ```git clone https://github.com/ros/urdfdom.git``` ```mkdir build``` ```cd build``` ```cmake -D CMAKE_BUILD_TYPE=Release ../``` ```sudo make install```
 
 In the rbdl\CmakeLists.txt, change ```OPTION (RBDL_BUILD_PYTHON_WRAPPER "Build experimental python wrapper" ON)``` ```OPTION (RBDL_BUILD_ADDON_URDFREADER "Build the (experimental) urdf reader" ON)```
 
- * ```mkdir build```  ```cd build/``` ```cmake -D CMAKE_BUILD_TYPE=Release ../``` ```make```
+ * ```mkdir build```  ```cd build/``` ```cmake -D CMAKE_BUILD_TYPE=Release ../``` ```make``` ```sudo make install```
 The above will create a setup.py file in /path/rbdl/python/python. I copied the file to /path/rbdl/python and ran 
-``` sudo ./setup.py install```
+```sudo ./setup.py install```
 
 **Testing:**
 * In the terminal, type ```python``` to go to python prompt. >>> import rbdl
