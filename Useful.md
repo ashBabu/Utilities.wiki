@@ -1,3 +1,17 @@
+### Install Rigid body dynamics library
+**Pre-requisite:**
+* Download Eigen3 linear algebra library from [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org) and extract it
+* ```cd``` into the above folder. ```mkdir build``` ```cd build``` ```cmake ../``` ```make install```
+
+In the rbdl\CmakeLists.txt, change ```OPTION (RBDL_BUILD_PYTHON_WRAPPER "Build experimental python wrapper" ON)```
+ * ```mkdir build```  ```cd build/``` ```cmake -D CMAKE_BUILD_TYPE=Release ../``` ```make```
+The above will create a setup.py file in /path/rbdl/python/python. I copied the file to /path/rbdl/python and ran 
+``` sudo ./setup.py install```
+
+**Testing:**
+* In the terminal, type ```python``` to go to python prompt. >>> import rbdl
+
+
 ### To get the version of package in venv
  (venv) test@test:~/Ash/robot_arm_RL$ ``` pip list | grep tensorflow ``` # in pycharm terminal
 
