@@ -7,3 +7,4 @@ This page gives instructions on some useful linux commands, some python programs
 * [Useful Instructions](https://github.com/shyamashi/Utilities/wiki/Useful)
 * [Github](https://github.com/shyamashi/Utilities/wiki/GitHub-Basics)
 * [Bayesian Tracking](https://github.com/shyamashi/Utilities/wiki/Bayesian-Tracking)
+* [Add custom end-effector in MoveIt](https://github.com/shyamashi/motion_planning)
