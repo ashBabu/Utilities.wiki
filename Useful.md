@@ -1,3 +1,6 @@
+### update python libraries to search for 
+``` sudo update-alternatives --config python3 ```
+
 ### Install Rigid body dynamics library
 (urdf model loading not working, 21/05/2019)
 **Pre-requisite:**
