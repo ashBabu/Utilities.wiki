@@ -1,3 +1,12 @@
+### Texlive Texworks and Texstudio installation
+[Texlive](http://tipsonubuntu.com/2016/09/16/install-tex-live-2016-ubuntu-16-04-14-04/)
+[TexStudio](http://ubuntuhandbook.org/index.php/2018/07/texstudio-2-12-10-released/)
+
+``` sudo add-apt-repository ppa:jonathonf/texlive ```  for texlive
+``` sudo add-apt-repository ppa:sunderme/texstudio ``` for texstudio
+``` sudo apt update && sudo apt install texlive-full ```
+``` sudo apt-get install texworks texstudio ```
+
 ### update python libraries to search for 
 ``` sudo update-alternatives --config python3 ```
 
