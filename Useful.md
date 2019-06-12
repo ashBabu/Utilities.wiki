@@ -44,7 +44,9 @@ The above will create a setup.py file in /path/rbdl/python/python. I copied the 
 
 ```pip install pip==9.0.1 ``` # to install specific pip version
 
-**Note**: Do not upgrade pip using ``` pip install upgrade --pip ``` as it throws some error as of 18/03/2019
+**Note**: Do not upgrade pip using ``` pip install upgrade --pip ``` as it throws some error ``` ImportError: cannot import name main ```  as of 18/03/2019
+
+**Note**: The above import error no longer occurs after running ``` hash -d pip ```. (12/06/2019)
 
 ### Python control system installation (matplotlib, numpy and scipy are essential)
 ``` sudo apt-get install python-numpy python-scipy python-matplotlib ```
