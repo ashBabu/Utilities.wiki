@@ -1,3 +1,7 @@
+### Set (base) in terminal to False
+After installing anaconda, by default the terminal appears to have ``` (base) user@username: ``` . This would install all python packages to the anaconda installation directory. To prevent this, run the following
+``` conda config --set auto_activate_base False ```
+
 ### Texlive Texworks and Texstudio installation
 [Texlive](http://tipsonubuntu.com/2016/09/16/install-tex-live-2016-ubuntu-16-04-14-04/)
 [TexStudio](http://ubuntuhandbook.org/index.php/2018/07/texstudio-2-12-10-released/)
