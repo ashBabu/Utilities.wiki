@@ -1,3 +1,8 @@
+### Merging a branch 
+``` git merge origin master <branch_name> ``` # merges the branch with master
+
+``` git push origin <branch_name> ```
+
 ### Delete a local and remote branch
 ``` git branch --delete <remote_name> <branch_name> ```
 
