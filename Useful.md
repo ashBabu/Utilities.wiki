@@ -1,3 +1,8 @@
+### Anaconda Installation
+[Download](https://www.anaconda.com/distribution/)
+
+[Installation Instructions](https://hostpresto.com/community/tutorials/how-to-install-anaconda-python-on-ubuntu-16-04/)
+
 ### Set (base) in terminal to False
 After installing anaconda, by default the terminal appears to have ``` (base) user@username: ``` . This would install all python packages to the anaconda installation directory. To prevent this, run the following
 ``` conda config --set auto_activate_base False ```
