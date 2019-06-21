@@ -1,3 +1,8 @@
+### Extracting rar files Ubuntu
+``` sudo apt-get install unrar ```
+
+``` unrar x filename.rar ```
+
 ### Anaconda Installation
 [Download](https://www.anaconda.com/distribution/)
 
