@@ -1,3 +1,6 @@
+### Fix to pycharm fail to import cv2
+File->Settings->Project Interpreter and then '+' button 'opencv-python' --> Install package
+
 ### Extracting rar files Ubuntu
 ``` sudo apt-get install unrar ```
 
