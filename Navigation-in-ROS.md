@@ -3,9 +3,7 @@ A very good tutorial can be found at [MooreRobots](http://www.moorerobots.com/bl
 
 ``` sudo apt-get install ros-kinetic-openslam-gmapping ```
 
-``` sudo apt-get install ros-kinetic-navigation ``` # for map_server
-
-``` sudo apt-get install ros-kinetic-turtlebot ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-interactions ros-kinetic-turtlebot-simulator ros-kinetic-kobuki-ftdi ros-kinetic-ar-track-alvar-msgs ```
+``` sudo apt-get install ros-kinetic-navigation ros-kinetic-turtlebot ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-interactions ros-kinetic-turtlebot-simulator  ros-kinetic-turtlebot-msgs ros-kinetic-kobuki-ftdi ros-kinetic-ar-track-alvar-msgs ```
 
 ``` git clone https://github.com/ros-perception/slam_gmapping.git ```  # in your catkin_ws/src folder
 
