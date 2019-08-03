@@ -5,6 +5,6 @@ This page gives instructions on some useful linux commands, some python programs
 * [Octomap building](https://github.com/shyamashi/Utilities/wiki/Octomap-building-in-ROS)
 * [MoveIt](https://github.com/shyamashi/Utilities/wiki/MoveIt-Installation)
 * [Useful Instructions](https://github.com/shyamashi/Utilities/wiki/Useful)
-* [Github](https://github.com/shyamashi/Utilities/wiki/GitHub-Basics)
+* [Github Basics](https://github.com/shyamashi/Utilities/wiki/GitHub-Basics)
 * [Bayesian Tracking](https://github.com/shyamashi/Utilities/wiki/Bayesian-Tracking)
 * [Add custom end-effector in MoveIt](https://github.com/shyamashi/motion_planning)
