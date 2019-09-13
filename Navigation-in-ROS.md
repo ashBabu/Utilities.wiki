@@ -50,3 +50,7 @@ In Terminal 2, start map building
 In Terminal 3, launch rviz
 
 ``` roslaunch mybot_description mybot_rviz_amcl.launch ```
+
+### 3D Map creation
+1. [rtabmap_ros](http://wiki.ros.org/rtabmap_ros)
+2. [orb_slam2_ros](http://wiki.ros.org/orb_slam2_ros)
