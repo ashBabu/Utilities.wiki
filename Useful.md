@@ -1,5 +1,26 @@
-### Drake Docker
-[Installation Homepage](http://underactuated.csail.mit.edu/Spring2019/install_drake_docker.html)
+## Drake 
+### Binary Installation
+[Homepage](http://underactuated.mit.edu/underactuated.html?chapter=drake)
+
+``` curl -o drake.tar.gz https://drake-packages.csail.mit.edu/drake/continuous/drake-latest-bionic.tar.gz ```
+
+``` sudo tar -xvzf drake.tar.gz -C /opt ```
+
+``` sudo /opt/drake/share/drake/setup/install_prereqs ```
+
+``` export PYTHONPATH=/opt/drake/lib/python2.7/site-packages:${PYTHONPATH} ```
+
+* Underactuated 
+
+``` git clone https://github.com/RussTedrake/underactuated.git ```
+
+``` sudo underactuated/scripts/setup/ubuntu/18.04/install_prereqs ```
+
+``` export PYTHONPATH=`pwd`/underactuated/src:${PYTHONPATH} ``` # change 'pwd' to the appropriate direction to which underactuated is cloned
+
+``` python3 -c 'import pydrake; print(pydrake.__file__) ```
+### Docker
+[Installation Homepages](http://underactuated.csail.mit.edu/Spring2019/install_drake_docker.html)
 
 ``` cd Downloads/drake_docker_utility_scripts ```
 
