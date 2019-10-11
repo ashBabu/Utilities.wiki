@@ -1,3 +1,14 @@
+### Drake Docker
+[Installation Homepage](http://underactuated.csail.mit.edu/Spring2019/install_drake_docker.html)
+
+``` cd Downloads/drake_docker_utility_scripts ```
+
+``` ./docker_run_notebook.sh drake-20190129 ./set_1_code ``` # To open the jupyter connection
+
+Open a browser and go to ``` http://127.0.0.1:8080/ ```. Use password ```mit6832```.
+
+Inside ~/Downloads/drake_docker_utility_scripts, run ``` ./docker_run_bash_linux.sh drake-20190129 . ``` to get the terminal access
+
 ### Fix to pycharm fail to import cv2
 File->Settings->Project Interpreter and then '+' button 'opencv-python' --> Install package
 
