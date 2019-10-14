@@ -1,3 +1,20 @@
+### Fix for '_error while loading shared libraries: cannot open shared object file: No such file or directory_'
+* Find where the library is placed if you don't know it.
+
+``` sudo find / -name the_name_of_the_file.so ```
+
+* Check for the existence of the dynamic library path environment variable(LD_LIBRARY_PATH)
+
+``` echo $LD_LIBRARY_PATH ```
+
+* if there is nothing to be displayed, add a default path value (or not if you wish to)
+
+``` LD_LIBRARY_PATH=/usr/local/lib ```
+
+* Add the desire path in the ``` .bashrc ```
+
+``` export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:path_obtained_from_find ```
+
 ## Drake 
 ### Binary Installation
 [Homepage](http://underactuated.mit.edu/underactuated.html?chapter=drake)
