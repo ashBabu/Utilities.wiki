@@ -195,9 +195,7 @@ to close type 'exit' or press ctrl+D
 ### To convert one video format to other
 ``` ffmpeg -i input.wmv -s size output.mp4  ```
 
-
 (size could be  qcif 176x144, cif 352x288, 4cif 704x576, 16cif i408x1152, qqvga 160x120, qvga 320x240, vga 640x480, svga 800x600, xga 1024x768, uxga 1600x1200, qxga 2048x1536, sxga 1280x1024, qsxga 2560x2048, hsxga   5120x4096, wvga 852x480, wxga 1366x768, wsxga 1600x1024, wuxga 1920x1200, woxga 2560x1600, wqsxga   3200x2048, wquxga 3840x2400 )
-
 
 ### To crop and join mp3s using ffmpeg
 ```ffmpeg -i input_name.mp3 -ss 00:01:40 -to 00:02:20 -c copy output_name.mp3 ``` # crop from 1 min 40 sec to 2 min 20 sec
@@ -230,7 +228,15 @@ A similar thing can be done using VLC media player and the detailed instructions
 
 ``` -ss 18 ``` skips the first 18 seconds
 
-``` -t 47 ``` till 47 seconds
+``` -t 47 ``` for 47 seconds
+
+### Change the video aspect ratio 
+ ``` ffmpeg -i input.mp4 -vf scale=400:400 output.mp4 -hide_banner ```
+
+### To stack videos horizontal or vertical
+``` ffmpeg -i input1.mp4 -i input2.mp4  -filter_complex vstack output.mp4 ``` for vertical stack
+
+``` ffmpeg -i input1.mp4 -i input2.mp4  -filter_complex hstack output.mp4 ``` for horizontal stack
 
 
 ### To have meld compare on right click menu
