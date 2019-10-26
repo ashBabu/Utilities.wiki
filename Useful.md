@@ -225,6 +225,12 @@ A similar thing can be done using VLC media player and the detailed instructions
 ### To convert images to videos
 ``` ffmpeg -framerate 30 -pattern_type glob -i '*.jpg' -c:v libx264 -r 30 -pix_fmt yuv420p out.mp4 ``` 
 
+### To convert videos to gif
+``` ffmpeg -ss 18 -t 47 -i dmp.wmv -vf scale=320:-1 -r 10 -f image2pipe -vcodec ppm - | convert -delay 5 -loop 0 - gif:- | convert -layers Optimize - dmp1.gif ```
+
+``` -ss 18 ``` skips the first 18 seconds
+
+``` -t 47 ``` till 47 seconds
 
 
 ### To have meld compare on right click menu
