@@ -1,3 +1,12 @@
+### Launch jupyter notebook in preferred browser
+
+``` jupyter notebook --generate-config ```
+
+``` c.NotebookApp.browser = '/usr/bin/google-chrome' ```
+
+You'll find the path for example by typing ```which firefox```
+
+
 ### Fix for '_error while loading shared libraries: cannot open shared object file: No such file or directory_'
 * Find where the library is placed if you don't know it.
 
