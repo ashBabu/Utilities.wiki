@@ -1,3 +1,6 @@
+### Install ros dependencies in catkin_ws
+1. ``` rosdep install --from-paths src --ignore-src --rosdistro kinetic ``` inside your ``` catkin_ws ```
+
 ### Display urdf file in rviz
 1. Create the ``` robot.xacro ``` file in your ``` catkin_ws/src/package_folder/urdf/ ```
 2. Create the ``` robot.urdf.xacro ``` file which has the following structure
