@@ -131,6 +131,8 @@ The above will create a setup.py file in /path/rbdl/python/python. I copied the 
 
 ### python pip installation/uninstall
 
+``` sudo apt install python3-pip ```
+
 ``` sudo python -m pip uninstall pip && sudo apt install python-pip --reinstall ``` 
 
 ``` sudo apt-get remove python-pip ``` # to remove pip
