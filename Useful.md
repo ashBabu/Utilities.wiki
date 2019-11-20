@@ -96,8 +96,11 @@ After installing anaconda, by default the terminal appears to have ``` (base) us
 [TexStudio](http://ubuntuhandbook.org/index.php/2018/07/texstudio-2-12-10-released/)
 
 ``` sudo add-apt-repository ppa:jonathonf/texlive ```  for texlive
+
 ``` sudo add-apt-repository ppa:sunderme/texstudio ``` for texstudio
+
 ``` sudo apt update && sudo apt install texlive-full ```
+
 ``` sudo apt-get install texworks texstudio ```
 
 ### update python libraries to search for 
