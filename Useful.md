@@ -1,3 +1,17 @@
+### Modify setup.py to make Mass/Coriolis matrices for import
+Activate the virtual env by ``` source path/to/venv/bin/activate```.
+The MassMatrix folder has several files starting with filename ``` wrapper ```. Take the ``` setup.py ``` outside MassMatrix folder and add path as shown below
+``` 
+af = '/home/ash/Ash/model_predictive_control/src/MassMatrix/'
+ext_mods = [Extension(
+    af+'wrapper_module_0', [af+'wrapper_module_0.pyx', af+'wrapped_code_0.c'],
+ ...............
+..............
+
+```
+Then run ``` python setup.py install ``` to make the ```wrapper_module_0.pyx``` available for import. The import can be carried out as
+``` from MassMatrix.wrapper_module_0 import autofunc_c as MassMatrix ```
+
 ### Install ros dependencies in catkin_ws
 1. ``` rosdep install --from-paths src --ignore-src --rosdistro kinetic ``` inside your ``` catkin_ws ```
 
