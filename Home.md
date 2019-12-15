@@ -9,3 +9,4 @@ This page gives instructions on some useful linux commands, some python programs
 * [Bayesian Tracking](https://github.com/shyamashi/Utilities/wiki/Bayesian-Tracking)
 * [Add custom end-effector in MoveIt](https://github.com/shyamashi/motion_planning)
 * [Navigation in ROS](https://github.com/shyamashi/Utilities/wiki/Navigation-in-ROS)
+* [Conference Dates](https://github.com/shyamashi/Utilities/wiki/Navigation-in-ROS)
