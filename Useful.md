@@ -1,3 +1,7 @@
+### [solution](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers): inotify_watch failed
+``` echo fs.inotify.max_user_watches=65536 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p ```
+
+
 ### Modify setup.py to make Mass/Coriolis matrices for import
 Activate the virtual env by ``` source path/to/venv/bin/activate```.
 The MassMatrix folder has several files starting with filename ``` wrapper ```. Take the ``` setup.py ``` outside MassMatrix folder and add path as shown below
