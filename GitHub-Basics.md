@@ -8,7 +8,9 @@
 
 ### Delete a local branch
 ``` git branch --delete <branch> ```
+
 ``` git branch -d <branch> ``` # Shorter version 
+
 ``` git branch -D <branch> ``` # Force delete un-merged branches
 
 ### How to do Forking and operate
