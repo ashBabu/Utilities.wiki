@@ -1,3 +1,19 @@
+### Delete a file from git repository
+``` git rm file1.txt ``` 
+
+``` git commit -m "remove file1.txt" ``` 
+
+To remove the file only from the Git repository and not remove it from the filesystem, use:
+
+```  git rm --cached file1.txt ``` 
+```  git commit -m "remove file1.txt" ``` 
+
+And to push changes to remote repo
+
+```  git push origin branch_name   ``` 
+
+
+
 ### Merging a branch 
 ``` git merge origin master <branch_name> ``` # merges the branch with master
 
