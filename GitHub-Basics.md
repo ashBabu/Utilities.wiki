@@ -4,9 +4,12 @@
 ``` git push origin <branch_name> ```
 
 ### Delete a local and remote branch
-``` git branch --delete <remote_name> <branch_name> ```
+``` git branch --delete <remote_name> <branch_name> ``` ex: ```git push origin --delete test ```
 
-``` git branch -d <branch_name> ```
+### Delete a local branch
+``` git branch --delete <branch> ```
+``` git branch -d <branch> ``` # Shorter version 
+``` git branch -D <branch> ``` # Force delete un-merged branches
 
 ### How to do Forking and operate
 Refer [github1](https://help.github.com/articles/configuring-a-remote-for-a-fork/) [github2](https://help.github.com/articles/syncing-a-fork/)
