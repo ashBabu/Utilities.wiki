@@ -1,3 +1,9 @@
+### To have Terminator on the right click menu [check here](https://askubuntu.com/questions/1033266/how-to-get-terminator-to-context-menu-in-18-04)
+``` sudo add-apt-repository ppa:daniel-marynicz/filemanager-actions ```
+``` sudo apt-get install filemanager-actions-nautilus-extension ```
+Run ``` fma-config-tool ``` in the terminal. In the ```FileManager-Action Configuration Tool```, go to 
+File-->New Action, In Action tab, add context label as Open in terminator, check box 'display item on location context menu'. In command tab, add path as ```/usr/bin/terminator``` or find out path of programs by typing ``` which terminator ``` in terminal. Add Parameter ``` --workidng-directory=%d/%b ```
+
 ### [solution](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers): inotify_watch failed
 ``` echo fs.inotify.max_user_watches=65536 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p ```
 
