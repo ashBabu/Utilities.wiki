@@ -1,3 +1,6 @@
+### “UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.”
+**solution**: ``` sudo apt-get install python3-tk ```
+
 ### To have Terminator on the right click menu [check here](https://askubuntu.com/questions/1033266/how-to-get-terminator-to-context-menu-in-18-04)
 ``` sudo add-apt-repository ppa:daniel-marynicz/filemanager-actions ```
 ``` sudo apt-get install filemanager-actions-nautilus-extension ```
