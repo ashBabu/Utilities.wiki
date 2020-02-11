@@ -1,3 +1,7 @@
+### New document on right click menu [here](https://vitux.com/add-new-document-back-to-the-right-click-menu-in-ubuntu-18-04/)
+``` touch ~/Templates/"Untitled Document" ```
+
+
 ### “UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.”
 **solution**: ``` sudo apt-get install python3-tk ```
 
