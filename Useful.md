@@ -1,3 +1,24 @@
+### CUPS not showing username and password
+Edit ``` /etc/cups/cupsd.conf ```
+
+Change:
+```
+<Limit CUPS-Add-Modify-Printer CUPS-Delete-Printer CUPS-Add-Modify-Class CUPS-Delete-Class CUPS-Set-Default CUPS-Get-Devices>
+AuthType Default
+Require user @SYSTEM
+Order deny,allow
+</Limit>
+```
+```
+To:
+<Limit CUPS-Add-Modify-Printer CUPS-Delete-Printer CUPS-Add-Modify-Class CUPS-Delete-Class CUPS-Set-Default CUPS-Get-Devices>
+AuthType None
+Order deny,allow
+</Limit>
+```
+``` sudo service cups restart or restart ```
+
+
 ### New document on right click menu [here](https://vitux.com/add-new-document-back-to-the-right-click-menu-in-ubuntu-18-04/)
 ``` touch ~/Templates/"Untitled Document" ```
 
