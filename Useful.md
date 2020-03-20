@@ -1,3 +1,11 @@
+### Adding virtual env in jupyter notebook
+* Activate virtual environment ``` source path_to_env/bin/activate ```. 
+
+* ``` pip install --user ipykernel ```
+
+* ``` python -m ipykernel install --user --name=env_name ```
+
+
 ### CUPS not showing username and password
 Edit ``` /etc/cups/cupsd.conf ```
 
