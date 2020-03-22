@@ -114,4 +114,7 @@ admin.site.register(Student)
 admin.site.register(Contact)
 ```
 
+* Troubleshooting
+
+Close server. Inside AshPortfolio, Run ``` python manage.py makemigrations myContents ``` ``` python manage.py migrate ```. Start server again by ``` python manage.py runserver ```
 
