@@ -1,7 +1,7 @@
 ### MoveIt Installation
 MoveIt is installed from source. This would install some other planners like CHOMP along with the sampling based planners provided in [OMPL](http://ompl.kavrakilab.org/)
 
-MoveIt can be installed from [here](http://moveit.ros.org/install/source/) Or follow the instructions for ROS Kinetic below
+MoveIt can be installed from [here](http://moveit.ros.org/install/source/) Or follow the instructions for `ROS Kinetic` below
 1. ``` rosdep update ```
 2. ``` sudo apt-get update ```
 3. ``` sudo apt-get dist-upgrade ```
