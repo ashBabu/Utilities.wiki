@@ -303,9 +303,6 @@ A similar thing can be done using VLC media player and the detailed instructions
 
 ``` ffmpeg -i input1.mp4 -i input2.mp4  -filter_complex hstack output.mp4 ``` for horizontal stack
 
-### To have ``` New Document``` on the right click menu
-``` touch ~/Templates/"Untitled Document" ```
-
 ### To have meld compare on right click menu
 
 ```sudo apt-get install nautilus-compare```
