@@ -6,7 +6,10 @@
         <geometry>
           <cylinder length="${l2}" radius="${radius}"/>
         </geometry>
-         <origin rpy="0 ${pi/2} 0" xyz="${l2/2} 0 0"/>   # _**This rotation of 90 abt y will shift the cylinder axis to x. The translation of l2/2 will shift the CG of cylinder from its geometrical centre to the left edge**_
+         <origin rpy="0 ${pi/2} 0" xyz="${l2/2} 0 0"/>   
+         ##################
+         _**This rotation of 90 abt y will shift the cylinder axis to x. The translation of l2/2 will shift the CG of cylinder from its geometrical centre to the left edge**_ 
+      ############
       </visual>
       <collision>
         <geometry>
@@ -20,7 +23,10 @@
     </link>
     <joint name="${arm_id}_joint2" type="revolute">
       <safety_controller k_position="100.0" k_velocity="40.0" soft_lower_limit="-1.7628" soft_upper_limit="1.7628"/>
-      <origin rpy="${pi/2} ${-5*pi/4} 0" xyz="0 0 ${l1+offset2}"/> # _**Joint axis (i+1) is defined with respect to the previous joint axis (i). In this case, ```i+1``` coord sys is rotated by ```Rx(90)*Ry(-5pi/4)``` and translated along ```z``` by ```l1+offset2``` wrt ```i``` coord sys**_
+      <origin rpy="${pi/2} ${-5*pi/4} 0" xyz="0 0 ${l1+offset2}"/> 
+      #########################
+      _**Joint axis (i+1) is defined with respect to the previous joint axis (i). In this case, ```i+1```   coord sys is rotated by ```Rx(90)*Ry(-5pi/4)``` and translated along ```z``` by ```l1+offset2``` wrt ```i``` coord sys**_
+       #############################
       <parent link="${arm_id}_link1"/>
       <child link="${arm_id}_link2"/>
       <axis xyz="0 0 1"/>
