@@ -10,3 +10,5 @@ This page gives instructions on some useful linux commands, some python programs
 * [Add custom end-effector in MoveIt](https://github.com/shyamashi/motion_planning)
 * [Navigation in ROS](https://github.com/shyamashi/Utilities/wiki/Navigation-in-ROS)
 * [Conference Dates](https://github.com/shyamashi/Utilities/wiki/Conference-Dates)
+* [Website using Django](https://github.com/shyamashi/Utilities/wiki/Website-using-Django)
+* [ROS General](https://github.com/shyamashi/Utilities/wiki/ROS-General)
