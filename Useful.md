@@ -1,6 +1,8 @@
 ### Adding virtual env in jupyter notebook
 * Activate virtual environment ``` source path_to_env/bin/activate ```. 
 
+* ```  pip install jupyter notebook ```
+
 * ``` pip install --user ipykernel ```
 
 * ``` python -m ipykernel install --user --name=env_name ```
