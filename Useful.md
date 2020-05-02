@@ -1,3 +1,27 @@
+### Install Pinnochio & examples
+Add [robotpkg repo](https://stack-of-tasks.github.io/pinocchio/download.html). **Note:** Replace the appropriate version of Ubuntu in the following line by ``` lsb_release -c ```
+
+1. ``` sudo sh -c "echo 'deb [arch=amd64] http://robotpkg.openrobots.org/packages/debian/pub bionic robotpkg' >> /etc/apt/sources.list.d/robotpkg.list" ```
+
+2. ``` curl http://robotpkg.openrobots.org/packages/debian/robotpkg.key | sudo apt-key add - ```
+
+3. ``` sudo apt-get update ```
+
+4. ``` sudo apt-get install robotpkg-py36-pinocchio ```
+
+5. Configure environment variables by adding the following in ```.bashrc```
+```
+export PATH=/opt/openrobots/bin:$PATH
+export PKG_CONFIG_PATH=/opt/openrobots/lib/pkgconfig:$PKG_CONFIG_PATH
+export LD_LIBRARY_PATH=/opt/openrobots/lib:$LD_LIBRARY_PATH
+export PYTHONPATH=/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
+```
+[Analytical Derivatives of Rigid Body Dynamics Algorithms](http://www.roboticsproceedings.org/rss14/p38.pdf)
+
+[A very good example](https://github.com/stack-of-tasks/pinocchio/blob/f665f3f93669860beb8e80388ed3b52043ddd868/doc/d-practical-exercises/4-dyn.md)
+
+[Time derivative of Jacobian](https://github.com/stack-of-tasks/pinocchio/issues/901)
+
 ### Adding virtual env in jupyter notebook
 * Activate virtual environment ``` source path_to_env/bin/activate ```. 
 
