@@ -1,3 +1,28 @@
+### Install MuJoCo [Youtube](https://www.youtube.com/watch?v=xG8oujhD9lA)
+1. Get the license ``` mjkey.txt``` as detailed in [here](https://www.roboti.us/license.html)
+
+2. Download [MuJoCo](https://www.roboti.us/index.html), extract and place it in the desired folder
+
+3. Update the ``` ~/.bashrc ``` as shown below by pointing to the ``` bin``` folder
+
+``` export LD_LIBRARY_PATH=/home/ash/softwares/mujoco200_linux/bin:$LD_LIBRARY_PATH ```
+
+``` export PATH=$LD_LIBRARY_PATH:$PATH ```
+
+4. Inside ```bin``` folder, run ``` ./simulate ../model/humanoid.xml ``` to test the installation
+
+### Install MuJoCo-py
+1. Unzip the downloaded mujoco directory into ```~/.mujoco/mujoco200```, and place your license key (the mjkey.txt file from your email) at ``` ~/.mujoco/mjkey.txt ```.
+
+2. Update ``` ~/.bashrc ``` as follows
+
+``` export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/ash/.mujoco/mujoco200/bin ```
+
+3. If ``` patchelf ``` error comes
+
+``` sudo add-apt-repository ppa:jamesh/snap-support ``` ```sudo apt-get update```
+```sudo apt install patchelf ```
+
 ### Install Pinnochio & examples
 Add [robotpkg repo](https://stack-of-tasks.github.io/pinocchio/download.html). **Note:** Replace the appropriate version of Ubuntu in the following line by ``` lsb_release -c ```
 
