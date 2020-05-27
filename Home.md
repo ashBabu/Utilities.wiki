@@ -12,3 +12,4 @@ This page gives instructions on some useful linux commands, some python programs
 * [Conference Dates](https://github.com/shyamashi/Utilities/wiki/Conference-Dates)
 * [Website using Django](https://github.com/shyamashi/Utilities/wiki/Website-using-Django)
 * [ROS General](https://github.com/shyamashi/Utilities/wiki/ROS-General)
+* [Custom gym-MuJoCo Environment](https://github.com/ashBabu/Utilities/wiki/Custom-MuJoCo-Environment-in-openai-gym)
