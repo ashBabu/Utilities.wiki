@@ -1,3 +1,7 @@
+### To get control of gnome settings
+``` sudo apt install gnome-tweak-tool ```
+This will show up as ```Tweaks``` in the Menu
+
 ### Install MuJoCo [Youtube](https://www.youtube.com/watch?v=xG8oujhD9lA)
 1. Get the license ``` mjkey.txt``` as detailed in [here](https://www.roboti.us/license.html)
 
