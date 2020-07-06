@@ -1,3 +1,6 @@
+If a commit is made and later on if you want to undo the commit, ``` git rm --cached name_of_file ```
+
+
 ### Delete a file from git repository
 ``` git rm file1.txt ``` 
 
