@@ -1,3 +1,13 @@
+### To print strings and numbers using % sign
+```python
+d, s = 20, 'Ash'
+print('%s is my name and my age is %.2d' % (s, d))
+Out: Ash is my name and my age is 20
+print('%s is my name and my age is %.4d' % (s, d))
+Out: Ash is my name and my age is 0020
+```
+
+
 ### To get control of gnome settings
 ``` sudo apt install gnome-tweak-tool ```
 This will show up as ```Tweaks``` in the Menu
