@@ -1,3 +1,10 @@
+### To list all available gym environments
+Details [here](https://gym.openai.com/docs/)
+```python
+import gym
+gym.envs.registry.all()
+```
+
 ### To print strings and numbers using % sign
 ```python
 d, s = 20, 'Ash'
