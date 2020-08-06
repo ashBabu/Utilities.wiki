@@ -1,3 +1,7 @@
+### Video recording and editing in Ubuntu
+1. ``` sudo apt-get install vokoscreen ``` for audio + webcam recording
+2. ``` sudo apt-get install kdenlive ``` for video editing like windows movie maker
+
 ### To list all available gym environments
 Details [here](https://gym.openai.com/docs/)
 ```python
