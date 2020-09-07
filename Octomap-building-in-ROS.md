@@ -1,11 +1,8 @@
 ###  Pre-requisites
-```sudo apt-get install ros-kinetic-octomap ros-kinetic-octomap-msgs ros-kinetic-octomap-ros ros-kinetic-octomap-rviz-plugins ```
-
-### Optional (cloning is recommended than binary)
-```  ros-kinetic-octomap-server ros-kinetic-octomap-mapping ```
+```sudo apt-get install ros-kinetic-octomap ros-kinetic-octomap-msgs ros-melodic-octomap-ros ros-melodic-octomap-rviz-plugins ros-melodic-octomap-server ros-melodic-octomap-mapping ```
 
 ### Instructions for cloning and building
-Octomap_server is used to generate and save octomaps as .bt (binary) or .ot (oct-tree) files. 
+Octomap_server is used to generate and save octomaps as .bt (binary) or .ot (oct-tree) files.
 Clone [octo_mapping](https://github.com/OctoMap/octomap_mapping) and build using catkin_make in the catkin workspace
 
 The procedures for building an octmap for visualization in Rviz are follows:
