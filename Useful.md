@@ -72,7 +72,15 @@ export PYTHONPATH=/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 
 [Time derivative of Jacobian](https://github.com/stack-of-tasks/pinocchio/issues/901)
 
-### Adding virtual env in jupyter notebook
+### Adding/Removing virtual env in jupyter notebook
+**Remove**
+
+* ``` jupyter kernalspec list ```
+
+* ``` jupyter kernelspec uninstall unwanted-kernel-name ```
+
+**Add**
+
 * Activate virtual environment ``` source path_to_env/bin/activate ```. 
 
 * ```  pip install jupyter notebook ```
@@ -80,6 +88,8 @@ export PYTHONPATH=/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 * ``` pip install --user ipykernel ```
 
 * ``` python -m ipykernel install --user --name=env_name ```
+
+
 
 
 ### CUPS not showing username and password
