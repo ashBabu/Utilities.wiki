@@ -1,4 +1,11 @@
-### Video recording and editing in Ubuntu
+### Adding folders to python path
+
+``` python
+import sys
+sys.path.append('/path/to/application/app/folder')
+```
+
+### Video recording (for presentations) and editing in Ubuntu
 1. ``` sudo apt-get install vokoscreen ``` for audio + webcam recording
 2. ``` sudo apt-get install kdenlive ``` for video editing like windows movie maker
 
