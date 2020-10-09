@@ -55,6 +55,13 @@ This will show up as ```Tweaks``` in the Menu
 ``` sudo add-apt-repository ppa:jamesh/snap-support ``` ```sudo apt-get update```
 ```sudo apt install patchelf ```
 
+4. ```sudo apt install libosmesa6-dev libgl1-mesa-glx libglfw3```
+
+If you installed above libraries and you still see an error that -lGL cannot be found, most likely you need to create the symbolic link directly:
+
+```sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/x86_64-linux-gnu/libGL.so```
+
+
 ### Install Pinnochio & examples
 Add [robotpkg repo](https://stack-of-tasks.github.io/pinocchio/download.html). **Note:** Replace the appropriate version of Ubuntu in the following line by ``` lsb_release -c ```
 
