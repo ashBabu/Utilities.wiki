@@ -1,3 +1,9 @@
+### To enable and disable ubuntu from hibernating, sleep etc.
+
+``` sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target ``` # to disable hibernating
+
+``` sudo systemctl unmask sleep.target suspend.target hibernate.target hybrid-sleep.target ``` # to enable hibernating
+
 ### Adding folders to python path
 
 ``` python
