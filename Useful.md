@@ -1,4 +1,17 @@
-### To enable and disable ubuntu from hibernating, sleep etc.
+### AnyDesk fails to show login screen after installing nvidia drivers
+```Error:remote server display not supported e.g Wayland.```
+
+**Solution:**
+
+Go to ```/etc/gdm3/custom.conf ``` file and change:
+```
+[daemon]
+    # Enabling automatic login
+    AutomaticLoginEnable=true
+    AutomaticLogin=$USERNAME
+```
+
+### To enable/disable ubuntu from hibernating, sleep etc.
 
 ``` sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target ``` # to disable hibernating
 
