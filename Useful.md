@@ -1,3 +1,13 @@
+### Nvidia GPU support for Tensorflow in Ubuntu 18.04 & 16.04
+[Tensorflow GPU Support: Detailed Instructions](https://www.tensorflow.org/install/gpu#ubuntu_1804_cuda_101)
+
+Update ```bashrc``` with 
+
+``` export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64/bin:$LD_LIBRARY_PATH ```
+
+Here, the folder ```cudaa-10.2``` should be appropriate as there could be other cuda versions depending on the GPU that you have
+
+
 ### Updating grup after nvidia driver installation [AskUbuntu](https://askubuntu.com/questions/1048274/ubuntu-18-04-stopped-working-with-nvidia-drivers)
 
 ```sudo nano /etc/default/grub``` and add the parameter ```nvidia-drm.modeset=1``` to the line ```GRUB_CMDLINE_LINUX_DEFAULT```. Save the change and run ```sudo update-grub```. Restart 
