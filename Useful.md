@@ -1,5 +1,6 @@
 ### Nvidia GPU support for Tensorflow in Ubuntu 18.04 & 16.04
-[Tensorflow GPU Support: Detailed Instructions](https://www.tensorflow.org/install/gpu#ubuntu_1804_cuda_101)
+* [Tensorflow GPU Support: Detailed Instructions](https://www.tensorflow.org/install/gpu#ubuntu_1804_cuda_101)
+* [Troubleshooting](https://forums.developer.nvidia.com/t/libcublas-so-10-0-cannot-be-found/69629)
 
 Update ```bashrc``` with 
 
