@@ -1,3 +1,7 @@
+### Updating grup after nvidia driver installation [AskUbuntu](https://askubuntu.com/questions/1048274/ubuntu-18-04-stopped-working-with-nvidia-drivers)
+
+```sudo nano /etc/default/grub``` and add the parameter ```nvidia-drm.modeset=1``` to the line ```GRUB_CMDLINE_LINUX_DEFAULT```. Save the change and run ```sudo update-grub```. Restart 
+
 ### AnyDesk fails to show login screen after installing nvidia drivers
 ```Error:remote server display not supported e.g Wayland.```
 
