@@ -123,6 +123,16 @@ export PYTHONPATH=/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 
 [Time derivative of Jacobian](https://github.com/stack-of-tasks/pinocchio/issues/901)
 
+### Install virtualenv
+
+* ``` sudo apt install python3-pip ```
+
+* ``` pip3 install virtualenv ```
+
+* ``` python3 -m venv /path/venv_name
+
+* ``` source /path/venv_name/bin/activate
+
 ### Adding/Removing virtual env in jupyter notebook
 **Remove**
 
