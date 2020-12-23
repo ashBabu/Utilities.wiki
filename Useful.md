@@ -129,9 +129,9 @@ export PYTHONPATH=/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 
 * ``` pip3 install virtualenv ```
 
-* ``` python3 -m venv /path/venv_name
+* ``` python3 -m venv /path/venv_name ```
 
-* ``` source /path/venv_name/bin/activate
+* ``` source /path/venv_name/bin/activate ```
 
 ### Adding/Removing virtual env in jupyter notebook
 **Remove**
