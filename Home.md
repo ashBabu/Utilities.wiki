@@ -14,3 +14,5 @@ This page gives instructions on some useful linux commands, some python programs
 * [ROS General](https://github.com/shyamashi/Utilities/wiki/ROS-General)
 * [Custom gym-MuJoCo Environment](https://github.com/ashBabu/Utilities/wiki/Custom-MuJoCo-Environment-in-openai-gym)
 * [Windows-General](https://github.com/ashBabu/Utilities/wiki/Windows-General)
+* [Nvidia Jetson Nano](https://github.com/ashBabu/Utilities/wiki/Nvidia-Jetson-Nano)
+* [Practical Robotics](https://github.com/ashBabu/Utilities/wiki/Practical-Robotics)
