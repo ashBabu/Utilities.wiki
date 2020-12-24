@@ -1,0 +1,18 @@
+### General
+* Jetson nano does not have built in wifi. So the best way to set up wifi would be to use an adaptor. One of the many possible solutions (but not all would work, for eg. TP link 2357:0105 Archer T1U which uses MT7610U) is to use **Edimax EW-7611ULB (Edimax N150)** wifi + Bluetooth adaptor. 
+
+
+#### Instructions for setting up Edimax EW-7611ULB
+* Uses ```rtl8723bu``` driver available [here](https://github.com/lwfinger/rtl8723bu)
+* Detailed instructions to set up available [here](https://learn.sparkfun.com/tutorials/adding-wifi-to-the-nvidia-jetson/all)
+
+
+#### Setting up CSI camera
+
+* Jetson nano can work with Raspberry Pi **V2** Camera and NOT V1
+* Instructions [here](https://www.jetsonhacks.com/2019/04/02/jetson-nano-raspberry-pi-camera/)
+* [JetsonHacks Github](https://github.com/JetsonHacksNano/CSI-Camera)
+
+
+
+
