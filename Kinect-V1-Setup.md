@@ -126,7 +126,7 @@ $ rqt_image_view
 ```
 In new terminal
 ```
-$ rosrun rviz rivz
+$ rosrun rviz rviz
 ```
 <p align="center">
  <img src="https://github.com/ctsuu/Kinect-in-ROS/blob/master/img/Screenshot%20from%202018-01-03%2023-26-29.png" width="800">
