@@ -65,7 +65,7 @@ Now I should create a new directory to add firmware to it.
 **Test by an example :**
        
         cd ../build/bin
-        freenect-glview
+        sudo freenect-glview  # Without sudo there might be LIB_USB_ERROR
        
 **Note:** if you get an error :
  
