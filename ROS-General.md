@@ -1,3 +1,8 @@
+### ROS2 Installation
+* Instructions [here](https://index.ros.org/doc/ros2/Installation/Crystal/Linux-Install-Binary/)
+### Python 3 support for ROS
+* Instructions [here](https://www.miguelalonsojr.com/blog/robotics/ros/python3/2019/08/20/ros-melodic-python-3-build.html)
+
 ### Edit ```.xacro``` file as per the DH Convention (need to look again)
 ``` 
 <link name="${arm_id}_link2">
