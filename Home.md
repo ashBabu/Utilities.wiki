@@ -16,3 +16,4 @@ This page gives instructions on some useful linux commands, some python programs
 * [Windows-General](https://github.com/ashBabu/Utilities/wiki/Windows-General)
 * [Nvidia Jetson Nano](https://github.com/ashBabu/Utilities/wiki/Nvidia-Jetson-Nano)
 * [Practical Robotics](https://github.com/ashBabu/Utilities/wiki/Practical-Robotics)
+* [Kinect V1](https://github.com/ashBabu/Utilities/wiki/Kinect-V1-Setup)
