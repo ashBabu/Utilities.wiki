@@ -1,3 +1,27 @@
+### Same ROS Master in Multiple Machines
+#### Case 1: If say two machines are running Linux
+##### Master Machine Settings
+* In the ```.bashrc```, add the following:
+* ``` export ROS_MASTER_URI=http://192.xxx.1.yyy:11311```
+* ``` export ROS_IP=192.xxx.1.yyy``` where 192.xxx.1.yyy is the ip of the master machine obtained from running ```ifconfig```
+##### Rest of the linux machines
+* Fire up a ```terminal``` and run ```export ROS_MASTER_URI=http://192.xxx.1.yyy:11311``` and ``` export ROS_IP=192.xxx.1.zzz``` where *zzz* is the last number on the ip of the slave machines
+* The above has to be run in every ```terminals``` or update the ```.bashrc``` with those two commands 
+
+#### Case 2: Linux Master and Windows 10 slave
+* Set the linux master exactly as above
+* Set environment variables in Windows 10 as shown [here](https://github.com/ashBabu/Utilities/wiki/Windows-General#set--get-environment-variables-using-windows-powershell)
+* There's a chance that the ```ping``` ip address of windows machine wont work from linux master. If needed, reset the firewall settings as described [here](https://github.com/ashBabu/Utilities/wiki/Windows-General#ping-not-working-when-trying-to-connect-from-another-computer)
+
+#### Testing
+* In the terminal on the master machine, run ```roscore```
+* In the terminal on the slave machine, run ```rostopic list``` and should be able to see ```/rosout```
+```/rosout_agg```.
+This establishes the basic connection
+* In the master machine, launch anything, for eg: ``` roslaunch panda_moveit_config demo.launch``` (assuming [franka_ros](https://frankaemika.github.io/docs/installation_linux.html) and [MoveIt](https://moveit.ros.org/install/))
+* In the slave machine, run ```rostopic echo /tf```. This should print the transform continuously on the terminal
+
+
 ### ROS2 Installation
 * Instructions [here](https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Install-Debians/)
 ### Python 3 support for ROS
