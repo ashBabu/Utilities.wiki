@@ -67,17 +67,19 @@ This establishes the basic connection
 1. ``` rosdep install --from-paths src --ignore-src --rosdistro kinetic ``` inside your ``` catkin_ws ```
 
 ### Display urdf file in rviz
-1. Create the ``` robot.xacro ``` file in your ``` catkin_ws/src/package_folder/urdf/ ```
-2. Create the ``` robot.urdf.xacro ``` file which has the following structure
+* ```sudo apt-get install ros-melodic-xacro```
+* ``` sudo apt-get install ros-melodic-urdf-tutorial ```
+*  Create the ``` robot.xacro ``` file in your ``` catkin_ws/src/package_folder/urdf/ ```
+*  Create the ``` robot.urdf.xacro ``` file which has the following structure
   ``` <?xml version='1.0' encoding='utf-8'?>
       <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="free_floating_spacecraft_manipulator_3dof">
       <xacro:include filename="$(find free_floating_3_dof_arm)/urdf/free_floating_3dof.xacro" />
       <xacro:spacecraft_arm />
       </robot>
    ```
-3. Run the command ``` rosrun xacro xacro --inorder -o free_floating_3dof.urdf free_floating_3dof.urdf.xacro ``` to get the urdf file
-4. ``` check_urdf free_floating_3dof.urdf ``` to check if your urdf file is successfully parsed
-5. ``` roslaunch urdf_tutorial display.launch model:='$(find free_floating_3_dof_arm)/urdf/free_floating_3dof.urdf' ```
+*  Run the command ``` rosrun xacro xacro --inorder -o free_floating_3dof.urdf free_floating_3dof.urdf.xacro ``` to get the urdf file
+*  ``` check_urdf free_floating_3dof.urdf ``` to check if your urdf file is successfully parsed
+*  ``` roslaunch urdf_tutorial display.launch model:='$(find free_floating_3_dof_arm)/urdf/free_floating_3dof.urdf' ``` or ```roslaunch urdf_tutorial display.launch model:='/path_to_the_folder_containing_urdf/filename.urdf'```
 
 Note: Necessay packages need to be installed
 
