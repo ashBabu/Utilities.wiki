@@ -48,3 +48,15 @@ void Update()
         }
 }
 ```
+
+### Mapping Keyboard input to Movement
+
+```cs
+[SerializeField]  this will add a field *_speed* in Inspector Window
+private float _speed;
+void Update()
+{
+    float horizontalInput = Input.GetAxis("Horizontal");
+    transform.Translate(new Vector3(horizontalInput, 0, 0)) * _speed * Time.deltaTime);
+}
+```
