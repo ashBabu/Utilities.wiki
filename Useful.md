@@ -89,24 +89,28 @@ This will show up as ```Tweaks``` in the Menu
 4. Inside ```bin``` folder, run ``` ./simulate ../model/humanoid.xml ``` to test the installation
 
 ### Install mujoco-py
-1. Unzip the downloaded mujoco directory into ```~/.mujoco/mujoco200```, and place your license key (the mjkey.txt file from your email) at ``` ~/.mujoco/mjkey.txt ```.
+* Unzip the downloaded mujoco directory into ```~/.mujoco/mujoco200```, and place your license key (the mjkey.txt file from your email) at ``` ~/.mujoco/mjkey.txt ```.
 
-2. Update ``` ~/.bashrc ``` as follows (set ```bin``` folder using ```export```)
+* Update ``` ~/.bashrc ``` as follows (set ```bin``` folder using ```export```)
 
 ``` export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/ash/.mujoco/mujoco200/bin ```
 
-3. If ``` patchelf ``` error comes
+* ```pip3 install -U 'mujoco-py<2.1,>=2.0'``` 
+
+**Note:** If the above doesnt work, it's best to clone the [mujoco-py repo](https://github.com/openai/mujoco-py) and do a ```pip install -e .``` to install dependencies.
+
+* If ``` patchelf ``` error comes
 
 ``` sudo add-apt-repository ppa:jamesh/snap-support ``` ```sudo apt-get update```
 ```sudo apt install patchelf ```
 
-4. ```sudo apt install libosmesa6-dev libgl1-mesa-glx libglfw3```
+* ```sudo apt install libosmesa6-dev libgl1-mesa-glx libglfw3```
 
 If you installed above libraries and you still see an error that -lGL cannot be found, most likely you need to create the symbolic link directly:
 
 ```sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/x86_64-linux-gnu/libGL.so```
 
-5. If ``` GLEW``` initialization error comes. Install ```libglew-dev``` using synaptic package manager and add the following to ```bashrc```
+* If ``` GLEW``` initialization error comes. Install ```libglew-dev``` using synaptic package manager and add the following to ```bashrc```
 
 ``` export LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libGLEW.so```
 
