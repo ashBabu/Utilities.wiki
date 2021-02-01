@@ -404,7 +404,7 @@ Extract the contents and change in the directory
 
 ### SSH connection to franka2
 Install ssh server from [here](https://help.ubuntu.com/lts/serverguide/openssh-server.html.en)
-
+```nc -v -w 1 10.5.32.5 -z 22```  # To check if ssh is installed and 22 is the port number
 ``` ssh automato@10.5.32.5```
 
 give the password: p_ _ g _ _n
