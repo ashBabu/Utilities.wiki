@@ -1,3 +1,26 @@
+### Setup git
+* ``` sudo apt-get install git```
+* ``` sudo apt-get install git gui```  # for graphical user interface (if needed)
+* ``` git config --local (or --global) user.name "yourGithubName" ```
+* ``` git config --local (or --global) user.email "yourGithubEmail" ```
+
+### To clone a repo
+* ``` git clone https://github.com/ashbabu/MixedReality.git ```
+### To create a branch
+* ``` git branch branch_name ```
+### To see all branches
+* ``` git branch ```
+### To work in a branch (checkout)
+* ``` git checkout branch_name ```
+
+Work on the files in the branch. If *file1* needs to be added to the remote
+* ``` git add file1 ``` 
+* ``` git commit -m 'your short msg about the changes made to file1' ```
+
+### To push changes to remote repo
+* ```  git push origin branch_name   ``` # to make it available in the branch of your repo
+
+
 If a commit is made and later on if you want to undo the commit, ``` git rm --cached name_of_file ```
 
 
@@ -11,9 +34,6 @@ To remove the file only from the Git repository and not remove it from the files
 ```  git rm --cached file1.txt ``` 
 ```  git commit -m "remove file1.txt" ``` 
 
-And to push changes to remote repo
-
-```  git push origin branch_name   ``` 
 
 
 
