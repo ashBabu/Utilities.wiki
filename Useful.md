@@ -1,3 +1,6 @@
+### Removing type 3 fonts for IEEE submissions 
+* The error is caused by fonts used in Matplotlib plots. Check out [this article](http://phyletica.org/matplotlib-fonts/). An example plot is available [here](https://github.com/ashBabu/Utilities/blob/master/plots_remove_type3_fonts_IEEE.py)
+
 ### Update cmake
 ##### Binary
 * ``` sudo apt-get install cmake ```  # may not be the latest
