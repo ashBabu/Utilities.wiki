@@ -1,3 +1,15 @@
+### Dual boot in Dell Computers
+**Problems encountered**
+* Hard drive not being detected when trying to boot from the USB ubuntu disk and it tries to install it in the pendrive itself
+
+** Procedure **
+* Press ```window+R``` key to and type in ```diskmgmt.msc```. Shrink the drive to the required size for Ubuntu. This will be seen as ```unallocated```
+* Follow [this](https://www.dell.com/community/XPS/XPS-13-9365-hard-disk-not-found-when-choosing-AHCI/td-p/6192238) and change SATA to AHCI
+* Disable secure boot in BIOS
+* There is a chance that the boot will complain about ```mmx64.efi``` not found error. Just go to the installation disk, in ```\efi\boot\``` rename ```grubx64.efi``` to ```mmx64.efi```.
+* Follow [this](https://www.youtube.com/watch?v=u5QyjHIYwTQ) to set up your ```\swap```, ```\home``` and ```\``` (root) partitions
+
+
 ### Removing type 3 fonts for IEEE submissions 
 * The error is caused by fonts used in Matplotlib plots. Check out [this article](http://phyletica.org/matplotlib-fonts/). An example plot is available [here](https://github.com/ashBabu/Utilities/blob/master/plots_remove_type3_fonts_IEEE.py)
 
