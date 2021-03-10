@@ -1,3 +1,11 @@
+### Gazebo error:  Getting Error [Err] [REST.cc:205] Error in REST request
+[Solution:](https://github.com/ros-industrial/universal_robot/issues/412)
+Inside ```~/.ignition/fuel/config.yaml``` replace
+
+```url: https://api.ignitionfuel.org```
+by
+```url: https://api.ignitionrobotics.org```
+
 ### Same ROS Master in Multiple Machines
 #### Case 1: If say two machines are running Linux
 ##### Master Machine Settings
