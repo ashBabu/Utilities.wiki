@@ -1,3 +1,62 @@
+### Pull a branch which is not merged with master
+
+From [here](https://gist.github.com/adam-p/15413fabef6cffecd897)
+
+* Make note of the PR number. 
+
+* Fetch the PR's pseudo-branch (or bookmark or rev pointer whatever the word is), and give it a local branch name. Here we'll name it `pr37`:
+  ```
+  $ git fetch upstream pull/37/head:pr37
+  ```
+
+* Switch to that branch:
+  ```
+  $ git checkout pr37
+  ```
+
+* Compile and test.
+
+If the PR code changes and you want to update:
+
+```
+# Do this while in the pr37 branch
+$ git pull upstream pull/37/head
+```
+
+**Merging the PR**
+
+You can use the Github web interface, but there's a [TOCTOU](https://en.wikipedia.org/wiki/Time_of_check_to_time_of_use) problem: If the pull-requester changes their master (or whatever they're PRing from) between the time you test and the time you merge, then you'll be merging code that you haven't reviewed/tested. So let's do it on the command line.
+
+First, checkout the upstream master code:
+
+You'll only do this the first time -- it creates the local `upstream_master` branch, tracks it to `upstream_master`, and switches to the branch:
+```
+$ git checkout -t -b upstream_master upstream/master
+```
+
+After the first time you'll just do:
+```
+$ git checkout upstream_master
+```
+
+Now merge the PR:
+```
+$ git merge pr37
+```
+
+NOTE: You should edit the merge commit message to reference the PR (using, say `#37` in it).
+
+Now push:
+```
+$ git push upstream HEAD:master
+```
+
+(You can't just `git push` because your local branch name is different than the remote.)
+
+Done! Refresh the Github PR page and you'll see that the PR is now merged+closed.
+
+
+
 ### Updating a fork and make it even with upstream
  ``` git fetch upstream ```
  
