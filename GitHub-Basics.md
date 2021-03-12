@@ -1,3 +1,12 @@
+### Updating a fork and make it even with upstream
+ ``` git fetch upstream ```
+ 
+``` git checkout master ```
+
+``` git rebase upstream/master ``` or ``` git merge upstream/master ```
+
+``` git push origin master ```
+
 ### Setup git
 * ``` sudo apt-get install git```
 * ``` sudo apt-get install git gui```  # for graphical user interface (if needed)
