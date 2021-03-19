@@ -28,6 +28,22 @@ This establishes the basic connection
 * In the master machine, launch anything, for eg: ``` roslaunch panda_moveit_config demo.launch``` (assuming [franka_ros](https://frankaemika.github.io/docs/installation_linux.html) and [MoveIt](https://moveit.ros.org/install/))
 * In the slave machine, run ```rostopic echo /tf```. This should print the transform continuously on the terminal
 
+#### Troubleshooting
+* ```rostopic list``` works on the slave machine but ```rostopic echo /topic``` does not show anything. [Discussion here](https://answers.ros.org/question/48240/rostopic-list-works-but-rostopic-echo-does-not/)
+```
+$ rostopic info /gazebo/model_states
+
+Type: gazebo_msgs/ModelStates
+
+Publishers: 
+ * /gazebo (http://my-workstation:42193/)
+
+Subscribers: 
+ * /rostopic_117_1574085827847 (http://132.11.11.111:40064/)
+```
+In the above, Publishers is coming from the master and Subscribers are the slaves. So the slaves are confused what ```my-workstation``` is because it was told the master is ```132.11.11.111:40064```. Solution is to add
+
+```132.11.11.111 my-workstation``` to the end of ```/etc/hosts```.
 
 ### ROS2 Installation
 * Instructions [here](https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Install-Debians/)
