@@ -45,6 +45,9 @@ In the above, Publishers is coming from the master and Subscribers are the slave
 
 ```132.11.11.111 my-workstation``` to the end of ```/etc/hosts```.
 
+* Might have to disable firewall on the Ubuntu master ```sudo ufw disable```
+
+
 ### ROS2 Installation
 * Instructions [here](https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Install-Debians/)
 ### Python 3 support for ROS
