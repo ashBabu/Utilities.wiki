@@ -23,8 +23,7 @@ by
 
 #### Testing
 * In the terminal on the master machine, run ```roscore```
-* In the terminal on the slave machine, run ```rostopic list``` and should be able to see ```/rosout```
-```/rosout_agg```.
+* Assuming ```ROS``` is set up in the slave machine, open a terminal, run ```rostopic list``` and should be able to see ```/rosout``` ```/rosout_agg```.
 This establishes the basic connection
 * In the master machine, launch anything, for eg: ``` roslaunch panda_moveit_config demo.launch``` (assuming [franka_ros](https://frankaemika.github.io/docs/installation_linux.html) and [MoveIt](https://moveit.ros.org/install/))
 * In the slave machine, run ```rostopic echo /tf```. This should print the transform continuously on the terminal
