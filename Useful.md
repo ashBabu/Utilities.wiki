@@ -1,3 +1,6 @@
+### [CMTC error](https://github.com/Yixin-Hu/TetWild/issues/22) when catkin_make
+``` sudo apt-get install libcgal-dev ``` 
+
 ### Dual boot in Dell Computers
 **Problems encountered**
 * Hard drive not being detected when trying to boot from the USB ubuntu disk and it tries to install it in the pendrive itself
