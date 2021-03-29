@@ -14,3 +14,4 @@
 * ``` docker run -p 80:5000 kodecloud/simple-webapp```
 * ``` docker run -v /opt/datadir:/var/lib/mysql mysql```   # to store data to external location (```/opt/datadir```) from docker container
 * ``` docker run -e APP_COLOR=blue simple-webapp-color ```   # ```e``` stands for ```export APP_COLOR=blue``` (or setting an environment variable)
+* ```docker build -t nameOfFile .```  
