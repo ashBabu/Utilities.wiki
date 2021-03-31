@@ -10,6 +10,9 @@
 * build the catkin workspace
 ```cd ~/catkin_ws``` ``` catkin build ```
 
+**Note:** might require ```sudo apt-get install ros-melodic-python-orocos-kdl```
+
+
 ### Gazebo error:  Getting Error [Err] [REST.cc:205] Error in REST request
 [Solution:](https://github.com/ros-industrial/universal_robot/issues/412)
 Inside ```~/.ignition/fuel/config.yaml``` replace
