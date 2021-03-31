@@ -1,3 +1,15 @@
+### Install [hrl-kdl](https://amir-yazdani.github.io/post/pykdl/)
+* clone the hrl_kdl repository
+``` git clone https://github.com/gt-ros-pkg/hrl-kdl.git ```
+* install pykd_utils
+``` cd hrl-kdl/pykdl_utils ```   ```python setup.py build```  ```sudo python setup.py install ```
+* install hrl_geom
+``` cd ~/catkin_ws/src/hrl-kdl/hrl_geom/```   ```python setup.py build``` ```sudo python setup.py install```
+* install urdf_parser and urdfdom-py
+``` sudo apt-get install ros-melodic-urdf-parser-plugin ros-melodic-urdfdom-py ```
+* build the catkin workspace
+```cd ~/catkin_ws``` ``` catkin build ```
+
 ### Gazebo error:  Getting Error [Err] [REST.cc:205] Error in REST request
 [Solution:](https://github.com/ros-industrial/universal_robot/issues/412)
 Inside ```~/.ignition/fuel/config.yaml``` replace
