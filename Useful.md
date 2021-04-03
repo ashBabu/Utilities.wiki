@@ -483,6 +483,8 @@ A similar thing can be done using VLC media player and the detailed instructions
 
 ``` ffmpeg -i input1.mp4 -i input2.mp4  -filter_complex hstack output.mp4 ``` for horizontal stack
 
+``` ffmpeg -i sample.avi -q:a 0 -map a sample.mp3 ``` To extract audio from video
+
 ### To have meld compare on right click menu
 
 ```sudo apt-get install nautilus-compare```
