@@ -1,3 +1,8 @@
+### Revert a commit merged with remote
+``` git revert {commit_id}' ```
+
+``` git push origin/upstream branch/master ```
+
 ### Pull a branch which is not merged with master
 
 From [here](https://gist.github.com/adam-p/15413fabef6cffecd897)
