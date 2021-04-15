@@ -1,4 +1,6 @@
 ### Revert a commit merged with remote
+``` git rev-parse HEAD ```  # To get the latest commit id
+
 ``` git revert {commit_id}' ```
 
 ``` git push origin/upstream branch/master ```
