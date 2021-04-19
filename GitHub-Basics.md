@@ -1,3 +1,7 @@
+### To pull all submodules
+``` git submodule update --init --recursive ```
+
+
 ### Revert a commit merged with remote
 ``` git rev-parse HEAD ```  # To get the latest commit id
 
