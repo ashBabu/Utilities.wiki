@@ -1,0 +1,44 @@
+### Tips on writing CMakeLists.txt
+* For custom packages which are built using the command ```sudo make install```, the package name to be used in ```find_package(pkg_name REQUIRED)``` may not be obvious. It should generate a file under ```<install-path>/lib/cmake/<package-name>``` called something like ```<package-name>Config.cmake```
+
+
+### How to install C++ programs in linux
+
+Extract the contents and change in the directory
+```./configure```
+``` make```
+```sudo make install ```
+
+OR for example
+git clone https://gitlab.com/libeigen/eigen.git \
+    && cd eigen \
+    && mkdir build \
+    && cd build \
+    && cmake .. \
+    && make install
+
+
+### Update cmake
+##### Binary
+* ``` sudo apt-get install cmake ```  # may not be the latest
+##### Source
+* Download the latest ```.tar.gz``` version from [here](https://cmake.org/download/)
+* ```cd $CMAKE_DOWNLOAD_PATH```
+* ```./configure ```
+* ```make```
+* ```sudo make install```
+* Might have to reboot
+
+OR
+* ```wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | gpg --dearmor - | sudo tee /etc/apt/trusted.gpg.d/kitware.gpg >/dev/null```
+
+* ``` sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ bionic main'```  # for ubuntu 18.04
+ ``` sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ focal main'```   # for ubuntu 20.04
+
+
+* ```sudo apt update```
+
+* ```sudo apt install kitware-archive-keyring```
+
+* ```sudo rm /etc/apt/trusted.gpg.d/kitware.gpg```
+
