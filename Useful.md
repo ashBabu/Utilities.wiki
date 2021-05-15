@@ -16,17 +16,6 @@
 ### Removing type 3 fonts for IEEE submissions 
 * The error is caused by fonts used in Matplotlib plots. Check out [this article](http://phyletica.org/matplotlib-fonts/). An example plot is available [here](https://github.com/ashBabu/Utilities/blob/master/plots_remove_type3_fonts_IEEE.py)
 
-### Update cmake
-##### Binary
-* ``` sudo apt-get install cmake ```  # may not be the latest
-##### Source
-* Download the latest ```.tar.gz``` version from [here](https://cmake.org/download/)
-* ```cd $CMAKE_DOWNLOAD_PATH```
-* ```./configure ```
-* ```make```
-* ```sudo make install```
-* Might have to reboot
-
 ### Nvidia GPU support for Tensorflow in Ubuntu 18.04 & 16.04
 * [Tensorflow GPU Support: Detailed Instructions](https://www.tensorflow.org/install/gpu#ubuntu_1804_cuda_101)
 * [Troubleshooting](https://forums.developer.nvidia.com/t/libcublas-so-10-0-cannot-be-found/69629)
@@ -36,7 +25,6 @@ Update ```bashrc``` with
 ``` export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64/bin:$LD_LIBRARY_PATH ```
 
 Here, the folder ```cudaa-10.2``` should be appropriate as there could be other cuda versions depending on the GPU that you have
-
 
 ### Updating grup after nvidia driver installation [AskUbuntu](https://askubuntu.com/questions/1048274/ubuntu-18-04-stopped-working-with-nvidia-drivers)
 
@@ -87,7 +75,6 @@ Out: Ash is my name and my age is 20
 print('%s is my name and my age is %.4d' % (s, d))
 Out: Ash is my name and my age is 0020
 ```
-
 
 ### To get control of gnome settings
 ``` sudo apt install gnome-tweak-tool ```
@@ -182,8 +169,6 @@ export PYTHONPATH=/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 * ``` pip install --user ipykernel ```
 
 * ``` python -m ipykernel install --user --name=env_name ```
-
-
 
 
 ### CUPS not showing username and password
@@ -412,13 +397,6 @@ If the above slycot installation doesnt work, follow
 output: 16768 pts/17   Sl+    0:00 python controller.py
 
 ``` kill -9 16768```
-
-### How to install C++ programs in linux
-
-Extract the contents and change in the directory
-```./configure```
-``` make```
-```sudo make install ```
 
 ### SSH connection to franka2
 Install ssh server from [here](https://help.ubuntu.com/lts/serverguide/openssh-server.html.en)
