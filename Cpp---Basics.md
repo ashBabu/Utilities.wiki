@@ -1,3 +1,7 @@
+### Book references:
+* [Comprehensive List From StackOverFLow](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
+* [Rule of Three/Five](https://en.wikipedia.org/wiki/Rule_of_three_%28C%2B%2B_programming%29)
+
 ### Tips on writing CMakeLists.txt
 * For custom packages which are built using the command ```sudo make install```, the package name to be used in ```find_package(pkg_name REQUIRED)``` may not be obvious. It should generate a file under ```<install-path>/lib/cmake/<package-name>``` called something like ```<package-name>Config.cmake```
 
