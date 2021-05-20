@@ -3,7 +3,10 @@
 ```roslaunch rviz_camera_stream demo.launch```\
 get ```git clone https://bitbucket.org/theconstructcore/rviz_camera_stream_examples_tc.git```\
 open ```/rviz_camera_stream_examples_tc/rviz_camera_stream_examples_tc/box_bot_app/index_custom_1.html``` in google chrome \
-might have to install [roslibjs](https://github.com/RobotWebTools/roslibjs)
+might have to install [roslibjs](https://github.com/RobotWebTools/roslibjs)\
+**Very Useful**
+[roslibjs examples](https://github.com/RobotWebTools/roslibjs/tree/develop/examples) ## check out simple.html \
+
 
 **Other useful links**
 
