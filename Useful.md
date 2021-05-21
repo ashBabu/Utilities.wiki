@@ -1,3 +1,8 @@
+### Fails to find [Eigen](https://github.com/opencv/opencv/issues/14868)
+for example ```#include <Eigen/Core>``` throws error but can be rectified using ```#include <eigen3/Eigen/Core>```\
+Another approach is\
+``` sudo ln -s /usr/include/eigen3/Eigen /usr/include/Eigen ```
+
 ### [CMTC error](https://github.com/Yixin-Hu/TetWild/issues/22) when catkin_make
 ``` sudo apt-get install libcgal-dev ``` 
 
