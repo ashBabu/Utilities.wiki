@@ -1,3 +1,19 @@
+### Name a terminal [here](https://askubuntu.com/questions/22413/how-to-change-gnome-terminal-title)
+
+Comment out the following from ```.bashrc```
+```shell
+case "$TERM" in
+xterm*|rxvt*)
+    # JEFFYEE REMOVED because it makes commands to title() not work
+    #PS1="\[\e]0;${debian_chroot:+($debian_chroot)}\u@\h: \w\a\]$PS1"
+    ;;
+*)
+    ;;
+esac
+```
+
+* ```PROMPT_COMMAND='echo -ne "\033]0;SOME TITLE HERE\007"'```
+
 ### Fails to find [Eigen](https://github.com/opencv/opencv/issues/14868)
 for example ```#include <Eigen/Core>``` throws error but can be rectified using ```#include <eigen3/Eigen/Core>```\
 Another approach is\
