@@ -1,6 +1,8 @@
-### To pull all submodules
-``` git submodule update --init --recursive ```
-
+### To pull all submodules [here](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
+``` git submodule update --init --recursive ```\
+OR\
+``` git submodule init```\
+``` git submodule update```
 
 ### Revert a commit merged with remote
 ``` git rev-parse HEAD ```  # To get the latest commit id
