@@ -1,3 +1,10 @@
+### Merge a branch with upstream
+*. First commit the changes on the current branch\
+*. ```git fetch 'branch_name'```\
+*. ```git merge upstream/branch_name```\
+*. If needed push the changes
+
+
 ### To pull all submodules [here](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 ``` git submodule update --init --recursive ```\
 OR\
