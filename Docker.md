@@ -1,3 +1,29 @@
+### ROS with Docker
+* To pull latest ROS (as of now ROS2 Foxy) [from here](https://wiki.ros.org/docker/Tutorials/Docker)\
+ ```sudo docker pull ros```
+* Docker is a headless machine. Hence to instruct docker to use the Host's display and run docker\
+ ```sudo docker run -it --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" ros```
+* The above will create a new user-like in terminal with ```root<container_id>```. However for GUI applications, might need to run ```xhost +local:root``` from the HOST's terminal. [more details](https://wiki.ros.org/docker/Tutorials/GUI). Using  ```xhost +local:root```  is **NOT** recommended
+* ```ros2 topic list``` which gives ``` /parameter_events```  ```/rosout ```
+* ```sudo apt-get update```\
+If there is an error for the above command with ```GPG key error for Open Robotics```, then run ```sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654``` 
+* To install in the docker\
+```sudo apt-get install ros-${ROS_DISTRO}-turtlesim```
+* ``` ros2 run turtlesim turtlesim_node ```
+* ``` sudo docker exec -it <container_id> bash ``` to get new terminal in docker
+* In a new docker terminal, ``` ros2 run turtlesim turtle_teleop_key ```. Can use arrow keys to control the turtlebot
+* ``` sudo docker ps -a``` to list all docker containers
+
+* [Info on ROS2 on remote machine](https://answers.ros.org/question/363258/ros2-run-rviz-on-remote-machine/)
+* The error libGL error: No matching fbConfigs or visuals found can be fixed with:
+* ```export LIBGL_ALWAYS_INDIRECT=1```
+* The error libGL error: failed to load driver: swrast can be fixed with:\
+```sudo apt-get install -y mesa-utils libgl1-mesa-glx```
+* Press ```Ctrl + D```to exit a docker container
+* To save changes to the docker container, first exit docker and in the HOST's terminal run\
+``` sudo docker commit container_id commit_name ```
+
+
 ### Docker commands
 **might have to add ```sudo``` before running ```docker```**
 * ``` docker version ```
