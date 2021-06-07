@@ -23,8 +23,9 @@ for example
 ``` cd eigen ```\
 ``` mkdir build ```\
 ``` cd build ```\
-``` cmake .. ```\
-``` make install ```
+``` cmake .. ```
+
+``` make install DESTDIR=/path/to/your/destination```  OR ```sudo make install``` 
 
 
 ### Update cmake
