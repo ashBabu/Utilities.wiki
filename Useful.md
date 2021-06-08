@@ -1,3 +1,11 @@
+### Change look of terminal
+```bash
+parse_git_branch() {
+     git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
+}
+export PS1="[\[\033[01;31m\]\u\[\033[m\]@\[\033[01;34m\]\h\[\033[m\]] [\[\033[m\]\w\[\033[m\]]\[\033[33m\]\$(parse_git_branch)\[\033[00m\] \[\033[01m\]-\[\033[m\] "
+```
+
 ### Name a terminal [here](https://askubuntu.com/questions/22413/how-to-change-gnome-terminal-title)
 
 Comment out the following from ```.bashrc```
