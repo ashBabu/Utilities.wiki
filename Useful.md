@@ -1,4 +1,8 @@
-### Change look of terminal
+# Change password via terminal
+* ``` sudo passwd $whoami ```
+
+
+### Change look of terminal to parse and display git 
 ```bash
 parse_git_branch() {
      git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
