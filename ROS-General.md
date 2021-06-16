@@ -1,3 +1,14 @@
+### ROS lookup Transform
+``` python
+self.listener = tf.TransformListener()
+self.listener.waitForTransform("base_link", "perception_link", rospy.Time(0), rospy.Duration(2.0))
+self.trans, self.rot = self.listener.lookupTransform(target_frame="base_link",
+                                                             source_frame="perception_link", time=rospy.Time(0))
+```
+**NOTE:** The above indicates:- self.trans = translation of the origin of perception_link from base_link\
+         self.rot = rotation of the perception_link frame wrt the base_link frame
+
+
 ### Install [hrl-kdl](https://amir-yazdani.github.io/post/pykdl/)
 * clone the hrl_kdl repository
 ``` git clone https://github.com/gt-ros-pkg/hrl-kdl.git ```
