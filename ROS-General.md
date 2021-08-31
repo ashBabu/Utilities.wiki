@@ -123,7 +123,7 @@ In the above, Publishers is coming from the master and Subscribers are the slave
 ```
 
 ### Install ros dependencies in catkin_ws
-1. ``` rosdep install --from-paths src --ignore-src --rosdistro kinetic ``` inside your ``` catkin_ws ```
+1. ``` rosdep install --from-paths src --ignore-src -r -y --rosdistro melodic ``` inside your ``` catkin_ws ```
 
 ### Display urdf file in rviz
 * ```sudo apt-get install ros-melodic-xacro```
