@@ -338,16 +338,13 @@ After installing anaconda, by default the terminal appears to have ``` (base) us
 ``` conda config --set auto_activate_base False ```
 
 ### Texlive Texworks and Texstudio installation
-[Texlive](http://tipsonubuntu.com/2016/09/16/install-tex-live-2016-ubuntu-16-04-14-04/)
+[Texlive](https://askubuntu.com/questions/1227684/installing-the-latest-texlive-via-command-line-on-ubuntu-18-04-lts-virtual-machi)
 [TexStudio](http://ubuntuhandbook.org/index.php/2018/07/texstudio-2-12-10-released/)
 
-``` sudo add-apt-repository ppa:jonathonf/texlive ```  for texlive
-
-``` sudo add-apt-repository ppa:sunderme/texstudio ``` for texstudio
-
-``` sudo apt update && sudo apt install texlive-full ```
-
-``` sudo apt-get install texworks texstudio ```
+```
+sudo add-apt-repository ppa:jonathonf/texlive-2019
+sudo apt-get install texlive
+```
 
 ### update python libraries to search for 
 ``` sudo update-alternatives --config python3 ```
