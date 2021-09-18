@@ -6,6 +6,10 @@
 ### Start the camera
 * ``` roslaunch realsense2_camera rs_camera.launch filters:=pointcloud ```
 
+OR
+
+* ``` roslaunch realsense2_camera rs_camera.launch align_depth:=true ```
+
 * ``` rosrun rviz rviz```
 
 * Add ```PointCloud2-->/camera/depth/color/points```
