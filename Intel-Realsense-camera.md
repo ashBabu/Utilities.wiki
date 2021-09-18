@@ -4,7 +4,7 @@
 * ``` sudo apt-get install ros-$ROS_DISTRO-realsense2-description ```
 
 ### Start the camera
-* ``` roslaunch realsense2_camera rs_camera.launch ```
+* ``` roslaunch realsense2_camera rs_camera.launch filters:=pointcloud ```
 
 * ``` rosrun rviz rviz```
 
