@@ -1,3 +1,12 @@
+`git fetch origin --prune`  # will delete all the branches
+
+`git merge --no-ff branch_name`  # will have all the commit histories
+
+### Stashing 
+* `git stash pop`  # to get back the stashed
+* `git stash drop`  # to remove the stashed
+
+
 ### Merge a branch with upstream
 *. First commit the changes on the current branch\
 *. ```git fetch 'branch_name'```\
