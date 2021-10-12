@@ -1,3 +1,29 @@
+### Some fixes to common errors (for simulation)
+* ```Action client not connected ``` ; ```Controller spawner could not find the expected ROS controller interface```
+
+These issues are mainly because of the namespace in the ```controllers.yaml``` file and the `libgazebo_ros_control` package
+```xml
+    <gazebo>
+        <plugin name="gazebo_ros_control" filename="libgazebo_ros_control.so">  <!-- libgazebo_ros_control.so is generated in devel/lib after compilation -->
+            <robotSimType>gazebo_ros_control/DefaultRobotHWSim</robotSimType>
+            <legacyModeNS>true</legacyModeNS>
+            <robotNamespace>${arm_type}</robotNamespace>
+        </plugin>
+    </gazebo>
+```
+If the `controllers.yaml` file is in namespace `scara_arm` as shown below, then `${arm_type}` should be `scara_arm` as well
+```yaml
+scara_arm:
+   position_joint_trajectory_controller:
+    type: "position_controllers/JointTrajectoryController"
+    joints:
+      - arm_joint_0
+      - arm_joint_1
+      - arm_joint_2
+    state_publish_rate: 150
+```
+
+
 ### USB Camera integration in ROS
 ``` sudo apt-get install ros-melodic-usb-cam``` \
 ``` roslaunch usb_cam usb_cam-test.launch ```
