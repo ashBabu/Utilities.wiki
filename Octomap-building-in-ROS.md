@@ -8,7 +8,7 @@ Clone [octo_mapping](https://github.com/OctoMap/octomap_mapping) and build using
 The procedures for building an octmap for visualization in Rviz are follows:
 
 1. ``` roslaunch camera_setup start_cameras.launch ```  # to launch the kinect 3D sensor [here](https://github.com/shyamashi/automato/tree/master/kinect_calibration/launch). Read the readme to create the camera_setup package
-2. ```roslaunch octomap_server octomap_mapping.launch ``` # 2 things need to be changed 1) frame_id   2) remap cloud_in. check the forked octomap_mapping.launch [here](https://github.com/shyamashi/octomap_mapping/blob/kinetic-devel/octomap_server/launch/octomap_mapping.launch)
+2. ```roslaunch octomap_server octomap_mapping.launch ``` # 2 things need to be changed 1) frame_id   2) remap cloud_in. check the forked octomap_mapping.launch [here](https://github.com/ashBabu/panda_moveit_config_ash/blob/master/launch/demo_promp.launch#L32)
 3. ``` rosrun rviz rviz```
 4. Add MarkerArray in Rviz and select the topic as '/occupied_cells_vis_array'. Set the same frame_id above (in 2) in the Global option --> Fixed frame in Rviz
 5. ```rosrun octomap_server octomap_saver -f map_name.bt (or .ot)``` # to save the octomap
