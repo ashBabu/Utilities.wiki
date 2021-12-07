@@ -18,5 +18,11 @@ After building opencv,
 * Open with CLion by ```Load CMake Project``` of the ```CMakeLists.txt``` under the ```samples``` folder
 * This will load ```example_dnn_object_detection``` but requires certain command line arguments
 * Run ```example_dnn_object_detection --config=/home/ash/Ash/repo/librealsense/wrappers/opencv/ash-yolov4/models/yolov4.cfg --model=/home/ash/Ash/repo/librealsense/wrappers/opencv/ash-yolov4/models/yolov4.weights --classes=/home/ash/Ash/repo/librealsense/wrappers/opencv/ash-yolov4/coco.names --width=416 --height=416 --scale=0.00392 --rgb``` where the arguments are to be set in ```Run--> Program arguments ``` 
-* [Reference](https://docs.opencv.org/4.x/da/d9d/tutorial_dnn_yolo.html)
+
+### References
+* [From OpenCV](https://docs.opencv.org/4.x/da/d9d/tutorial_dnn_yolo.html)
+* [2](https://gist.github.com/YashasSamaga/e2b19a6807a13046e399f4bc3cca3a49)
+* [TensorRT Yolov4](https://github.com/NVIDIA-AI-IOT/yolov4_deepstream)
+* [4](https://github.com/kiyoshiiriemon/yolov4_darknet)
+
 
