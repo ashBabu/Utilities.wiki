@@ -1,3 +1,10 @@
+### Python/python3 command not found
+```sudo apt-get install python/python3```
+
+Try `python` or `python2` `python2.7`, `python3`, `python 3.6`. Depending upon the `python` version, one of these should work but a `symlink` is wrong or missing.
+```sudo rm /usr/bin/python3``` ```sudo ln -s /usr/bin/python3.6 /usr/bin/python3```
+
+
 ### Install Cuda using [APT](https://www.tensorflow.org/install/gpu)
 
 ### Install [latest Nvidia Drivers](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux)
