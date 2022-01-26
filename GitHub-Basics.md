@@ -1,4 +1,12 @@
-`git fetch origin --prune`  # will delete all the branches
+### To pull all git branches locally
+`git branch -r | grep -v '\->' | sed "s,\x1B\[[0-9;]*[a-zA-Z],,g" | while read remote; do git branch --track "${remote#origin/}" "$remote"; done`
+
+`git fetch --all`  # just for completeness
+
+`git pull --all`
+
+------------------------
+`git fetch origin --prune`  # will delete all the branches locally that are deleted from remote
 
 `git merge --no-ff branch_name`  # will have all the commit histories
 
