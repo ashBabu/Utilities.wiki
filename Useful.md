@@ -1,3 +1,11 @@
+### [Increase swap size](https://askubuntu.com/questions/1075505/how-do-i-increase-swapfile-in-ubuntu-18-04)
+* `sudo swapoff /swapfile`   `sudo rm  /swapfile`
+* ` sudo fallocate -l 15G /swapfile `
+* ` sudo chmod 600 /swapfile `
+* ` sudo mkswap /swapfile `
+* ` sudo swapon /swapfile `   or reboot
+
+
 ### Python/python3 command not found
 ```sudo apt-get install python/python3```
 
