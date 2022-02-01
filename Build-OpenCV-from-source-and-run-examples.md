@@ -9,7 +9,7 @@
 * ```make -j8```
 * ``` sudo make install ```
 
-**Note:** There is a high chance that if there's any existing OpenCV installations (maybe ros specific), make sure to uninstall with ``` sudo apt-get remove opencv* libopencv* ``` ```sudo apt remove libopencv-dev python3-opencv```. Check again if there are existing installations using ``` dpkg -l | grep libopencv ``` and ``` pkg-config --libs opencv ``` and ```pkg-config --modversion opencv ```. All the above should return none. After the installation ```pkg-config --modversion opencv ``` will show ```opencv 3.4```. Then compile ```librealsense```. Since by now, ROS would have stopped working, so go to ```catkin_ws``` and use ``` rosdep install --from-paths src --ignore-src -r -y``` from ```catkin_ws``` to re-install all ros dependencies
+**Note:** There is a high chance that if there's any existing OpenCV installations (maybe ros specific), make sure to uninstall with ``` sudo apt-get remove opencv* libopencv* ``` ```sudo apt remove libopencv-dev python3-opencv```. Check again if there are existing installations using ``` dpkg -l | grep libopencv ``` and ``` pkg-config --libs opencv ``` and ```pkg-config --modversion opencv ```. All the above should return none. After the installation ```pkg-config --modversion opencv ``` will show ```opencv 3.4.16```. Then compile ```librealsense```. Since by now, ROS would have stopped working, so go to ```catkin_ws``` and use ``` rosdep install --from-paths src --ignore-src -r -y``` from ```catkin_ws``` to re-install all ros dependencies
 
 ### Running object detection example
 
