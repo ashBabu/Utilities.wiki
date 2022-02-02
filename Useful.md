@@ -18,7 +18,7 @@ Try `python` or `python2` `python2.7`, `python3`, `python 3.6`. Depending upon t
 ### Install [latest Nvidia Drivers](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux)
 * ``` ubuntu-drivers devices ```
 * ``` sudo ubuntu-drivers autoinstall```  OR ``` sudo apt install nvidia-driver-440 ```
-* ```sudo reboot```
+* ```sudo reboot now```
 
 
 # Change password via terminal
