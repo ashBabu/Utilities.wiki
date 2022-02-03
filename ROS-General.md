@@ -1,3 +1,7 @@
+### A simple color thresholding for object detection in ROS
+* The example can be found [here](https://github.com/ashBabu/Utilities/blob/master/ros_opencv_obj_detection.py)
+
+
 ### Some fixes to common errors (for simulation)
 * ```Action client not connected ``` ; ```Controller spawner could not find the expected ROS controller interface```
 
