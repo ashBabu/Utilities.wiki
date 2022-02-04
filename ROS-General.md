@@ -1,5 +1,5 @@
 ### A simple color thresholding for object detection in ROS
-* The example can be found [here](https://github.com/ashBabu/Utilities/blob/master/ros_opencv_obj_detection.py)
+* The example can be found [here](https://github.com/ashBabu/Utilities/blob/master/StrawberryDetection.py)
 
 
 ### Some fixes to common errors (for simulation)
