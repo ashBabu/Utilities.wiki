@@ -10,6 +10,10 @@ might have to install [roslibjs](https://github.com/RobotWebTools/roslibjs)\
 
 **Other useful links**
 
+https://webviz.io/  ## Seems very promising
+
+https://rapyuta-robotics.github.io/zethus/
+
 https://roboticsknowledgebase.com/wiki/tools/stream-rviz/
 
 https://github.com/RobotWebTools
