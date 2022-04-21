@@ -1,3 +1,16 @@
+### Case with multiple nodes publishing on a topic
+[from here](https://roboticsbackend.com/ros-topic-command-line-tools-practical-example-rostopic-and-rosmsg/)
+
+Set the node as `anonymous` by changing the line:
+
+`rospy.init_node("counter_publisher")`
+
+to:
+
+`rospy.init_node("counter_publisher", anonymous=True)`
+
+This would spawn as many “counter_publisher” nodes as you want, each one publishing on the “/counter” topic.
+
 ### A simple color thresholding for object detection in ROS
 * The example can be found [here](https://github.com/ashBabu/Utilities/blob/master/StrawberryDetection.py)
 
