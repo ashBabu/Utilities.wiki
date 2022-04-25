@@ -1,6 +1,6 @@
 ### Compiling [librealsense](https://github.com/IntelRealSense/librealsense) from source to work with [OpenCV](https://docs.opencv.org/3.4/d7/d9f/tutorial_linux_install.html) 
 #### [Detailed Installation Instructions](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md)
-* librealsense SDK needs **OpenCV 3.4**  (as on 06/12/2021)
+* librealsense SDK needs **OpenCV 3.4** ([here](https://github.com/IntelRealSense/librealsense/blob/master/wrappers/opencv/readme.md#linux)) (as on 06/12/2021)
 * [Build OpenCV from Source](https://github.com/ashBabu/Utilities/wiki/Build-OpenCV-from-source)
 * ``` sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade ```
 * ``` git clone https://github.com/IntelRealSense/librealsense.git ```
