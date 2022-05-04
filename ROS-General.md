@@ -71,6 +71,8 @@ self.trans, self.rot = self.listener.lookupTransform(target_frame="base_link",
 * build the catkin workspace
 ```cd ~/catkin_ws``` ``` catkin build ```
 
+The line `from pykdl_utils.kdl_kinematics import KDLKinematics` needs the folder pykdl_utils inside the root for this line to work
+
 **Note:** might require ```sudo apt-get install ros-melodic-python-orocos-kdl```
 
 
