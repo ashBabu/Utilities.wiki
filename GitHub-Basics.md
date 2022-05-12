@@ -1,3 +1,9 @@
+### To change the base of a branch [here](https://stackoverflow.com/questions/10853935/change-branch-base)
+lets say branch `current` has base branch named `old_base` . To change the base to a branch named `new_base` , 
+
+* `git checkout current`
+* `git rebase --onto new_base old_base current`
+
 ### To pull all git branches locally
 `git branch -r | grep -v '\->' | sed "s,\x1B\[[0-9;]*[a-zA-Z],,g" | while read remote; do git branch --track "${remote#origin/}" "$remote"; done`
 
