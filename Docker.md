@@ -2,6 +2,7 @@
 * `docker pull personalrobotics/ros-openrave`
 * `docker ps -a` and find the `container_name` under IMAGE
 * `docker run -it --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" container_name` to get a docker terminal
+* To get access to a file in the computer inside docker "docker  run  -v 'pwd':'pwd' -w 'pwd' -i -t  container_name pwd". More details [here](https://docs.docker.com/engine/reference/commandline/run/#mount-volume--v---read-only)
 * The tutorial described [here](http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/ikfast/ikfast_tutorial.html) should ideally work with personalrobotics docker image but **have not tested fully**
 
 * Useful links [1](https://answers.ros.org/question/263925/generating-an-ikfast-solution-for-4-dof-arm/), 
