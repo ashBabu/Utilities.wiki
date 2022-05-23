@@ -1,3 +1,16 @@
+### Generate IKFast using Docker (incomplete)
+* `docker pull personalrobotics/ros-openrave`
+* `docker ps -a` and find the `container_name` under IMAGE
+* `docker run -it --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" container_name` to get a docker terminal
+* The tutorial described [here](http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/ikfast/ikfast_tutorial.html) should ideally work with personalrobotics docker image but **have not tested fully**
+
+* Useful links [1](https://answers.ros.org/question/263925/generating-an-ikfast-solution-for-4-dof-arm/), 
+[2](https://github.com/ros-planning/moveit_tutorials/issues/187)
+
+The command `rosrun moveit_kinematics auto_create_ikfast_moveit_plugin.sh --iktype Transform6D $MYROBOT_NAME.urdf <planning_group_name> <base_link> <eef_link>` described [here](https://ros-planning.github.io/moveit_tutorials/doc/ikfast/ikfast_tutorial.html#generate-ikfast-moveit-plugin) is erroring out with some sympy issues.
+
+
+
 ### ROS with Docker
 * To pull latest ROS (as of now ROS2 Foxy) [from here](https://wiki.ros.org/docker/Tutorials/Docker)\
  ```sudo docker pull ros```
