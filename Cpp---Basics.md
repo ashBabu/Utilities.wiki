@@ -14,6 +14,7 @@ Extract the contents and change in the directory
 ```./configure```\
 ``` make```\
 ```sudo make install ```
+```sudo ldconfig```
 
 OR 
 
