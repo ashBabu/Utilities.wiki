@@ -1,3 +1,19 @@
+### Installing CLion to work with ROS (not to open from terminal every time)
+* remove existing installations
+   * `sudo snap remove clion`
+   * `sudo find / -iname "*JetBrains*"`
+   * will have to manually deleted all JetBrains folders
+* Download [CLion](https://www.jetbrains.com/clion/download/#section=linux) and extract the `clion.xxx.` folder
+* `sudo mv /path/to/clion.xxx /opt`
+* `cd /opt/clion.xxx/bin`
+* `./clion.sh`  ## set all the login stuff here for license and open a project
+* Once clion is opened, create a `Desktop Entry`. This can be done by `Help-->FindAction` and search for Desktop Entry. Close CLion
+* `cd /usr/share/applications/`
+* `subl jetbrains-clion.desktop`
+* Add `bash -i -c ` to the `Exec` (`Exec=bash -i -c "/opt/clion-2022.1.2/bin/clion.sh" %f`)
+* Open `CLion` from anywhere and is good to go
+
+
 ### [Increase swap size](https://askubuntu.com/questions/1075505/how-do-i-increase-swapfile-in-ubuntu-18-04)
 * `sudo swapoff /swapfile`   `sudo rm  /swapfile`
 * ` sudo fallocate -l 15G /swapfile `
