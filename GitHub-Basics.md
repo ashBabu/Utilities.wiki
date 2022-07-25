@@ -1,3 +1,15 @@
+### Not able to clone repos
+[solution](https://stackoverflow.com/questions/15589682/ssh-connect-to-host-github-com-port-22-connection-timed-out)
+
+``` sudo nano ~/.ssh/config ```
+
+And add the following
+```
+Host github.com
+ Hostname ssh.github.com
+ Port 443
+```
+
 ### To change the base of a branch [here](https://stackoverflow.com/questions/10853935/change-branch-base)
 lets say branch `current` has base branch named `old_base` . To change the base to a branch named `new_base` , 
 
