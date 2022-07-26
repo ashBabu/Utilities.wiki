@@ -5,7 +5,7 @@
 * [optional] ``` git clone git@github.com:opencv/opencv_contrib.git ```
 * ``` git checkout 3.4 ```
 * ``` cd ~/opencv &&  mkdir build &&  cd build```
-* ``` cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_GENERATE_PKGCONFIG=YES  OPENCV_EXTRA_MODULES_PATH=~/.../opencv_contrib/modules/> BUILD_EXAMPLES=true .. ```
+* ``` cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_GENERATE_PKGCONFIG=YES  OPENCV_EXTRA_MODULES_PATH=~/.../opencv_contrib/modules/ BUILD_EXAMPLES=true .. ```
 * ```make -j8```
 * ``` sudo make install ```
 
