@@ -1,3 +1,10 @@
+### Virtual environment
+* `sudo apt install virtualenv`
+* `virtualenv venv` to create new virtual environment called 'venv' 
+* `source venv/bin/activate`
+* `pip install -r requirements.txt`
+
+### Conda
 * Detailed instructions available [here](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#building-identical-conda-environments)
 
 The highlights are
