@@ -13,6 +13,15 @@
 * Add `bash -i -c ` to the `Exec` (`Exec=bash -i -c "/opt/clion-2022.1.2/bin/clion.sh" %f`)
 * Open `CLion` from anywhere and is good to go
 
+**Note:** Clion once closed wont open again with the `-i` option with `bash` command in the `Exec`. So tried [this answer](https://askubuntu.com/questions/542152/desktop-file-with-bashrc-environment) and changed `Exec=bash -c "source ~/.bashrc && /opt/clion-2022.1.3/bin/clion.sh %f"` and it works now. Also, the following in `.bashrc` needs to be commented out
+```
+ case $- in
+     *i*) ;;
+       *) return;;
+ esac
+```
+
+
 
 ### [Increase swap size](https://askubuntu.com/questions/1075505/how-do-i-increase-swapfile-in-ubuntu-18-04)
 * `sudo swapoff /swapfile`   `sudo rm  /swapfile`
