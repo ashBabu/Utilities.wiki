@@ -1,3 +1,11 @@
+### Add docker to user group
+* `sudo service docker start`
+
+The following command will ensure that you can run docker with your user account (adding $USER to the docker group):
+
+* `sudo usermod -a -G docker $USER`
+
+
 ### Generate IKFast using Docker (incomplete)
 * `docker pull personalrobotics/ros-openrave`
 * `docker ps -a` and find the `container_name` under IMAGE
