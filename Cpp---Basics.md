@@ -1,3 +1,6 @@
+### install ccmake
+* `sudo apt install cmake-curses-gui`
+
 ### Book references:
 * [Comprehensive List From StackOverFLow](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
 * [Rule of Three/Five](https://en.wikipedia.org/wiki/Rule_of_three_%28C%2B%2B_programming%29)
