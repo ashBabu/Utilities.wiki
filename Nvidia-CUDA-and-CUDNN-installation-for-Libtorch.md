@@ -6,7 +6,7 @@ wget https://developer.download.nvidia.com/compute/cuda/11.7.0/local_installers/
 sudo dpkg -i cuda-repo-ubuntu1804-11-7-local_11.7.0-515.43.04-1_amd64.deb
 sudo cp /var/cuda-repo-ubuntu1804-11-7-local/cuda-*-keyring.gpg /usr/share/keyrings/
 sudo apt-get update
-sudo apt-get -y install cuda
+sudo apt-get -y install cuda  ## this could be sudo apt-get install cuda-11-7
 ```
 This `.deb` file is installed and it should produce a `/usr/local/cuda11.7/` folder. Then the CMakeLists.txt will be like
 ```
