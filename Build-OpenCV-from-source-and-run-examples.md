@@ -6,7 +6,7 @@
 * ``` git checkout 4.x ```
 * ``` cd ~/opencv &&  mkdir build &&  cd build```
 * ``` cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_GENERATE_PKGCONFIG=YES  OPENCV_EXTRA_MODULES_PATH=~/.../opencv_contrib/modules/ BUILD_EXAMPLES=true .. ```
-* ```make -j8```
+* ```make -j$(nproc)```
 * ``` sudo make install ``` if need to install else in `CMakeLists.txt`, add the following `set(OpenCV_DIR "/path_to_/opencv/build")` `find_package(OpenCV x.y REQUIRED )` where `x.y` is the version, for instance 4.6 or `find_package(OpenCV REQUIRED )` should also work.
 
 ### To build OpenCV with [CUDA](https://github.com/opencv/opencv/pull/14206#issuecomment-1246441931)
