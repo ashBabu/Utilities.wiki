@@ -1,13 +1,16 @@
 ### Follow the below procedures.
 
 * ``` git clone git@github.com:opencv/opencv.git ``` 
-* ``` git checkout 3.4 ```
+* ``` git checkout 4.x ```
 * [optional] ``` git clone git@github.com:opencv/opencv_contrib.git ```
-* ``` git checkout 3.4 ```
+* ``` git checkout 4.x ```
 * ``` cd ~/opencv &&  mkdir build &&  cd build```
 * ``` cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_GENERATE_PKGCONFIG=YES  OPENCV_EXTRA_MODULES_PATH=~/.../opencv_contrib/modules/ BUILD_EXAMPLES=true .. ```
 * ```make -j8```
-* ``` sudo make install ```
+* ``` sudo make install ``` if need to install else in `CMakeLists.txt`, add the following `set(OpenCV_DIR "/path_to_/opencv/build")` `find_package(OpenCV x.y REQUIRED )` where `x.y` is the version, for instance 4.6 or `find_package(OpenCV REQUIRED )` should also work.
+
+### To build OpenCV with [CUDA](https://github.com/opencv/opencv/pull/14206#issuecomment-1246441931)
+* ``` cmake -D WITH_CUDA=ON  OPENCV_EXTRA_MODULES_PATH=~/.../opencv_contrib/modules/ .. ``` # dont enable other flags
 
 **Note:** There is a high chance that if there's any existing OpenCV installations (maybe ros specific), make sure to uninstall with ``` sudo apt-get remove opencv* libopencv* ``` ```sudo apt remove libopencv-dev python3-opencv```. Check again if there are existing installations using ``` dpkg -l | grep libopencv ``` and ``` pkg-config --libs opencv/opencv4 ``` and ```pkg-config --modversion opencv/opencv4 ```. All the above should return none. After the installation ```pkg-config --modversion opencv/opencv4 ``` will show ```opencv 3/4.4.16```. Then compile ```librealsense```. Since by now, ROS would have stopped working, so go to ```catkin_ws``` and use ``` rosdep install --from-paths src --ignore-src -r -y``` from ```catkin_ws``` to re-install all ros dependencies
 
