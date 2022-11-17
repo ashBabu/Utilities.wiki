@@ -1,3 +1,27 @@
+### Best resource on Modern CMake
+Available [here](https://hsf-training.github.io/hsf-training-cmake-webpage/)
+
+#### 1. Build [explanation](https://hsf-training.github.io/hsf-training-cmake-webpage/02-building/index.html)
+```
+cmake -S . -B build
+cmake --build build
+cmake --build build -t test
+```
+#### 2. Write first CMakeLists.txt [explanation](https://hsf-training.github.io/hsf-training-cmake-webpage/03-cmakelists/index.html)
+```
+cmake_minimum_required(VERSION 3.15...3.21)
+
+project(MyProject
+  VERSION
+    1.0
+  DESCRIPTION
+    "Very nice project"
+  LANGUAGES
+    CXX
+)
+
+add_executable(myexample simple.cpp)
+```
 ### install ccmake
 * `sudo apt install cmake-curses-gui`
 
