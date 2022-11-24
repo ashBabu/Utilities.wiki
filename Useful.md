@@ -569,6 +569,8 @@ A similar thing can be done using VLC media player and the detailed instructions
 
 ### To have meld compare on right click menu
 
-```sudo apt-get install nautilus-compare```
+`sudo apt-get install -y meld` ## for ubuntu 20.04
+
+```sudo apt-get install nautilus-compare```  ## for ubuntu 18.04
 
 ``` nautilus -q ```
