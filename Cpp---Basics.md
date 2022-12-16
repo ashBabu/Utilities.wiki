@@ -1,3 +1,5 @@
+### [unary predicate ](https://stackoverflow.com/questions/50450373/how-do-i-define-a-unary-predicate-for-copy-if-etc-in-c)
+
 ### Best resource on Modern CMake
 Available [here](https://hsf-training.github.io/hsf-training-cmake-webpage/)
 
