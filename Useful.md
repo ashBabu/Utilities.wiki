@@ -1,3 +1,10 @@
+###Errors were encountered while processing:  /var/cache/apt/archives/python3-catkin-pkg-modules_0.5.2-1_all.deb
+
+`sudo dpkg -i --force-overwrite python3-catkin-pkg-modules_0.5.2-1_all.deb`
+
+`sudo apt-get -f install`
+
+
 ### Install [CMake](https://apt.kitware.com/)
 Now CMake developer team in Kitware Inc provides APT repositiory. It allows you to install latest CMake via apt-get.
 
