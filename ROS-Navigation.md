@@ -63,3 +63,30 @@ In Terminal 3, launch rviz
 * ``` roslaunch rtabmap_ros rtabmap.launch rtabmap_args:="--delete_db_on_start" depth_topic:=/camera/aligned_depth_to_color/image_raw rgb_topic:=/camera/color/image_raw camera_info_topic:=/camera/color/camera_info approx_sync:=false rviz:=true ```
 
 
+## Turtlebot3 navigation with Rtabmap
+
+* Install [turtlebot3(https://automaticaddison.com/how-to-launch-the-turtlebot3-simulation-with-ros/) or as below
+
+* `cd ~/catkin_ws/src/`
+* `git clone https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git`
+* `git clone https://github.com/ROBOTIS-GIT/turtlebot3.git`
+* `cd ~/catkin_ws && catkin_make`
+* `gedit ~/.bashrc`
+* `export TURTLEBOT3_MODEL=burger`  # or `Waffle` or `WafflePi`
+* `source ~/.bashrc`
+* `cd ~/catkin_ws/src/`
+* `git clone https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git`
+* `cd ~/catkin_ws && catkin_make`
+
+#### Install Rtabmap
+
+* `sudo apt install ros-$ROS_DISTRO-rtabmap-ros`
+* `sudo apt-get install ros-noetic-octomap-rviz-plugins`
+
+From the bottom [here](http://wiki.ros.org/rtabmap_ros/Tutorials/MappingAndNavigationOnTurtlebot)
+
+* `roslaunch turtlebot3_gazebo turtlebot3_world.launch`
+* `roslaunch rtabmap_ros demo_turtlebot3_navigation.launch`
+
+Use `2D Nav Goal` in Rviz to send the robot to the target.
+
