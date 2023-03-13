@@ -1,3 +1,6 @@
+### Configure broken packages
+* `sudo dpkg --configure -a`
+
 ### Errors were encountered while processing:  /var/cache/apt/archives/python3-catkin-pkg-modules_0.5.2-1_all.deb
 [here](https://askubuntu.com/questions/148383/how-to-resolve-dpkg-error-processing-var-cache-apt-archives-python-apport-2-0)
 
