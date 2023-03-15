@@ -57,6 +57,7 @@ For Ubuntu Bionic Beaver (18.04):
 
 
 ### [Increase swap size](https://askubuntu.com/questions/1075505/how-do-i-increase-swapfile-in-ubuntu-18-04)
+[Another resource](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-20-04)
 * `sudo swapoff /swapfile`   `sudo rm  /swapfile`
 * ` sudo fallocate -l 15G /swapfile `
 * ` sudo chmod 600 /swapfile `
