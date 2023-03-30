@@ -127,6 +127,7 @@ Another approach is\
 * There is a chance that the boot will complain about ```mmx64.efi``` not found error. Just go to the installation disk, in ```\efi\boot\``` rename ```grubx64.efi``` to ```mmx64.efi```.
 * Follow [this](https://www.youtube.com/watch?v=u5QyjHIYwTQ) to set up your ```\swap```, ```\home``` and ```\``` (root) partitions
 
+**Note:** Some Dell laptops goes to black screen when trying to connect to wifi during installation. Better connect via ethernet cable
 
 ### Removing type 3 fonts for IEEE submissions 
 * The error is caused by fonts used in Matplotlib plots. Check out [this article](http://phyletica.org/matplotlib-fonts/). An example plot is available [here](https://github.com/ashBabu/Utilities/blob/master/plots_remove_type3_fonts_IEEE.py)
