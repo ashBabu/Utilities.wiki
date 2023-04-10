@@ -1,3 +1,9 @@
+### layaureo.sty not found and fontin error latex
+* `sudo apt-get install texlive-lang-italian`
+* Go to [fontIn](https://www.exljbris.com/fontin.html) and download the TTF version at the bottom. Extract the zip and double click on each
+  font to install it
+
+
 ### Configure broken packages
 * `sudo dpkg --configure -a`
 
