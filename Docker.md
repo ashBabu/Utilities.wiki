@@ -8,6 +8,8 @@ The following command will ensure that you can run docker with your user account
 
 * `sudo usermod -a -G docker $USER`
 
+**Note:** Need to log out or restart the system
+
 
 ### Generate IKFast using Docker (incomplete)
 * `docker pull personalrobotics/ros-openrave`
