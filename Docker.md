@@ -8,7 +8,7 @@ The following command will ensure that you can run docker with your user account
 
 * `sudo usermod -a -G docker $USER`
 
-**Note:** Need to log out or restart the system
+**Note:** Need to restart the system for the changes to take effect. Test it with `docker run hello-world` instead of `sudo docker run hello-world`
 
 
 ### Generate IKFast using Docker (incomplete)
