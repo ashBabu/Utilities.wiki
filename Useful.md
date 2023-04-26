@@ -1,3 +1,6 @@
+### Minimize windows on click [here](https://askubuntu.com/questions/960074/how-do-i-enable-minimize-on-click-on-ubuntu-dock-in-17-10-and-later)
+* `gsettings set org.gnome.shell.extensions.dash-to-dock click-action 'minimize'`
+
 ### layaureo.sty not found and fontin error latex
 * `sudo apt-get install texlive-lang-italian`
 * Go to [fontIn](https://www.exljbris.com/fontin.html) and download the TTF version at the bottom. Extract the zip and double click on each
