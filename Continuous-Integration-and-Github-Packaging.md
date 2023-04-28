@@ -74,5 +74,5 @@ Here `continuum_robot` is a private repository owned by `ashbabu`. The best way 
 ```
 In the `Dockerfile`, there is a line `COPY catkin_ws/src/continuum_robot /root/catkin_ws/src/`. Here, `catkin_ws/src/continuum_robot` is where our private repository is checked out. To have this available for `docker` to see it, the line `context: .` is provided.
 
-### 3.
+#### 3.
 * Follow [this](https://docs.github.com/en/packages/learn-github-packages/connecting-a-repository-to-a-package#connecting-a-repository-to-a-user-owned-package-on-github) to link your repository to the package that you have created
