@@ -9,6 +9,10 @@ To get the version of the jetpack installed, use `sudo apt-cache show nvidia-jet
 ### Install the driver for capture card
 [From here](https://www.stereolabs.com/docs/get-started-with-zed-x/#driver-installation). Reboot the jetson.
 
+### Get started
+* `cd /usr/local/zed/tools`
+* `./ZED_Explorer` to open the live streaming of the camera. `./ZED_Depth_Viewer` shows the depth image and so on. If the camera fails to open try `sudo systemctl restart zed_x_daemon`
+
 ## Jetson Nano
 ### General
 * Jetson nano does not have built in wifi. So the best way to set up wifi would be to use an adaptor. One of the many possible solutions (but not all would work, for eg. TP link 2357:0105 Archer T1U which uses MT7610U) is to use **Edimax EW-7611ULB (Edimax N150)** wifi + Bluetooth adaptor. 
