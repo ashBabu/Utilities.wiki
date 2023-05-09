@@ -1,3 +1,7 @@
+## Jetson Orin
+Instruction to set this up with jetpack are available [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit). In case, this fails, download [Nvidia SDK Manager](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) and follow the instructions.
+
+## Jetson Nano
 ### General
 * Jetson nano does not have built in wifi. So the best way to set up wifi would be to use an adaptor. One of the many possible solutions (but not all would work, for eg. TP link 2357:0105 Archer T1U which uses MT7610U) is to use **Edimax EW-7611ULB (Edimax N150)** wifi + Bluetooth adaptor. 
 
