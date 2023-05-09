@@ -3,8 +3,11 @@ Instruction to set this up with jetpack are available [here](https://developer.n
 
 To get the version of the jetpack installed, use `sudo apt-cache show nvidia-jetpack`, for cuda version `nvcc --version`
 
-### Install ZED SDK on Jetson
+### Install & remove ZED SDK on Jetson
 [From here](https://www.stereolabs.com/docs/installation/linux/). To remove ZED SDK `sudo rm -R /usr/local/zed/`
+
+### Install the driver for capture card
+[From here](https://www.stereolabs.com/docs/get-started-with-zed-x/#driver-installation). Reboot the jetson.
 
 ## Jetson Nano
 ### General
