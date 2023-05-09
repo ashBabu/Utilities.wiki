@@ -1,5 +1,5 @@
 ## Jetson Orin
-Instruction to set this up with jetpack are available [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit). In case, this fails, download [Nvidia SDK Manager](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) and follow the instructions.
+Instruction to set this up with jetpack are available [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit). In case, this fails, download [Nvidia SDK Manager](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) and follow the instructions. [More info](https://docs.nvidia.com/sdk-manager/install-with-sdkm-jetson/index.html)
 
 ## Jetson Nano
 ### General
