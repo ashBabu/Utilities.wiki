@@ -1,5 +1,10 @@
-## Jetson Orin
+## Jetson AGX Orin Developer kit
 Instruction to set this up with jetpack are available [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit). In case, this fails, download [Nvidia SDK Manager](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) and follow the instructions. [More info](https://docs.nvidia.com/sdk-manager/install-with-sdkm-jetson/index.html)
+
+To get the version of the jetpack installed, use `sudo apt-cache show nvidia-jetpack`, for cuda version `nvcc --version`
+
+### Install ZED SDK on Jetson
+[From here](https://www.stereolabs.com/docs/installation/linux/)
 
 ## Jetson Nano
 ### General
