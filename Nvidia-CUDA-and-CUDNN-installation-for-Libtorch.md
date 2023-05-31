@@ -8,6 +8,14 @@ sudo cp /var/cuda-repo-ubuntu1804-11-7-local/cuda-*-keyring.gpg /usr/share/keyri
 sudo apt-get update
 sudo apt-get -y install cuda  ## this could be sudo apt-get install cuda-11-7
 ```
+### [Mandatory actions](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#mandatory-actions)
+```
+export PATH=/usr/local/cuda-11.7/bin${PATH:+:${PATH}}
+
+export LD_LIBRARY_PATH=/usr/local/cuda-11.7/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+```
+The above is required so that `nvcc --version` shows the correct cuda installation
+
 This `.deb` file is installed and it should produce a `/usr/local/cuda11.7/` folder. Then the CMakeLists.txt will be like
 ```
 set(CMAKE_CUDA_COMPILER /usr/local/cuda-11.7/bin/nvcc)
