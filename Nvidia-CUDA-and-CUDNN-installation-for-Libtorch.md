@@ -1,4 +1,4 @@
-For Pytorch, the cuda version should be above 10.2. Download the same from [here](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=18.04&target_type=deb_local)
+The correct versions of Pytorch, torchvision and cuda are needed to get the object detection/segmentation working. Take a look at the [latest Pytorch](https://pytorch.org/get-started/locally/) or the [older versions](https://pytorch.org/get-started/previous-versions/) and install accordingly. The easiest option would be to install using conda. The correct cuda version should be installed. This means if you used `conda install pytorch torchvision torchaudio pytorch-cuda=11.7 -c pytorch -c nvidia`, then the version of cuda installed should be `11.7`. Download the same from [here](https://developer.nvidia.com/cuda-11-7-0-download-archive?target_os=Linux)
 ```
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin
 sudo mv cuda-ubuntu1804.pin /etc/apt/preferences.d/cuda-repository-pin-600
@@ -7,14 +7,18 @@ sudo dpkg -i cuda-repo-ubuntu1804-11-7-local_11.7.0-515.43.04-1_amd64.deb
 sudo cp /var/cuda-repo-ubuntu1804-11-7-local/cuda-*-keyring.gpg /usr/share/keyrings/
 sudo apt-get update
 sudo apt-get -y install cuda  ## this could be sudo apt-get install cuda-11-7
+
 ```
 ### [Mandatory actions](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#mandatory-actions)
 ```
-export PATH=/usr/local/cuda-11.7/bin${PATH:+:${PATH}}
+CUDAVER=cuda-11.7
+export PATH=/usr/local/$CUDAVER/bin:$PATH
+export LD_LIBRARY_PATH=/usr/local/$CUDAVER/lib64:$LD_LIBRARY_PATH
+export CUDA_HOME=/usr/local/$CUDAVER
 
-export LD_LIBRARY_PATH=/usr/local/cuda-11.7/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 ```
 The above is required so that `nvcc --version` shows the correct cuda installation
+Reboot the system.
 
 This `.deb` file is installed and it should produce a `/usr/local/cuda11.7/` folder. Then the CMakeLists.txt will be like
 ```
