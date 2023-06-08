@@ -4,6 +4,8 @@ Instruction to set this up with jetpack are available [here](https://developer.n
 To get the version of the jetpack installed, use `sudo apt-cache show nvidia-jetpack`, for cuda version `nvcc --version`
 
 ### Install Pytorch and torchvision 
+The `requirements.txt` is available [here](https://github.com/ashBabu/Utilities/blob/master/requirements_for_conda_env_Jetson.txt). 
+
 For some reason, the `conda install` of pytorch and torchvision installed cpu versions. In order to get the cuda versions, I had to manually install everything from [source](https://forums.developer.nvidia.com/t/pytorch-for-jetson/72048).
 I had Nvidia Jetson Agx Orin Developer kit with jetpack 5.1 and L4T R35.2.1. So I downloaded Pytorch v2.0.0 (the one ending with `.whl`). Then
 ```
