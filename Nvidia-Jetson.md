@@ -3,6 +3,35 @@ Instruction to set this up with jetpack are available [here](https://developer.n
 
 To get the version of the jetpack installed, use `sudo apt-cache show nvidia-jetpack`, for cuda version `nvcc --version`
 
+### Install Pytorch and torchvision 
+For some reason, the `conda install` of pytorch and torchvision installed cpu versions. In order to get the cuda versions, I had to manually install everything from [source](https://forums.developer.nvidia.com/t/pytorch-for-jetson/72048).
+I had Nvidia Jetson Agx Orin Developer kit with jetpack 5.1 and L4T R35.2.1. So I downloaded Pytorch v2.0.0 (the one ending with `.whl`). Then
+```
+sudo apt-get install python3-pip libopenblas-base libopenmpi-dev libomp-dev
+pip3 install Cython
+pip3 install numpy torch-2.0.0+nv23.05-cp38-cp38m-linux_aarch64.whl
+```
+
+For `torchvision`, 
+```
+sudo apt-get install libjpeg-dev zlib1g-dev libpython3-dev libopenblas-dev libavcodec-dev libavformat-dev libswscale-dev
+git clone https://github.com/pytorch/vision torchvision   
+cd torchvision
+git checkout release/0.15 # This is the version compatible with pytorch 2.0. Checkout the above link
+export BUILD_VERSION=0.15  # where 0.x.0 is the torchvision version  
+python3 setup.py install --user
+```
+
+#### verification
+```
+import torch
+print(torch.__version__) 
+print('CUDA available: ' + str(torch.cuda.is_available()))
+print('cuDNN version: ' + str(torch.backends.cudnn.version()))
+import torchvision
+print(torchvision.__version__)
+```
+
 ### Install & remove ZED SDK on Jetson
 [From here](https://www.stereolabs.com/docs/installation/linux/). To remove ZED SDK `sudo rm -R /usr/local/zed/`
 
