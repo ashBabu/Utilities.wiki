@@ -18,7 +18,7 @@ export CUDA_HOME=/usr/local/$CUDAVER
 
 ```
 The above is required so that `nvcc --version` shows the correct cuda installation
-Reboot the system.
+* Reboot the computer.
 
 This `.deb` file is installed and it should produce a `/usr/local/cuda11.7/` folder. Then the CMakeLists.txt will be like
 ```
@@ -29,6 +29,7 @@ enable_language(CUDA)
 
 Download the `cudnn` [library](https://developer.nvidia.com/cudnn),  
 [more instructions](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html)
+Follow the `debian` installation from [here](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html) or the `tar` installation as below
 
 The downloaded file will be like `cudnn-linux-x86_64-8.x.x.x_cudaX.Y-archive.tar.xz` which can be used to identify x and y
 
@@ -46,13 +47,19 @@ Refresh the repository metadata.
 * `sudo apt-get update`
 
 Install the runtime library.
-* `sudo apt-get install libcudnn8=8.x.x.x-1+cudaX.Y`
+* `sudo apt-get install libcudnn8`
 
 Install the developer library.
-* `sudo apt-get install libcudnn8-dev=8.x.x.x-1+cudaX.Y`
+* `sudo apt-get install libcudnn8-dev`
 
 Install the code samples and the cuDNN library documentation.
-* `sudo apt-get install libcudnn8-samples=8.x.x.x-1+cudaX.Y`
+* `sudo apt-get install libcudnn8-samples`
 
+### Verification
+```
+python3
+>>> import tensorrt
+>>>
+```
 
 **Note**: Might require `sudo apt-get install nvidia-cuda-toolkit`
