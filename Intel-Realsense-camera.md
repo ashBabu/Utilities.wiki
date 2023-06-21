@@ -11,7 +11,7 @@
 * ``` export OpenCV_DIR=~/opencv/build (~/opencv/build is the folder containing OpenCVConfig.cmake ```
 * ``` mkdir build && cd build ```
 * ``` cmake ../  -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLES=true -DBUILD_CV_EXAMPLES=true ```
-* ``` sudo make uninstall && make clean && make && sudo make install ```
+* ``` sudo make uninstall && make clean && make -j$(nproc) && sudo make install ```
 
 
 ### Installation (ROS specific)([Github](https://github.com/IntelRealSense/realsense-ros))
