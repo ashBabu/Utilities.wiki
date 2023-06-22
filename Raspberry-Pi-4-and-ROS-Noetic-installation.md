@@ -23,7 +23,7 @@ I am [installing ROS from source](http://wiki.ros.org/noetic/Installation/Source
 
 #### Manually Installed packages
 * `sudo apt install -y python3-empy libboost-all-dev python3-nose libconsole-bridge-dev libpoco-dev libtinyxml2-dev libtinyxml-dev qtbase5-dev python3-sip python3-sip-dev pyqt5-dev pyqt5-dev-tools curl libcurl4-openssl-dev libgtest-dev liblz4-dev libeigen3-dev libcppunit-dev libassimp-dev libogre-1.9-dev liburdfdom-dev liburdfdom-headers-dev
-libopencv-dev libbz2-dev python3-opencv libgpgme-dev liblog4cxx-dev`
+libopencv-dev libbz2-dev python3-opencv libgpgme-dev liblog4cxx-dev libyaml-cpp-dev`
 
 #### urdfdom_headers and Orocos KDL
 * `git clone https://github.com/ros/urdfdom_headers.git`
