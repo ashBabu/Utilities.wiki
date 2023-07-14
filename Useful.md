@@ -1,3 +1,39 @@
+### Pluginlib
+```
+namespace rtabmap_util
+{
+
+class ObstaclesDetection : public nodelet::Nodelet
+{
+  public:
+
+  private:
+
+};
+PLUGINLIB_EXPORT_CLASS(rtabmap_util::ObstaclesDetection, nodelet::Nodelet);
+}
+```
+```
+<library path="lib/librtabmap_util_plugins"> 
+<class name="rtabmap_util/obstacles_detection" 
+         type="rtabmap_util::ObstaclesDetection" 
+         base_class_type="nodelet::Nodelet">
+    <description>
+      This is my nodelet.
+    </description>
+  </class
+```
+### Loading
+```
+#include <pluginlib/class_loader.h>
+int main()
+{
+    pluginlib::ClassLoader<nodelet::Nodelet> poly_loader("nodelet", "nodelet::Nodelet");
+    boost::shared_ptr<nodelet::Nodelet> obstacleDetection = poly_loader.createInstance("rtabmap_util/obstacles_detection");
+}
+```
+*Note:* Passing parameters to the `ObstacleDetection` class is to be found out
+
 ### Minimize windows on click [here](https://askubuntu.com/questions/960074/how-do-i-enable-minimize-on-click-on-ubuntu-dock-in-17-10-and-later)
 * `gsettings set org.gnome.shell.extensions.dash-to-dock click-action 'minimize'`
 
