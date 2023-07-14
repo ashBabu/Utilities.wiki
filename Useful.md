@@ -1,4 +1,8 @@
 ### Pluginlib
+[Resource 1](https://subscription.packtpub.com/book/iot-&-hardware/9781788478953/7/ch07lvl1sec67/understanding-ros-nodelets)
+
+[Resource 2](https://www.clearpathrobotics.com/assets/guides/melodic/ros/Nodelet%20Everything.html)
+
 ```
 namespace rtabmap_util
 {
