@@ -3,7 +3,7 @@
 
 * Need an microsd card, a microsd-SD adapter and another computer that can read and flash the microsd card with the appropriate OS
 
-Follow this  [tutorial](https://dev.intelrealsense.com/docs/using-depth-camera-with-raspberry-pi-3)
+Follow this  [tutorial](https://dev.intelrealsense.com/docs/using-depth-camera-with-raspberry-pi-3) or the following. No kernal patching required for Rpi
 
 * In another computer, 
 
