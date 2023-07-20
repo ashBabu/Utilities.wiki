@@ -19,6 +19,9 @@ Follow the steps without the kernal patch as shown in [this](https://dev.intelre
 
 * `make -j$(nproc)`
 
+**NOTE:** if the command `sudo apt-get install ros-noetic-realsense2-camera` is used, then it automatically install `librealsense` which may or may not match the version required for Rpi.
+![Useful](https://github.com/ashBabu/Utilities/blob/master/pics/install_librealsense.png)
+
 #### Observations
 
 The rPi was able to run the realsense-viewer and the camera showed both RGB and depth images. After running it for a few minutes, the rPi automatically rebooted. I suspect this could be because of overheating as the rPi was very hot to touch.
