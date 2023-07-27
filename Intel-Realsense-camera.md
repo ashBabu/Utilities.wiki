@@ -35,9 +35,10 @@ The rPi was able to run the realsense-viewer and the camera showed both RGB and 
 * ``` sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade ```
 * ``` git clone https://github.com/IntelRealSense/librealsense.git ```
 * ``` sudo apt-get install git libssl-dev libusb-1.0-0-dev libudev-dev pkg-config libgtk-3-dev ```
-* For Ubuntu 18.04 ``` sudo apt-get install libglfw3-dev libgl1-mesa-dev libglu1-mesa-dev ```
+* For Ubuntu 18.04/20/22 ``` sudo apt-get install libglfw3-dev libgl1-mesa-dev libglu1-mesa-dev ```
 * ``` cd librealsense && ./scripts/setup_udev_rules.sh ```
-* ``` ./scripts/patch-realsense-ubuntu-lts.sh ```
+* ``` ./scripts/patch-realsense-ubuntu-lts.sh ``` for 18.04
+* ``` ./scripts/patch-realsense-ubuntu-lts-hwe.sh``` for 20/22
 * ``` export OpenCV_DIR=~/opencv/build (~/opencv/build is the folder containing OpenCVConfig.cmake ```
 * ``` mkdir build && cd build ```
 * ``` cmake ../  -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLES=true -DBUILD_CV_EXAMPLES=true ```
