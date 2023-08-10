@@ -1,3 +1,20 @@
+###  ROS2 Navigation
+[Full ROS2 tutorial](https://roboticsbackend.com/ros2-nav2-tutorial/)
+* `sudo apt install ros-humble-navigation2 ros-humble-nav2-bringup ros-humble-turtlebot3*`
+* In `bashrc`, add `export TURTLEBOT3_MODEL=waffle`
+* `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py` # terminal 1
+* `ros2 run turtlebot3_teleop teleop_keyboard` # terminal 2
+* `ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True` # to generate my using teleop
+* `ros2 run nav2_map_server map_saver_cli -f maps/my_map`  # to save map (will save both `my_map.pgm` and `my_map.yaml`)
+
+ROS2 humble does not load maps correctly as on 9th Aug 2023. To fix this
+* `sudo apt install ros-humble-rmw-cyclonedds-cpp`
+* In `bashrc`, add `export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp`
+* `sudo gedit /opt/ros/humble/share/turtlebot3_navigation2/param/waffle.yaml`, replace `robot_model_type: nav2_amcl::DifferentialMotionModel"`
+* `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
+* `ros2 launch turtlebot3_navigation2 navigation2.launch.py use_sim_time:=True map:=path/to/my_map.yaml`  # `use_sim_time=true` only for gazebo
+
+### ROS1 Navigation
 A very good tutorial can be found at [MooreRobots](http://www.moorerobots.com/blog)
 ### prerequisites
 
