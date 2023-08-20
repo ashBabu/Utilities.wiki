@@ -4,7 +4,7 @@
 * In `bashrc`, add `export TURTLEBOT3_MODEL=waffle`
 * `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py` # terminal 1
 * `ros2 run turtlebot3_teleop teleop_keyboard` # terminal 2
-* `ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True` # to generate my using teleop
+* `ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True` # to generate map (SLAM) using teleop
 * `ros2 run nav2_map_server map_saver_cli -f maps/my_map`  # to save map (will save both `my_map.pgm` and `my_map.yaml`)
 
 ROS2 humble does not load maps correctly as on 9th Aug 2023. To fix this
