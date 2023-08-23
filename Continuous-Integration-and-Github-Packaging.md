@@ -58,7 +58,7 @@ Here `continuum_robot` is a private repository owned by `ashbabu`. The best way 
 * Create a new SSH key pair (`example_ssh_key` and `example_ssh_key.pub`) on your computer as in [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key).  
 
 * Put the public key (`example_ssh_key.pub`) in the private dependency repo's Deploy keys [here](https://stackoverflow.com/questions/57612428/cloning-private-github-repository-within-organisation-in-actions/70283191#70283191)
-* Put the private key (`example_ssh_key`) in the app repo's Actions secrets under the name `SSH_PRIVATE_KEY`
+* Put the private key (`example_ssh_key`) in the app repo's Actions secrets under the name `SSH_PRIVATE_KEY` [here](https://github.com/ashBabu/continuum_robot/settings/secrets/actions)
 * `ref` is for the branch name to checkout
 
 #### 2.
