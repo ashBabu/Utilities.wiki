@@ -1,3 +1,8 @@
+### Notes from [A Tour of C++](https://www.amazon.co.uk/Tour-C-Depth/dp/0321958314)
+* `const` does runtime checking while `constexpr` does compile time checking
+* use error checks like `std::assert(p!=nullptr)` or `std::static_assert(speed>max_speed, "cant go that fast")`
+
+
 ### [unary predicate ](https://stackoverflow.com/questions/50450373/how-do-i-define-a-unary-predicate-for-copy-if-etc-in-c)
 
 ### Best resource on Modern CMake
