@@ -129,7 +129,7 @@ Try `python` or `python2` `python2.7`, `python3`, `python 3.6`. Depending upon t
 * ```sudo reboot now```
 
 
-# Change password via terminal
+### Change password via terminal
 * ``` sudo passwd $whoami ```
 
 
@@ -140,6 +140,10 @@ parse_git_branch() {
 }
 export PS1="[\[\033[01;31m\]\u\[\033[m\]@\[\033[01;34m\]\h\[\033[m\]] [\[\033[m\]\w\[\033[m\]]\[\033[33m\]\$(parse_git_branch)\[\033[00m\] \[\033[01m\]-\[\033[m\] "
 ```
+
+For other colors of the prompt, 
+`export PS1="[\[\033[01;32m\]\u\[\033[m\]@\[\033[01;33m\]\h\[\033[m\]] [\[\033[m\]\w\[\033[m\]]\[\033[33m\]\$(parse_git_branch)\[\033[00m\] \[\033[01m\]-\[\033[m\] "`   # 01;32m for green and 01;33m for yellow
+
 
 ### Name a terminal [here](https://askubuntu.com/questions/22413/how-to-change-gnome-terminal-title)
 
