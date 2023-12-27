@@ -1,3 +1,42 @@
+### Relative paths in C++
+
+* First get the path of the executable directory. A good tutorial is provided [here](https://stackoverflow.com/questions/143174/how-do-i-get-the-directory-that-a-program-is-running-from#:~:text=On-,Linux,-%3A) which gives the path as `/path/to/myBinaryFile`
+* The following function strips the `myBinaryFile` part and gives the path to the directory `/path/to/`
+```
+#include <unistd.h>
+#include <limits.h>
+#include <string>
+
+std::string getExePath()
+{
+    char result[ PATH_MAX ];
+    ssize_t count = readlink( "/proc/self/exe", result, PATH_MAX );
+    std::string path = std::string( result, (count > 0) ? count : 0 );
+    std::string::size_type pos = path.find_last_of("\\/");
+    return path.substr(0, pos);
+}
+```
+
+* Use `INSTALL` in `CMakeLists.txt` to add the path to yaml etc. For example, 
+```
+install(TARGETS HAILaser_datafusion_app
+        DESTINATION "${CMAKE_INSTALL_PREFIX}/bin/")
+
+install(DIRECTORY "${CMAKE_SOURCE_DIR}/tests/config/"
+        DESTINATION "${CMAKE_INSTALL_PREFIX}/bin/datafusion_app/yaml_configs/"
+        FILES_MATCHING PATTERN "*.yaml"  # only the yamls
+)
+```
+```
+int main(int argc, char *argv[])
+{
+    std::string current_directory = getExePath();
+    std::cout<<"THE CURRENT WORKING DIRECTORY is"<< current_directory << std::endl;
+    std::string path_to_yaml = current_directory + "/datafusion_app/yaml_configs/HDF_RAW_V2.yaml";
+    std::cout<<"PATH TO YAML IS: " << path_to_yaml<<std::endl;
+
+}
+```
 ### Notes from [A Tour of C++](https://www.amazon.co.uk/Tour-C-Depth/dp/0321958314)
 * `const` does runtime checking while `constexpr` does compile time checking
 * use error checks like `std::assert(p!=nullptr)` or `std::static_assert(speed>max_speed, "cant go that fast")`
