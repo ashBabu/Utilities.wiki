@@ -1,3 +1,16 @@
+### Create a [non-root user](https://github.com/joshnewans/dockerfile_example/blob/main/Dockerfile)
+```
+# Create a non-root user
+ARG USERNAME=ros
+ARG USER_UID=1000
+ARG USER_GID=$USER_UID
+
+RUN groupadd --gid $USER_GID $USERNAME \
+  && useradd -s /bin/bash --uid $USER_UID --gid $USER_GID -m $USERNAME \
+  && mkdir /home/$USERNAME/.config && chown $USER_UID:$USER_GID /home/$USERNAME/.config
+```
+Then run `docker run -it --user Ash -v $PWD/folder_name:/home/folder_name my_image`
+
 ### EntryPoint Docker 
 [Video series](https://www.youtube.com/watch?v=RbP5cARP-SM&list=PLunhqkrRNRhaqt0UfFxxC_oj7jscss2qe&index=3&ab_channel=ArticulatedRobotics)
 ```
