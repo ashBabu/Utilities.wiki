@@ -1,4 +1,5 @@
-### EntryPoint Docker
+### EntryPoint Docker 
+[Video series](https://www.youtube.com/watch?v=RbP5cARP-SM&list=PLunhqkrRNRhaqt0UfFxxC_oj7jscss2qe&index=3&ab_channel=ArticulatedRobotics)
 ```
 #/bin/bash
 set -e
