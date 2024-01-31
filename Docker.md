@@ -1,3 +1,29 @@
+### EntryPoint Docker
+```
+#/bin/bash
+set -e
+
+source /opt/ros/humble/setup.bash
+exec $@
+```
+
+Dockerfile~~~~~~
+
+
+```
+FROM ros:humble
+
+RUN ...
+
+COPY entrypoint.sh /entrypoint.sh
+
+ENTRYPOINT ["/bin/bash", "/entrypoint.sh"]
+
+CMD["bash"]
+```
+In the terminal, if you run, `docker run -it container_name ros2 topic list`, it replaces the `bash` in CMD and runs `ros2 topic list`
+
+
 ### Docker-Clion
 [Instructions](https://www.jetbrains.com/help/clion/clion-toolchains-in-docker.html#create-docker-toolchain)
 
