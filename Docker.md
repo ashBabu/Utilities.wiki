@@ -1,3 +1,8 @@
+#### Remove exited container
+* `docker rm $(docker ps -a -f status=exited -q)`
+#### Remove dangling images
+* `sudo sh -c 'docker rmi $(docker images -f "dangling=true" -q)'`
+
 ### Create a [non-root user](https://github.com/joshnewans/dockerfile_example/blob/main/Dockerfile)
 ```
 # Create a non-root user
