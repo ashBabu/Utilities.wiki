@@ -1,3 +1,6 @@
+### Add submodule
+* `git submodule add -b branch_name https:....url/of/the/repo`
+
 ### Not able to clone repos
 [solution](https://stackoverflow.com/questions/15589682/ssh-connect-to-host-github-com-port-22-connection-timed-out)
 
