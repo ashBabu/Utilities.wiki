@@ -1,4 +1,4 @@
-### Find a directory in linux
+### [Find](https://www.cyberciti.biz/faq/howto-find-a-directory-linux-command/#:~:text=You%20need%20to%20use%20the,that%20match%20the%20search%20criteria.) a directory in linux
 To find a directory called `apt` in `/` (root) file system, enter:
 
 * `find / -type d -name "apt"`
