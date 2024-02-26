@@ -1,3 +1,9 @@
+### Find a directory in linux
+To find a directory called `apt` in `/` (root) file system, enter:
+
+* `find / -type d -name "apt"`
+* `sudo find / -type d -name "apt"`
+
 ### Pluginlib
 [Resource 1](https://subscription.packtpub.com/book/iot-&-hardware/9781788478953/7/ch07lvl1sec67/understanding-ros-nodelets)
 
