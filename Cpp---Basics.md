@@ -1,3 +1,6 @@
+### CMake Options
+* `cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir`
+
 ### Relative paths in C++
 
 * First get the path of the executable directory. A good tutorial is provided [here](https://stackoverflow.com/questions/143174/how-do-i-get-the-directory-that-a-program-is-running-from#:~:text=On-,Linux,-%3A) which gives the path as `/path/to/myBinaryFile`
