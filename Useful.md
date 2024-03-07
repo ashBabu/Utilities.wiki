@@ -579,9 +579,11 @@ give the password: p_ _ g _ _n
 
 to close type 'exit' or press ctrl+D
 
-### copy files from remote computer after ssh connection
-```scp filename.py user@10.5.32.5:/home/user/catkin_ws/src ```  #  to copy file
-``` scp -r /user/location/folder user@10.5.32.5:/home/user/catkin_ws/src ```  # to copy folder
+### copy files from remote computer to host
+* Terminal on remote shows `ujjar@headlight`
+* On the host terminal, do the following
+* ```scp ujjar@192.168.0.35:/home/ujjar/telesto_test/pcds_.zip /home/ash/Ash```  #  to copy file
+* ```scp -r ujjar@192.168.0.35:/home/ujjar/telesto_test/ /home/ash/Ash```  # to copy folder
 
 ###  To crop image via terminal
 ``` convert figure.png -trim +repage a.png ```
