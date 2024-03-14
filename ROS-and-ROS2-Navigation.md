@@ -1,3 +1,6 @@
+### Notes about configuring Nav2 config file
+* An example config file can be seen [here](https://github.com/ashBabu/Utilities/blob/master/navigation_2d.yaml#L100). Here, if we specify `static_layer`, then a SLAM package is used to populate the map. If we dont specify this, robot will avoid obstacles in its immediate visinity and travel. More on [Static Layer](https://navigation.ros.org/configuration/packages/costmap-plugins/static.html)
+
 ###  ROS2 Navigation
 [Full ROS2 tutorial](https://roboticsbackend.com/ros2-nav2-tutorial/)
 * `sudo apt install ros-humble-navigation2 ros-humble-nav2-bringup ros-humble-turtlebot3*`
