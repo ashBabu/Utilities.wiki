@@ -1,3 +1,6 @@
+#### Rename a docker image
+* `docker image tag old_name:latest new_name:latest`
+
 #### Remove exited container
 * `docker rm $(docker ps -a -f status=exited -q)`
 #### Remove dangling images
