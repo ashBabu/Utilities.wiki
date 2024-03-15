@@ -1,3 +1,9 @@
+### Jekyll github pages using Docker
+* clone this [github repo](https://github.com/BretFisher/jekyll-serve)
+* build the container
+* docker run -p 4000:4000 -v $(pwd):/site jekyll-serve  ## run it on the directory containing the Gemfile
+
+
 ### To kill processes
 * `netstat -tulpn`
 * `kill -9 PID`
