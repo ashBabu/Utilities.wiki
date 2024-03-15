@@ -17,6 +17,8 @@ node_octomap_server = Node(
     ld.add_action(node_octomap_server)
 ```
 * `ros2 run octomap_server octomap_saver_node --ros-args -p octomap_path:=map.bt`  ## saves octomap
+* `ros2 run octomap_server octomap_server_node --ros-args -p octomap_path:=map.bt`  ## loads octomap
+* Open Rviz (`ros2 run rviz2 rviz2`), `Add-->OccupancyGrid-->Topic-->/occupancy_full`
 
 ## ROS
 ####  Pre-requisites
