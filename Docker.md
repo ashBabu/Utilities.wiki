@@ -1,3 +1,6 @@
+#### Goode video series
+* [Docker Video](https://www.youtube.com/watch?v=RbP5cARP-SM&list=PLunhqkrRNRhaqt0UfFxxC_oj7jscss2qe&index=3&ab_channel=ArticulatedRobotics)
+
 ####  Docker with access to gpu, display etc
 * [full explanation](https://github.com/ArduPilot/ardupilot_ros/issues/24)
 
