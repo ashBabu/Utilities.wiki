@@ -1,7 +1,28 @@
-###  Pre-requisites
+## ROS2
+* `sudo apt install ros-humble-octomap-server ros-humble-octomap-rviz-plugins`
+
+```
+node_octomap_server = Node(
+        package='octomap_server',
+        executable='octomap_server_node',
+        name="octomap_server",
+        parameters=[
+            {"frame_id": 'map'},
+        ],
+        remappings=[
+            ("cloud_in", arg_cloud_in),
+        ],
+        output='screen',
+    )
+    ld.add_action(node_octomap_server)
+```
+* `ros2 run octomap_server octomap_saver_node --ros-args -p octomap_path:=map.bt`  ## saves octomap
+
+## ROS
+####  Pre-requisites
 ```sudo apt-get install ros-kinetic-octomap ros-kinetic-octomap-msgs ros-melodic-octomap-ros ros-melodic-octomap-rviz-plugins ros-melodic-octomap-server ros-melodic-octomap-mapping ```
 
-### Instructions for cloning and building
+#### Instructions for cloning and building
 Octomap_server is used to generate and save octomaps as .bt (binary) or .ot (oct-tree) files.
 Clone [octo_mapping](https://github.com/OctoMap/octomap_mapping) and build using catkin_make in the catkin workspace
 
@@ -13,7 +34,7 @@ The procedures for building an octmap for visualization in Rviz are follows:
 4. Add MarkerArray in Rviz and select the topic as '/occupied_cells_vis_array'. Set the same frame_id above (in 2) in the Global option --> Fixed frame in Rviz
 5. ```rosrun octomap_server octomap_saver -f map_name.bt (or .ot)``` # to save the octomap
 
-### Visualize octomap in Rviz
+#### Visualize octomap in Rviz
 1. Close all the above
 2. ``` roscore```  
 3. ``` rosrun rviz rviz ```
