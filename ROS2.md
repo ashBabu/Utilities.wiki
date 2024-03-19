@@ -1,3 +1,8 @@
+### Play ros1 bag in ros2
+* [link1](https://gitlab.com/ternaris/rosbags), [link2](https://ternaris.gitlab.io/rosbags/topics/convert.html#usage)
+* `pip install rosbags`
+* `rosbags-convert /path/to/ros1bag.bag --dst /path/to/destination/name-of-folder`
+
 ### Some common commands
 * ```ros2 node list``` ```ros2 topic list``` ```ros2 service list``` ```ros2 action list```
 * ``` sudo apt install ~nros-foxy-rqt* ```
