@@ -1,3 +1,9 @@
+#### Docker size
+* `docker system df`
+
+#### Docker build cache remove
+* `docker builder prune` [here](https://docs.docker.com/reference/cli/docker/builder/prune/)
+
 #### Goode video series
 * [Docker Video](https://www.youtube.com/watch?v=RbP5cARP-SM&list=PLunhqkrRNRhaqt0UfFxxC_oj7jscss2qe&index=3&ab_channel=ArticulatedRobotics)
 
