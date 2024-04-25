@@ -1,7 +1,15 @@
 ### Jekyll github pages using Docker
 * clone this [github repo](https://github.com/BretFisher/jekyll-serve)
-* build the container
+* `cd jekyll-serve` and `docker build -t jekyll-serve .`
+* Then go (`cd`) to the website folder containing the `Gemfile`. For example [al-folio](https://github.com/alshedivat/al-folio) (has to be cloned locally) and it contains the [Gemfile](https://github.com/alshedivat/al-folio/blob/master/Gemfile)
 * `docker run -p 4000:4000 -v $(pwd):/site jekyll-serve`  ## run it on the directory containing the Gemfile
+* Then the following appears at the end on the terminal
+```
+ Auto-regeneration: enabled for '/site'
+    Server address: http://0.0.0.0:4000/
+  Server running... press ctrl-c to stop.
+```
+* Open `http://0.0.0.0:4000/` in a browser to see the webpage
 
 
 ### To kill processes
