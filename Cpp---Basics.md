@@ -10,10 +10,14 @@ void print()
 ```
 * In `CMakeLists.txt`, 
      
-      * `add_library(hello_ash SHARED src/hello_ash_lib.cpp)` will generate a `libhello_ash.so` shared library
-      * `add_library(hello_ash src/hello_ash_lib.cpp)` will generate a `libhello_ash.a` static library
+      * add_library(hello_ash SHARED src/hello_ash_lib.cpp) will generate a `libhello_ash.so` shared library
+      * add_library(hello_ash src/hello_ash_lib.cpp) will generate a `libhello_ash.a` static library
 
+* To make an executable with the above library, add the following in `CMakeLists.txt`, 
 
+       * add_executable(chp1 src/main.cpp)
+       * target_link_libraries(chp1 hello_ash)
+ 
 ### CMake Options
 * `cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir`
 
