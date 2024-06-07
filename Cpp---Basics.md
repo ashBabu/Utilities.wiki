@@ -1,3 +1,19 @@
+### static and shared libraries
+The difference is that a static library will generate a copy each time it is called, and the shared library has only one copy, which saves space.
+```
+#include<iostream>
+
+void print()
+{
+    std::cout<<"Hello_Ash  "<<std::endl;
+}
+```
+* In `CMakeLists.txt`, 
+     
+      * `add_library(hello_ash SHARED src/hello_ash_lib.cpp)` will generate a `libhello_ash.so` shared library
+      * `add_library(hello_ash src/hello_ash_lib.cpp)` will generate a `libhello_ash.a` static library
+
+
 ### CMake Options
 * `cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir`
 
