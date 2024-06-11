@@ -1,5 +1,5 @@
 ### static and shared libraries
-The difference is that a static library will generate a copy each time it is called, and the shared library has only one copy, which saves space.
+The difference is that a static library will generate a copy each time it is called, and the shared library has only one copy, which saves space. Create a file `src/hello_ash_lib.cpp`.
 ```
 #include<iostream>
 
