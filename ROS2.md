@@ -10,6 +10,8 @@
 * `ros2 run tf2_tools view_frames`  # this will be saved in the directory that it's running
 * `ros2 run tf2_ros tf2_echo base_link sr_link1`
 * `ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}"`
+* `ros2 topic pub /ap/cmd_vel geometry_msgs/msg/TwistStamped '{header: {frame_id: "map"}, twist: {linear: {x: 0.0, y: 0.0, z: 0.1}}}'`
+* `ros2 topic echo /ap/cmd_vel geometry_msgs/msg/TwistStamped`
 * `ros2 topic pub /ap/joy sensor_msgs/Joy '{ header: { frame_id: "3"}, axes: [1.0, 0.0, 0.0, 0.0, 0.0, 0.0], buttons: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}'`
 * [ROS/ROS2 Navigation](https://github.com/ashBabu/Utilities/wiki/ROS-and-ROS2-Navigation)
 * [Octomap in ROS/ROS2](https://github.com/ashBabu/Utilities/wiki/Octomap-in-ROS-and-ROS2)
