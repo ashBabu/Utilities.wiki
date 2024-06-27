@@ -161,8 +161,13 @@ Gazebo has been undergoing major revisions. The old gazebo is called gazebo clas
             <uri>package://sensor_simulation/models/iris_with_ouster/model.sdf</uri>
             <name>iris_with_ouster</name>
         </include>
-
-
     </world>
 </sdf>
 ```
+
+* Open the folder containing the above sdf file
+* In a terminal window, `gz sim name.sdf` (for gazebo garden, harmonic) or `ign gazebo name.sdf` (for gazebo fortress)
+* To list topics, `gz/ign topic -l`
+* To echo topics, `gz/ign topic -e -t topic_name`
+* Gazebo shows only published topics and no subscribed topics
+* Needs `ros_gz_bridge` to have communication between gazebo and ros. [More info](https://github.com/gazebosim/ros_gz/blob/ros2/ros_gz_bridge/README.md)
