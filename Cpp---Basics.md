@@ -1,3 +1,24 @@
+### Initializations
+**Most Preferred**: List initialization, `int d {5}`
+
+In C++ 17, `maybe_unused` is allowed to suppress unused variable warning
+
+```
+int main()
+{
+    [[maybe_unused]] double pi { 3.14159 };
+    [[maybe_unused]] double gravity { 9.8 };
+    [[maybe_unused]] double phi { 1.61803 };
+
+    std::cout << pi << '\n';
+    std::cout << phi << '\n';
+
+    // The compiler will no longer warn about gravity not being used
+
+    return 0;
+}
+```
+
 ### static and shared libraries
 The difference is that a static library will generate a copy each time it is called, and the shared library has only one copy, which saves space. Create a file `src/hello_ash_lib.cpp`.
 ```
