@@ -1,3 +1,6 @@
+### Preferred
+* Prefer `\n` over `std::endl` when outputting text to the console.
+
 ### Initializations
 **Most Preferred**: List initialization, `int d {5}`
 
