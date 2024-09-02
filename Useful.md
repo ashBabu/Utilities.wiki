@@ -1,3 +1,9 @@
+### To know the user, group of usb devices
+* **ash@ROS:~$** `ls -l /dev | grep USB` and it will show something like `crw-rw----   1 root dialout 188,     0 Sep  2 14:11 ttyUSB0` where `root` is the user and `dialout` is the group
+* To add a particular user to a group `sudo usermod -aG dialout ash`. This will add user `ash` to the group `dialout`
+* To know the current user's group, run `groups ash` and it will produce `ash : ash dialout video`
+
+
 ### Jekyll github pages using Docker
 * clone this [github repo](https://github.com/BretFisher/jekyll-serve)
 * `cd jekyll-serve` and `docker build -t jekyll-serve .`
