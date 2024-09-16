@@ -1,3 +1,6 @@
+### Reset user password on Ubuntu
+* [here](https://askubuntu.com/questions/24006/how-do-i-reset-a-lost-administrative-password)
+
 ### To know the user, group of usb devices
 * **ash@ROS:~$** `ls -l /dev | grep USB` and it will show something like `crw-rw----   1 root dialout 188,     0 Sep  2 14:11 ttyUSB0` where `root` is the user and `dialout` is the group
 * To add a particular user to a group `sudo usermod -aG dialout ash`. This will add user `ash` to the group `dialout`
