@@ -76,3 +76,9 @@ In the `Dockerfile`, there is a line `COPY catkin_ws/src/continuum_robot /root/c
 
 #### 3.
 * Follow [this](https://docs.github.com/en/packages/learn-github-packages/connecting-a-repository-to-a-package#connecting-a-repository-to-a-user-owned-package-on-github) to link your repository to the package that you have created
+
+
+## Method 2: clone a private repo
+In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/Dockerfile#L38), the [github workflow](https://github.com/ashBabu/Utilities/blob/master/deply_to_ghcr_ros2.yml#L71) sets the `ARG` for the Dockerfile. The most important thing here is the `GH_TOKEN` which set by 
+* Adding a `New repository secret` under the corresponding repository with the name `GH_TOKEN` or anything
+![image](https://github.com/user-attachments/assets/12f8fce1-98af-4d82-98a1-55e4b36e79a4)
