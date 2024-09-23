@@ -1,3 +1,9 @@
+#### Deployment
+* If creating a Dockerfile, use `CMD` to run the commands, for example, [ros2 launch](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L58)
+* Then build the image or pull it from container registry and run `/usr/bin/docker run -dit --restart unless-stopped  --name hai-slam-container --net=host -v /home/$USER/Documents:/home/headlightai/save_directory ghcr.io/headlightai/slam-ros2-deploy:latest`
+* It will be running even after a system reboot
+* To stop it run `docker stop hai-slam-container`
+
 #### Docker size
 * `docker system df`
 
