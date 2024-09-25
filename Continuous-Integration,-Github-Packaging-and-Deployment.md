@@ -82,3 +82,9 @@ In the `Dockerfile`, there is a line `COPY catkin_ws/src/continuum_robot /root/c
 In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L39), the [github workflow](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L71) sets the `ARG` for the Dockerfile. The most important thing here is the `GH_TOKEN` which set by 
 * Adding a `New repository secret` under the corresponding repository with the name `GH_TOKEN` or anything
 ![image](https://github.com/user-attachments/assets/12f8fce1-98af-4d82-98a1-55e4b36e79a4)
+
+## Deployment
+* create a new branch `release`
+* This [on push](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L5) will ensure that any update to the release branch would trigger a workflow run
+* In general, deployment requires the most updated version of the codes. These will be available in `main` only after a PR is merged. So running github actions on `main` does not make sense or only after the PR is merged. But when we make a release, make sure a significant change is done to the code by merging a few PRs. This is the reason why a release branch is created.
+
