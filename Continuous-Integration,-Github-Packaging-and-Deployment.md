@@ -84,7 +84,31 @@ In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_dep
 ![image](https://github.com/user-attachments/assets/12f8fce1-98af-4d82-98a1-55e4b36e79a4)
 
 ## Deployment
+* Install [Docker](https://docs.docker.com/engine/install/ubuntu/) and run `sudo usermod -aG docker $USER`, reboot.
 * create a new branch `release`
 * This [on push](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L5) will ensure that any update to the release branch would trigger a workflow run
 * In general, deployment requires the most updated version of the codes. These will be available in `main` only after a PR is merged. So running github actions on `main` does not make sense or only after the PR is merged. But when we make a release, make sure a significant change is done to the code by merging a few PRs. This is the reason why a release branch is created.
+* Make sure that the [above steps in Method 2](https://github.com/ashBabu/Utilities/wiki/Continuous-Integration,-Github-Packaging-and-Deployment#method-2-clone-a-private-repo) are followed that it clones the most updated version of the code inside docker. 
+* Another important file is the [docker_startup.sh](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/docker_startup.sh)
+    1. Here, the idea is to start a `ros2 launch` in the docker terminal only when the lidar is switched on. This is ensured by pinging the lidar's static IP.
+    2. Then in the `$HOME` directory in docker, two other directories are created, one with name `saved_pcds` and the other one with the current date. This on today will be `/home/headlightai/saved_pcds/20240925/`.
+* Then on the host, run
+
+    `/usr/bin/docker run -dit  --restart unless-stopped  --name hai-slam-container --net=host -v /home/$USER/Documents:/home/headlightai/saved_pcds/ ghcr.io/headlightai/slam-ros2-deploy:latest`
+
+    * will run in detached mode
+    * `--restart unless-stopped` ensures that the `docker run` is automatically started even after a reboot of host.
+    * `--net=host` ensures that the lidar ip is detected inside the docker same as host
+    * `-v /home/$USER/Documents:/home/headlightai/saved_pcds/`, Here `headlightai` is the username created in the [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L23) by the [action](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L74). In this particular case, the host's Documents folder will have files saved by the docker container
+    
+* To stop the docker container, run `docker stop hai-slam-container`
+* To get logs from the container, run `docker logs hai-slam-container`
+
+### To update the docker container
+* `docker stop hai-slam-container`
+* `docker rm hai-slam-container`
+* `docker pull ghcr.io/headlightai/slam-ros2-deploy:latest`
+* `/usr/bin/docker run -dit  --restart unless-stopped  --name hai-slam-container --net=host -v /home/$USER/Documents:/home/headlightai/saved_pcds/ ghcr.io/headlightai/slam-ros2-deploy:latest`
+
+
 
