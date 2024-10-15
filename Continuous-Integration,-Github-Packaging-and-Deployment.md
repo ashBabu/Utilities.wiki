@@ -80,7 +80,7 @@ In the `Dockerfile`, there is a line `COPY catkin_ws/src/continuum_robot /root/c
 
 ## Method 2: clone a private repo
 In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L39), the [github workflow](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L71) sets the `ARG` for the Dockerfile. The most important thing here is the `GH_TOKEN` which set by 
-* Adding a `New repository secret` under the corresponding repository with the name `GH_TOKEN` or anything
+* Adding a `New repository secret` under the corresponding repository with the name `GH_TOKEN` or anything and value as your `Personal Access Token`
 ![image](https://github.com/user-attachments/assets/12f8fce1-98af-4d82-98a1-55e4b36e79a4)
 
 ## Deployment
