@@ -1,3 +1,9 @@
+### Adding tags
+* `git tag -a v1.0.0 -m "Working version of Ouster lidar and realsense-rtabmap slam`
+* `git tag` # to view the tags
+* `git push --tags` # to push all the tags
+* `git push v1.0.01  # to push the specific tag
+
 ### Add submodule
 * `git submodule add -b branch_name https:....url/of/the/repo`
 
