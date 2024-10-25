@@ -1,4 +1,17 @@
+### Status
+
 Gazebo has been undergoing major revisions. The old gazebo is called gazebo classic and the newer one is called gazebo with fortress, garden and harmonic (being the latest as on 15 Mar 2024) subtags.
+
+### Gazebo odometry
+
+```
+- ros_topic_name: "tf"
+  gz_topic_name: "/gz/tf"
+  ros_type_name: "tf2_msgs/msg/TFMessage"
+  gz_type_name: "gz.msgs.Pose_V"
+  direction: GZ_TO_ROS
+```
+The above will publish `odom --> base_link` to ROS and can be visualized using ` ros2 run rqt_tftree rqt_tftree`
 
 * Model building can be done using the [sdformat](http://sdformat.org/spec?ver=1.11&elem=model)
 * An example
