@@ -2,6 +2,45 @@
 
 Gazebo has been undergoing major revisions. The old gazebo is called gazebo classic and the newer one is called gazebo with fortress, garden and harmonic (being the latest as on 15 Mar 2024) subtags.
 
+### Model path in Gazebo sim
+* `export GZ_SIM_RESOURCE_PATH=$GZ_SIM_RESOURCE_PATH:/home/ash/gazebo_models/common_models`
+
+![image](https://github.com/user-attachments/assets/568037ae-c851-49e1-909a-f6082203368d)
+
+The `common_models` directory has 3 other folders, `grass_plane`, `home_1` and `sun_2` where each of these directories contain a `model.config` and a `model.sdf`. So this can be called in another `world.sdf` file as follows
+
+```
+<?xml version="1.0" ?>
+<sdf version="1.5">
+  <world name="default">
+    <physics name="1ms" type="ignore">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <!-- A global light source -->
+    <include>
+      <uri>model://sun_2</uri>
+    </include>
+
+    <!-- A ground plane -->
+    <include>
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+      <uri>model://grass_plane</uri>
+    </include>
+
+    <include>
+      <static>true</static>
+      <pose>-37.5 -37.5 0.01 0 0 0</pose>
+      <uri>model://home_1</uri>
+    </include>
+
+  </world>
+</sdf>
+```
+
+* `gz sim world.sdf` should bring up gazebo
 ### Gazebo odometry
 
 ```
