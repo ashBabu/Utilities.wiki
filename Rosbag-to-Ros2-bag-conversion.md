@@ -1,6 +1,6 @@
 ### Steps
 * `pip install rosbags`
-* `rosbags-convert --src /path/to/rosbag.bag --dst /path/to/ros2bag_folder` # ros2bag_folder will be created automatically
+* `rosbags-convert --src /path/to/rosbag.bag --dst /path/to/ros2bag_folder` # `ros2bag_folder` will be created automatically
 
 ```
 import os
