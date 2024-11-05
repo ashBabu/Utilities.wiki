@@ -1,3 +1,19 @@
+### Udev rules issues with Intel NUC
+* All software were installed from APT yet the following error came
+```
+ERROR [132977812047424] (librealsense-exception.h:52) Failed to open scan_element /sys/devices/pci0000:00/0000:00:14.0/usb2/2-2/2-2:1.5/0003:8086:0B5C.0001/HID-SENSOR-200076.3.auto/iio:device1/scan_elements/in_anglvel_x_en Last Error: Permission denied
+Hid device is busy!
+```
+when ran the command `ros2 launch realsense2_camera rs_launch.py enable_accel:=true enable_gyro:=true unite_imu_method:=2`. The error was because of the arguments `enable_accel:=true enable_gyro:=true unite_imu_method:=2` which enables the topic `/camera/imu`. This was solved by adding a custom `udev rule` in the Intel NUC
+* `sudo nano /etc/udev/rules.d/99-realsense-imu.rules`. Add the following two lines
+    * `SUBSYSTEM=="iio", ATTRS{idVendor}=="8086", ATTRS{idProduct}=="0B5C", MODE="0666"`
+    * `SUBSYSTEM=="iio", ATTR{name}=="accel_3d|gyro_3d", MODE="0666"`
+* `sudo udevadm control --reload-rules`
+* `sudo udevadm trigger`
+
+Then it worked.
+
+
 ### Intel realsense camera with Raspberry Pi 4b
 **ROS Noetic, [librealsense 2.50](https://github.com/IntelRealSense/librealsense/releases/tag/v2.50.0), [realsense-ros 2.3.2](https://github.com/IntelRealSense/realsense-ros/releases/tag/2.3.2)**
 
