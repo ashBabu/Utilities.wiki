@@ -1,3 +1,107 @@
+### Thread building blocks ([TBB](https://www.intel.com/content/www/us/en/docs/onetbb/cookbook/2021-6/developing-an-application-with-a-parallel.html))
+* `sudo apt install libtbb-dev`
+* Example
+```
+#include <iostream>
+#include <vector>
+#include <tbb/tbb.h>
+#include <chrono>
+
+int summarize(const std::vector<int>& vec) {
+    int sum = 0;
+    for (int i = 0; i < vec.size(); ++i) {
+    sum += vec[i];
+    }
+    return sum;
+}
+
+int summarize_tbb(const std::vector<int>& vec) 
+{
+    // Parallel summation using TBB
+    int sum = tbb::parallel_reduce(
+        tbb::blocked_range<std::size_t>{0, vec.size()}, // Range of indices to process
+        0, // Initial value for local sums
+        [&vec] (const auto& r, int init)
+        {
+            for (auto i = r.begin(); i != r.end(); ++i)
+            {
+                init += vec[i];
+            }
+            return init;
+        },
+        std::plus<int>{}
+    );
+
+    // Another way
+    /* 
+    // Parallel summation using TBB
+    tbb::parallel_reduce(
+        tbb::blocked_range<size_t>(0, N),  // Range of indices to process
+        0,  // Initial value for local sums
+        [&](const tbb::blocked_range<size_t>& range, int local_sum) -> int {
+            for (size_t i = range.begin(); i < range.end(); ++i) {
+                local_sum += numbers[i];
+            }
+            return local_sum;
+        },
+        [](int x, int y) -> int {
+            return x + y;  // Combine local sums into the final result
+        });
+    */
+
+    return sum;
+}
+
+
+int main() {
+    // Create a large vector with numbers from 1 to 1,000,000
+    const size_t N = 1'000'000;
+    std::vector<int> numbers(N);
+    for (size_t i = 0; i < N; ++i) {
+        numbers[i] = i + 1;
+    }
+
+    // Variable to store the result
+    auto start = std::chrono::steady_clock::now();
+    int sum_result = summarize(numbers);
+    auto end = std::chrono::steady_clock::now();
+    auto duration = end - start;
+    std::cout<< "The sum is "<< sum_result<< " and the time taken for normal summation is "<< duration.count() <<"\n";
+
+
+    start = std::chrono::steady_clock::now();
+    int sum_tbb = summarize_tbb(numbers);
+    end = std::chrono::steady_clock::now();
+    duration = end - start;
+    std::cout<< "The sum is "<< sum_result<< " and the time taken for tbb summation is "<< duration.count() <<"\n";
+
+    return 0;
+}
+```
+* CMakeLists.txt
+```
+cmake_minimum_required(VERSION 3.8)
+project(tbb)
+
+# find dependencies
+find_package(TBB REQUIRED)
+
+include_directories(
+    include
+)
+
+add_executable(tbb
+    tbb.cpp
+)
+
+target_link_libraries(tbb PRIVATE TBB::tbb)
+```
+* Result
+```
+The sum is 1784293664 and the time taken for normal summation is 5289687
+The sum is 1784293664 and the time taken for tbb summation is 2713345
+```
+
 ### Lambda functions
 * [Tutorial](https://www.youtube.com/watch?v=MH8mLFqj-n8&ab_channel=CodeBeauty)
 * Basic structure is `[capture_clause](params){function_definition}`
