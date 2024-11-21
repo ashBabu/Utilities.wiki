@@ -1,3 +1,41 @@
+### Lambda functions
+* [Tutorial](https://www.youtube.com/watch?v=MH8mLFqj-n8&ab_channel=CodeBeauty)
+* Basic structure is `[capture_clause](params){function_definition}`
+* Example
+```
+#include <iostream>
+#include <vector>
+#include <algorithm>
+
+int main()
+{
+    int d=7, e=5;
+    std::vector<int> v{2, 5, 8, 25, 77};
+   
+    std::for_each(v.begin(), v.end(), [](int x){std::cout<<x<<"\n"});  // just prints out all the numbers in v
+
+    std::for_each(v.begin(), v.end(), [d](int x){
+           if (x%d == 0}
+              std::cout<<x<<" is divisible by "<<d<<"\n";
+           else
+              std::cout<<x<<" is not divisible by "<<d<<"\n";
+    );  // d is accessible but cannot be changed inside the function
+
+    std::for_each(v.begin(), v.end(), [&d](int x){
+           if (x%d == 0}
+              std::cout<<x<<" is divisible by "<<d<<"\n";
+           else
+              std::cout<<x<<" is not divisible by "<<d<<"\n";
+        d = 10;
+    );  // d is accessible and can be changed inside the function
+}
+```
+* `[&d](){}` lets you change `d` inside function
+* `[&d, &e](){}` for access and change to both `d` and `e` (pass by reference)
+* `[&d, e](){}` for access and change to `d` and but cant change `e`
+* `[&](){}` for access and change to all variables inside the scope
+* `[=](){}` for access to all variables inside the scope
+
 ### Preferred
 * Prefer `\n` over `std::endl` when outputting text to the console.
 
