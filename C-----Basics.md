@@ -1,3 +1,22 @@
+### Parallel C++
+
+`std::execution::par`, works mainly for STL
+```
+#include <iostream>
+#include <execution>
+#include <vector>
+
+int main()
+{
+   std::vector<int> v{1, 22, 54, 87, 56, 98};
+   std::sort(std::execution::par, v.begin(), v.end());
+   
+   return 0;
+}
+```
+
+check out `std::async()`, `std::future`
+
 ### Thread building blocks ([TBB](https://www.intel.com/content/www/us/en/docs/onetbb/cookbook/2021-6/developing-an-application-with-a-parallel.html))
 * `sudo apt install libtbb-dev`
 * Example
