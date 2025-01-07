@@ -2,6 +2,33 @@
 
 Gazebo has been undergoing major revisions. The old gazebo is called gazebo classic and the newer one is called gazebo with fortress, garden and harmonic (being the latest as on 15 Mar 2024) subtags.
 
+### Model path when spawning Gazebo sim robot through ROS 2
+If the following is **NOT** provided in the `.launch.py` file, `robot_state_publisher` throws error
+```
+import os
+
+if "GZ_SIM_RESOURCE_PATH" in os.environ:
+        gz_sim_resource_path = os.environ["GZ_SIM_RESOURCE_PATH"]
+
+        if "SDF_PATH" in os.environ:
+            sdf_path = os.environ["SDF_PATH"]
+            os.environ["SDF_PATH"] = sdf_path + ":" + gz_sim_resource_path
+        else:
+            os.environ["SDF_PATH"] = gz_sim_resource_path
+```
+
+
+```
+[robot_state_publisher-3] Error [Utils.cc:176] Tried to use callback in sdf::findFile(), but the callback is empty.  Did you call sdf::setFindCallback()?Error [Utils.cc:176] Tried to use callback in sdf::findFile(), but the callback is empty.  Did you call sdf::setFindCallback()?[ERROR] [1736263895.620012837] [sdformat_urdf]: Unable to find uri[model://diff_drive]
+[robot_state_publisher-3] [ERROR] [1736263895.621460566] [sdformat_urdf]: Unable to find uri[model://okdo]
+[robot_state_publisher-3] [ERROR] [1736263895.621467999] [sdformat_urdf]: A model must have at least one link.
+[robot_state_publisher-3] [ERROR] [1736263895.621470236] [sdformat_urdf]: A model must have at least one link.
+[robot_state_publisher-3] [ERROR] [1736263895.621472112] [sdformat_urdf]: FrameAttachedToGraph error: scope context name[] does not match __model__ or world.
+[robot_state_publisher-3] [ERROR] [1736263895.621474878] [sdformat_urdf]: relative_to name[okdo_sensor] specified by joint with name[diff_drive_okdo_joint] does not match a nested model, link, joint, or frame name in model with name[diff_drive_with_ouster_camera].
+[robot_state_publisher-3] [ERROR] [1736263895.621477233] [sdformat_urdf]: PoseRelativeToGraph error, Vertex with name [diff_drive_with_ouster_camera::diff_drive_okdo_joint] is disconnected; it should have 1 incoming edge in MODEL relative_to graph.
+```
+
+
 ### Model path in Gazebo sim
 * `export GZ_SIM_RESOURCE_PATH=$GZ_SIM_RESOURCE_PATH:/home/ash/gazebo_models/common_models`
 
