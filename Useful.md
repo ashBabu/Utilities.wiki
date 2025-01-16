@@ -80,6 +80,10 @@ int main()
 * `sudo apt-get install texlive-lang-italian`
 * Go to [fontIn](https://www.exljbris.com/fontin.html) and download the TTF version at the bottom. Extract the zip and double click on each
   font to install it
+* `sudo apt-get install texlive-fonts-extra`
+* `sudo apt-get install texlive-latex-extra`
+* `sudo apt install texlive-luatex`
+* `sudo apt-get install texlive-lang-french`
 
 
 ### Configure broken packages
