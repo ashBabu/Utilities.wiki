@@ -1,3 +1,12 @@
+#### Cross platform build
+* This means building an image, say for arm64 device, from a x86 amd64 device
+* `docker run --rm --privileged multiarch/qemu-user-static --reset -p yes`
+* `docker buildx create --use`
+* `docker buildx inspect --bootstrap`
+
+After the above, run the following on your x86 device
+* `docker buildx build --platform linux/arm64 -t librealsense-arm .`
+
 #### Tag a <none> tagged one
 * `docker tag [IMAGE_ID] [REPOSITORY]:[TAG]`
 
