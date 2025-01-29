@@ -5,6 +5,7 @@
 * `git push v1.0.01  # to push the specific tag
 
 ### Add submodule
+* `cd` to the directory
 * `git submodule add -b branch_name https:....url/of/the/repo`
 
 ### Not able to clone repos
