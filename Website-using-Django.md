@@ -28,6 +28,10 @@ You are able to start Django server at http://127.0.0.1:8000/
 
 `python manage.py createsuperuser` and follow the instructions and go to `http://127.0.0.1:8000/admin/`
 
+The `startapp` command above creates a folder with contents that has `views.py`. This is the one where it receives requests from client and forwards a repsonse.
+
+* `settings.py-->TEMPLATES--> DIRS:[os.path.join(BASE_DIR, 'home/templates')]`
+
 * Notes
 
 ``` <div class="container "> </div> ``` centre aligns
