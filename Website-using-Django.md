@@ -23,8 +23,10 @@ You are able to start Django server at http://127.0.0.1:8000/
 ``` python manage.py startapp webappName (myContents) ```
 
 * Create superuser
+
 `python manage.py migrate`
-``` python manage.py createsuperuser ``` and follow the instructions
+
+`python manage.py createsuperuser` and follow the instructions and go to `http://127.0.0.1:8000/admin/`
 
 * Notes
 
