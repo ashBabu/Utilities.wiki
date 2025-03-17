@@ -1,3 +1,8 @@
+### ROS2 bags to ROS1
+First record ros2 bag in sqlite format. The current default format for recording ros2 bag is mcap
+* `ros2 bag record --storage sqlite3 -o ros2-rs-okdo1 -a`
+* `rosbags-convert --src ros2-rs-okdo1 --dst ros2-rs-okdo1/ros1bag.bag`
+
 ### Play ros1 bag in ros2
 * [link1](https://gitlab.com/ternaris/rosbags), [link2](https://ternaris.gitlab.io/rosbags/topics/convert.html#usage)
 * `pip install rosbags`
