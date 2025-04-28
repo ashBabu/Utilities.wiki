@@ -114,3 +114,4 @@ In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_dep
 * `ls -l /dev | grep USB` just check if USB is detected inside docker
 * `sudo usermod -aG dialout $USER`
 * `sudo chmod 666 /dev/ttyUSB0`
+Running docker with `--device=/dev/ttyUSB0:/dev/ttyUSB0` will remove the error "Unable to open port"
