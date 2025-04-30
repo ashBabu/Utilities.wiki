@@ -12,7 +12,14 @@ After the above, run the following on your x86 device
 
 #### Deployment
 * If creating a Dockerfile, use `CMD` to run the commands, for example, [ros2 launch](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L58)
-* Then build the image or pull it from container registry and run `/usr/bin/docker run -dit --restart unless-stopped  --name hai-slam-container --net=host -v /home/$USER/Documents:/home/headlightai/save_directory ghcr.io/headlightai/slam-ros2-deploy:latest`
+* Then build the image or pull it from container registry and run
+
+
+    > /usr/bin/docker run -dit --rm --privileged --device-cgroup-rule='c 81:* rmw' --device-cgroup-rule='c 189:* rmw' -v /dev/:/dev/ 
+    --ipc=host --pid=host --net=host --restart unless-stopped  --name hai-slam-container -v 
+    /home/$USER/Downloads/saved_data:/root/saved_data/:rw ghcr.io/headlightai/slam-ros2-deploy:latest.
+
+
 * It will be running even after a system reboot
 * To stop it run `docker stop hai-slam-container`
 
