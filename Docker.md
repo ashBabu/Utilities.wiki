@@ -1,3 +1,21 @@
+### Add udev rules on host to avoid permission issues for USB devices
+* Plug in the USB device
+* Run `lsusb` which would show `Bus 001 Device 005: ID 10c4:ea60 Silicon Labs CP210x UART Bridge`
+* In the above `10c4 --> idVendor` and `ea60 --> idProduct` 
+* Or use `udevadm info --name=/dev/ttyUSB0 --attribute-walk`. Example output would look like
+```
+ looking at device '/devices/.../ttyUSB0':
+    KERNEL=="ttyUSB0"
+    ATTRS{idVendor}=="10c4"
+    ATTRS{idProduct}=="ea60"
+```
+* `sudo nano /etc/udev/rules.d/99-usb-lidar.rules` and add the following  `SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE="0666", SYMLINK+="lidar"`
+* `sudo udevadm control --reload-rules && sudo udevadm trigger`
+* `ls -l /dev/lidar` and it should show `lrwxrwxrwx 1 root root 7 Month xx hr:min /dev/lidar -> ttyUSB0`
+* Run the docker with `-v /dev/lidar:/dev/lidar`
+
+
+
 #### Cross platform build
 * This means building an image, say for arm64 device, from a x86 amd64 device
 * `docker run --rm --privileged multiarch/qemu-user-static --reset -p yes`
@@ -21,6 +39,7 @@ After the above, run the following on your x86 device
     /home/$USER/Downloads/saved_data:/root/saved_data/:rw ghcr.io/headlightai/slam-ros2-deploy:latest.
 
 
+* The `device-cgroup-rules` are specifically for realsense cameras. Without `--privileged`, realsense imu topics are not visible inside  docker
 * It will be running even after a system reboot
 * To stop it run `docker stop hai-slam-container`
 
