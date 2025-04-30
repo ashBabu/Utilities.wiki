@@ -12,7 +12,8 @@
 * `sudo nano /etc/udev/rules.d/99-usb-lidar.rules` and add the following  `SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE="0666", SYMLINK+="lidar"`
 * `sudo udevadm control --reload-rules && sudo udevadm trigger`
 * `ls -l /dev/lidar` and it should show `lrwxrwxrwx 1 root root 7 Month xx hr:min /dev/lidar -> ttyUSB0`
-* Run the docker with `-v /dev/lidar:/dev/lidar`
+* Run the docker with `-v /dev/lidar:/dev/lidar` 
+* The above method is more robust but for testing, you could run the docker with `--device=/dev/ttyUSB0:/dev/ttyUSB0 `
 
 
 
