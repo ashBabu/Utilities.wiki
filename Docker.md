@@ -15,6 +15,7 @@ After the above, run the following on your x86 device
 * Then build the image or pull it from container registry and run
 
 
+
     > /usr/bin/docker run -dit --rm --privileged --device-cgroup-rule='c 81:* rmw' --device-cgroup-rule='c 189:* rmw' -v /dev/:/dev/ 
     --ipc=host --pid=host --net=host --restart unless-stopped  --name hai-slam-container -v 
     /home/$USER/Downloads/saved_data:/root/saved_data/:rw ghcr.io/headlightai/slam-ros2-deploy:latest.
