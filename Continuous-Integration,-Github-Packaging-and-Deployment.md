@@ -110,7 +110,7 @@ In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_dep
 * `docker pull ghcr.io/headlightai/slam-ros2-deploy:latest`
 * `/usr/bin/docker run -dit  --restart unless-stopped  --name hai-slam-container --net=host -v /home/$USER/Documents:/home/headlightai/saved_pcds/ ghcr.io/headlightai/slam-ros2-deploy:latest`
 
-### Getting USB devices to be detected on Dockerhttps://github.com/ashBabu/Utilities/wiki/Docker#add-udev-rules-on-host-to-avoid-permission-issues-for-usb-devices
+### Getting USB devices to be detected on Docker
 * `ls -l /dev | grep USB` just check if USB is detected inside docker
 * `sudo usermod -aG dialout $USER`
 * `sudo chmod 666 /dev/ttyUSB0`
