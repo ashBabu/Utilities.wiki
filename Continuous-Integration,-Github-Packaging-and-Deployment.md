@@ -91,18 +91,16 @@ In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_dep
 * Make sure that the [above steps in Method 2](https://github.com/ashBabu/Utilities/wiki/Continuous-Integration,-Github-Packaging-and-Deployment#method-2-clone-a-private-repo) are followed that it clones the most updated version of the code inside docker. 
 * Another important file is the [docker_startup.sh](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/docker_startup.sh)
     1. Here, the idea is to start a `ros2 launch` in the docker terminal only when the lidar is switched on. This is ensured by pinging the lidar's static IP.
-    2. Then in the `$HOME` directory in docker, two other directories are created, one with name `saved_pcds` and the other one with the current date. This on today will be `/home/headlightai/saved_pcds/20240925/`.
-* Then on the host, run
+   2. Use [auto_deploy.sh](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/auto_deploy.sh) and run it on the host for deployment. This changes permission of the host saved_data directory so that the container can write to it. Some of the argument are
 
-    `/usr/bin/docker run -dit  --restart unless-stopped  --name hai-slam-container --net=host -v /home/$USER/Documents:/home/headlightai/saved_pcds/ ghcr.io/headlightai/slam-ros2-deploy:latest`
-
-    * will run in detached mode
+    * `-d` will run in detached mode
     * `--restart unless-stopped` ensures that the `docker run` is automatically started even after a reboot of host.
     * `--net=host` ensures that the lidar ip is detected inside the docker same as host
-    * `-v /home/$USER/Documents:/home/headlightai/saved_pcds/`, Here `headlightai` is the username created in the [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L23) by the [action](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L74). In this particular case, the host's Documents folder will have files saved by the docker container
+    * `-v /home/$USER/Downloads/saved_data:/home/headlightai/saved_data/`, Here `headlightai` is the username created in the [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L11) by the [action](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L67). In this particular case, the host's Downloads folder will have files saved by the docker container
+    * If USB devices are to be passed on to the container from host, then create [udev](https://github.com/ashBabu/Utilities/wiki/Docker#add-udev-rules-on-host-to-avoid-permission-issues-for-usb-devices)
     
-* To stop the docker container, run `docker stop hai-slam-container`
-* To get logs from the container, run `docker logs hai-slam-container`
+* To stop the docker container, run `docker stop container_name`
+* To get logs from the container, run `docker logs container_name`
 
 ### To update the docker container
 * `docker stop hai-slam-container`
