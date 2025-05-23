@@ -97,7 +97,7 @@ In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_dep
     * `--restart unless-stopped` ensures that the `docker run` is automatically started even after a reboot of host.
     * `--net=host` ensures that the lidar ip is detected inside the docker same as host
     * `-v /home/$USER/Downloads/saved_data:/home/headlightai/saved_data/`, Here `headlightai` is the username created in the [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/Dockerfile#L11) by the [action](https://github.com/ashBabu/Utilities/blob/master/docker_deployment/deply_to_ghcr_ros2.yml#L67). In this particular case, the host's Downloads folder will have files saved by the docker container
-    * If USB devices are to be passed on to the container from host, then create [udev](https://github.com/ashBabu/Utilities/wiki/Docker#add-udev-rules-on-host-to-avoid-permission-issues-for-usb-devices)
+    * If USB devices are to be passed on to the container from host, then create [udev](https://github.com/ashBabu/Utilities/wiki/UDev-for-persistent-symlink#add-udev-rules-on-host-to-avoid-permission-issues-for-usb-devices)
     
 * To stop the docker container, run `docker stop container_name`
 * To get logs from the container, run `docker logs container_name`
@@ -112,4 +112,4 @@ In this [Dockerfile](https://github.com/ashBabu/Utilities/blob/master/docker_dep
 * `ls -l /dev | grep USB` just check if USB is detected inside docker
 * `sudo usermod -aG dialout $USER`
 * `sudo chmod 666 /dev/ttyUSB0`
-Running docker with `--device=/dev/ttyUSB0:/dev/ttyUSB0` will remove the error "Unable to open port". To permanently add `udev` rules, follow [Add Udev](https://github.com/ashBabu/Utilities/wiki/Docker#add-udev-rules-on-host-to-avoid-permission-issues-for-usb-devices)
+Running docker with `--device=/dev/ttyUSB0:/dev/ttyUSB0` will remove the error "Unable to open port". To permanently add `udev` rules, follow [Add Udev](https://github.com/ashBabu/Utilities/wiki/UDev-for-persistent-symlink#add-udev-rules-on-host-to-avoid-permission-issues-for-usb-devices)
