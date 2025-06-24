@@ -38,11 +38,12 @@ Format Video Capture:
 From the above, we know that `/dev/video4` is the color stream from realsense camera
 
 * Get the unique device path (ID_PATH) for the video device:
-* `udevadm info --name=/dev/video4 | grep ID_PATH`
+* `udevadm info --name=/dev/video4 | grep ID_PATH` or `udevadm info -q property -n /dev/video4`
 ```
 Example output:
 E: ID_PATH=pci-0000:00:0d.0-usb-0:1.2:1.4
 ```
+* Sometimes ID_PATH may not be enough to uniquely identify the device. Then other fields needs to be added in the udev rule
 * Create a udev rule for the RGB stream symlink:
 * `sudo nano /etc/udev/rules.d/99-realsense-rgb.rules`
 * Add the following line (replace with your ID_PATH):
