@@ -1,3 +1,8 @@
+### Mount a disk
+* Identify the label of the disk like `sda`, `sdc`
+* Create a folder.  `mkdir ~/disk_mount`
+* `sudo mount /dev/sda ~/disk_mount`
+
 ### Reset user password on Ubuntu
 * [here](https://askubuntu.com/questions/24006/how-do-i-reset-a-lost-administrative-password)
 
