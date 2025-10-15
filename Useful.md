@@ -1,3 +1,18 @@
+### Mobile phone not playing screen-recorded using wf-recorder
+* wf-recorder outputs an .mp4 whose properties can be found using
+* `ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,profile,width,height,level,pix_fmt,r_frame_rate -of default=noprint_wrappers=1 input.mp4`. This produces, 
+```
+codec_name=h264
+profile=High 4:4:4 Predictive
+width=1920
+height=1080
+pix_fmt=yuvj444p
+level=62
+r_frame_rate=60000/1001
+```
+* The problem is the `profile=High 4:4:4 Predictive` and mobile video players in whatsapp can’t handle 4:4:4 or that high profile/level. The fix is to transcode the video to a mobile-friendly H.264 profile and convert chroma to 4:2:0 (yuv420p). This can be done using
+* `ffmpeg -i data_transfer.mp4 -c:v libx264 -profile:v main -level 4.2 -pix_fmt yuv420p -preset medium -crf 20 -c:a aac -b:a 96k -ar 44100 -ac 2 -movflags +faststart output_mobile_1080p60.mp4`
+
 ### Mount a disk
 * Identify the label of the disk like `sda`, `sdc`
 * Create a folder.  `mkdir ~/disk_mount`
