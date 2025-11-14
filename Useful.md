@@ -1,3 +1,15 @@
+### Increasing libreoffice calc num points [here](https://www.youtube.com/watch?v=7DqIXcL4ep4)
+By default, it can read upto 1 million points
+* Go to Tools > Options.
+* In the Options window, expand LibreOffice and click Advanced.
+* Check the box for `Enable experimental features (may be unstable)` and click OK. You will be prompted to restart LibreOffice.
+* After restarting, go back to Tools > Options.
+* Expand `LibreOffice Calc` and click `Defaults`.
+* Check the box for `Enable very large spreadsheets (16m rows, 16384 cols)`.
+* Click OK, close any open documents, and open a new spreadsheet for the setting to take effect.
+
+
+
 ### Mobile phone not playing screen-recorded using wf-recorder
 * wf-recorder outputs an .mp4 whose properties can be found using
 * `ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,profile,width,height,level,pix_fmt,r_frame_rate -of default=noprint_wrappers=1 input.mp4`. This produces, 
