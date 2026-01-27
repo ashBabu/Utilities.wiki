@@ -1,3 +1,6 @@
+### Add specific changes from one branch to the other
+* `git restore --source source_branch_name path/to/file1 path/to/file2`
+
 ### Adding tags
 * `git tag -a v1.0.0 -m "Working version of Ouster lidar and realsense-rtabmap slam`
 * `git tag` # to view the tags
