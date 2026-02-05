@@ -183,6 +183,7 @@ For Ubuntu Bionic Beaver (18.04):
 * ` sudo chmod 600 /swapfile `
 * ` sudo mkswap /swapfile `
 * ` sudo swapon /swapfile `   or reboot
+* ` sudo swapon --show`  # to see the change
 
 
 ### Python/python3 command not found
