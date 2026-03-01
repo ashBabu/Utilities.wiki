@@ -656,6 +656,7 @@ to close type 'exit' or press ctrl+D
 
 ### To convert one video format to other
 ``` ffmpeg -i input.wmv -s size output.mp4  ```
+`ffmpeg -i input.webm -vf "pad=ceil(iw/2)*2:ceil(ih/2)*2"`  # speifically for webm for odd height and width
 ``` ffmpeg -i fwd_kin.mp4 -qscale 0 -vf scale=-1:760 fwd_kin.wmv ``` # to preserve quality
 
 ### To reduce video size
