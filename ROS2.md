@@ -1,5 +1,5 @@
 ### Use one ros2 pkg in another ros2 pkg
-Let say the packages are `pkg_A` and `pkg_B` and we want to use `pkg_B` in `pkg_A`. The project structure of `pkg_B` is
+Let say the packages are `pkg_A` and `utils` and we want to use `pkg_B` in `pkg_A`. The project structure of `pkg_B` is
 ```
 utils/
 ├── include/
@@ -64,25 +64,7 @@ install(                                                          <--------!
   LIBRARY DESTINATION lib/${PROJECT_NAME}
   ARCHIVE DESTINATION lib/${PROJECT_NAME}
 )
-#########
-add_executable(rosbag_to_video 
-  src/utils/video_from_rosbag.cpp
-)
-ament_target_dependencies(rosbag_to_video
-  cv_bridge
-  OpenCV
-)
-target_link_libraries(rosbag_to_video
-  ros2bag_reader
-  yaml-cpp::yaml-cpp
-  ${OpenCV_LIBS}
-)
 
-install(TARGETS
-  rosbag_to_video 
-  DESTINATION lib/${PROJECT_NAME}
-)
-###############
 install(DIRECTORY
   config
   DESTINATION share/${PROJECT_NAME}/
