@@ -5,3 +5,6 @@
 #### Running
 * Then `cd` to the root folder containing `.github/` which contains the workflow file.
 * Run `/bin/act -s GITHUB_TOKEN=YOUR_PERSONAL_ACCESS_TOKEN -W /path/to/the/workflow.yml`
+
+### VS Code extension
+[Github actions locally](https://marketplace.visualstudio.com/items?itemName=SanjulaGanepola.github-local-actions)
