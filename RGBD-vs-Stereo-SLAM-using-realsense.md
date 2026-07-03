@@ -140,3 +140,5 @@ include_rs_cam = IncludeLaunchDescription(
 The color is enabled for stereo mode because the Rtabmap slam can still use the color and depth images to come up with a colorised pointcloud from the stereo odometry.
 
 When IR emitter is ON, a distinct dot pattern is projected by the camera. Since this projector is attached to the camera, every consecutive frames will have this pattern on it making the camera feel that it is not moving.
+
+A few launch files can be seen [here](https://github.com/ashBabu/Utilities/tree/master/rtabmap/launch)
