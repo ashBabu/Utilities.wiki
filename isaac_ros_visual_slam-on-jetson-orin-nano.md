@@ -397,10 +397,19 @@ def generate_launch_description() -> LaunchDescription:
     return LaunchDescription(actions)
 ```
 
-* `cd ${ISAAC_ROS_WS} && colcon build --symlink-install`. This should just build the `realsense_splitter` package
+* `cd ${ISAAC_ROS_WS}`
+* `./src/isaac_ros_common/scripts/run_dev.sh`
+* The following packages need to be build inside the docker
+    * `isaac_ros_launch_utils`  # from isaac_ros_common
+    * `isaac_ros_test_cmake`    # from isaac_ros_common
+    * `nvblox_examples_bringup`
+    * `realsense_splitter`
+    * `nvblox_ros_python_utils`
+    * `realsense-ros`  # 4.56.4
+* Inside the docker, `colcon build --symlink-install`. This should just build the `realsense_splitter` package
 * `ros2 launch realsense_splitter realsense_example.launch.py mode:=static`. This should bring up RViz and can see the colored meshes
 
-
+**Note:** May be required to install `ros-humble-isaac-ros-nvblox` again
 
 ### Trouble shooting
 * Topic remapping may be required. For some reason, the isaac vslam expects /camera/... topics and not the /camera/camera/
