@@ -1,3 +1,6 @@
+## For Ubuntu 22.04 and before the release of Ubuntu 24.04 for jetson.
+For Ubuntu 24.04 refer [here](https://github.com/ashBabu/Utilities/wiki/Isaac-ros-visual-slam-for-both-Jetson-and-x86-%E2%80%90-Ubuntu-24.04)
+
 ### How to setup isaac_ros_visual_slam on Nvidia Jetson Orin Nano
 
 At the time of writing this (15 May 2026), Orin Nano has only Ubuntu 22..04 (ROS2 Humble) as its operating system although many others (and even the official support) is only for Ubuntu 24.04 and ROS2 Jazzy. 
