@@ -35,7 +35,7 @@ docker:
     use_cached_build_image: false
 ```
 
-Additional config (for example, a user specified docker build) can be initiated by adding an image key (for example `user`) and providing a `Dockerfile.user` either inside the `docker` directory inside `/etc/isaac-ros-cli/docker/` or 
+Additional config (for example, a [user specified docker build](https://nvidia-isaac-ros.github.io/concepts/dev_env/index.html#creating-a-custom-dockerfile)) can be initiated by adding an image key (for example `user`) and providing a `Dockerfile.user` either inside the `docker` directory inside `/etc/isaac-ros-cli/docker/` or 
 ```
 sudo nano /etc/isaac-ros-cli/.isaac_ros_common-config
 
@@ -48,15 +48,16 @@ Add a file named `Dockerfile.user` inside `/home/ash/workspaces/isaac_ros-dev/`
 ARG BASE_IMAGE
 FROM ${BASE_IMAGE}
 
-# Switch to root to install packages safely
-USER root
+ARG DEBIAN_FRONTEND=noninteractive
+ENV ROS_DISTRO=jazzy
+ENV ROS_ROOT=/opt/ros/${ROS_DISTRO}
 
-# Install VPI 4 for Visual SLAM acceleration on x86_64
-RUN apt-get update && apt-get install -y software-properties-common && \
-    add-apt-repository -y 'deb https://repo.download.nvidia.com/jetson/x86_64/noble r38.2 main' && \
-    apt-get update && \
-    apt-get install -y libnvvpi4 vpi4-dev && \
-    rm -rf /var/lib/apt/lists/*
+# Install prebuilt packages
+RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
+    apt-get update \
+    && apt-get install -y \
+        ros-jazzy-my-package \
+        ros-jazzy-another-package
 ```
 
 Also, append the `/etc/isaac-ros-cli/config.yaml` or create a new one at `~/config/isaac-ros-cli/config.yaml` with the added image key
