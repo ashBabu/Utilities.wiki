@@ -1,3 +1,12 @@
+### Browser/GUI not opening in Jetson [Full explanation](https://forums.developer.nvidia.com/t/chromium-other-browsers-not-working-after-flashing-or-updating-heres-why-and-quick-fix/338891)
+```
+snap download snapd --revision=24724
+sudo snap ack snapd_24724.assert
+sudo snap install snapd_24724.snap
+sudo sudo snap refresh --hold snapd
+```
+
+
 ### Increasing libreoffice calc num points [here](https://www.youtube.com/watch?v=7DqIXcL4ep4)
 By default, it can read upto 1 million points
 * Go to Tools > Options.
