@@ -16,6 +16,7 @@ After running this command it asks to login to Nvidia and after logging in and s
 The docker would have downloaded into the docker. To use the host system for flashing, copy the required contents from the docker to the host
 * `docker cp <container_name>:/home/nvidia/nvidia_sdk/JetPack_6.2.1_Linux_JETSON_ORIN_NANO_TARGETS ~/nvidia/nvidia_sdk/`
 
+On Host
 ```
 cd ~/nvidia/nvidia_sdk/JetPack_6.2.1_Linux_JETSON_ORIN_NANO_TARGETS/Linux_for_Tegra
 sudo ./apply_binaries.sh
