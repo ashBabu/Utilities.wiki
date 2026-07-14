@@ -1,4 +1,4 @@
-## For Ubuntu 22.04 and before the release of Ubuntu 24.04 for jetson.
+## For Ubuntu 22.04 and before the release of Ubuntu 24.04 for jetson. [Documentation](https://nvidia-isaac-ros.github.io/v/release-3.2/repositories_and_packages/isaac_ros_visual_slam/isaac_ros_visual_slam/index.html)
 For Ubuntu 24.04 refer [here](https://github.com/ashBabu/Utilities/wiki/Isaac-ros-visual-slam-for-both-Jetson-and-x86-%E2%80%90-Ubuntu-24.04)
 
 ### How to setup isaac_ros_visual_slam on Nvidia Jetson Orin Nano
@@ -6,6 +6,8 @@ For Ubuntu 24.04 refer [here](https://github.com/ashBabu/Utilities/wiki/Isaac-ro
 At the time of writing this (15 May 2026), Orin Nano has only Ubuntu 22..04 (ROS2 Humble) as its operating system although many others (and even the official support) is only for Ubuntu 24.04 and ROS2 Jazzy. 
 
 * `mkdir -p ~/workspaces/isaac_ros-dev/src`
+* `sudo apt-get install git-lfs`  # [setup dev env](git lfs install --skip-repo)
+* `git lfs install --skip-repo`  ## very important otherwise the `run_dev.sh` wont run
 * `echo "export ISAAC_ROS_WS=~/workspaces/isaac_ros-dev/" >> ~/.bashrc`
 * `cd ${ISAAC_ROS_WS}/src`
 * `git clone -b release-3.2 https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common.git`
