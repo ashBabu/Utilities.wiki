@@ -1,5 +1,9 @@
 My host computer was having Ubuntu 24.04. The SDK Manager installed on my host can only be used to install Ubuntu 24.04 on the jetson. Jetson Orin nano is supported using Jetpack 7.2 which requires the Orin firmware to be updated to R39.x. However, the `isaac_ros_visual_slam` cannot work with that for some unknown reason. So I needed to downgrade the Orin firmware to R36.x. This can be done using a dockerized version of the sdk manager on the Ubuntu 24.04 host. 
 
+The reason to use sdk manager is that it automatically takes care of installing CUDA and other nvidia libraries with the correct version required. 
+
+Jetpack 6.x can be also installed by normally flashing the micro-SD card
+
 ### Put Orin on recovery mode. 
 * Switch off the power
 * Short pins FRC REC and GND (3rd and 4th pin) under the Orin. 
