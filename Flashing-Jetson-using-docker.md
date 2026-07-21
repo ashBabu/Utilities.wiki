@@ -17,7 +17,7 @@ Jetpack 6.x can be also installed by normally flashing the micro-SD card
 `
 After running this command it asks to login to Nvidia and after logging in and selecting a few options, it will start to download the required jetpack (6.2.1) that has the R36.x version of the firmware. However after finishing the download and on trying to flash on the jetson, it gets stuck at 99% and wont proceed further. So **DONT do the flashing step** (The docker sdkmanager will ask for flash or not. Only do till the downloading step).
 
-The docker would have downloaded into the docker. To use the host system for flashing, copy the required contents from the docker to the host
+The docker would have downloaded into the container itself. To use the host system for flashing, copy the required contents from the docker to the host
 * `docker cp <container_name>:/home/nvidia/nvidia_sdk/JetPack_6.2.1_Linux_JETSON_ORIN_NANO_TARGETS ~/nvidia/nvidia_sdk/`
 
 On Host
