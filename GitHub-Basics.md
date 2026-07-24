@@ -6,6 +6,7 @@
 * `git tag` # to view the tags
 * `git push --tags` # to push all the tags
 * `git push v1.0.01  # to push the specific tag
+* `git tag -d tag_name` # to delete the tag
 
 ### Add submodule
 * `cd` to the directory
