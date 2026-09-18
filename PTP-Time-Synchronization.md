@@ -26,7 +26,9 @@ Verification: Run `systemctl status systemd-timesyncd` on the Pi and verify the 
 
 ### Synchronize Network Clocks via ptp4l
 
-Designate the Intel NUC as the Grandmaster (Master) and the Raspberry Pi as the Follower (Slave).Intel NUC (Master):
+Designate the Intel NUC as the Grandmaster (Master) and the Raspberry Pi as the Follower (Slave).
+
+Intel NUC (Master):
 
 `sudo ptp4l -i eth0 -m -H`
 
