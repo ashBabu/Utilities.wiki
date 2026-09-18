@@ -1,5 +1,7 @@
 Precision Time Protocol (PTP / IEEE 1588) synchronizes system clocks between an Intel NUC and a Raspberry Pi down to sub-microsecond precision. Because ROS 2 records bag messages using the local operating system clock (CLOCK_REALTIME), synchronizing CLOCK_REALTIME across both devices ensures recorded ROS 2 bag timestamps align.  
 
+* Connect the NUC and Raspberry Pi using an ethernet cable
+
 ### Check Network Interface Capabilities:
 Hardware vs. Software Mode
 
