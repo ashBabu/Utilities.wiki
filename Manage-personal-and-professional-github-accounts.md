@@ -12,13 +12,34 @@
 * Copy the contents
 * `Github --> Settings --> SSH & GPG Keys --> New SSH Key`
 
+### [Creating GPG Keys for verified commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/generating-a-new-gpg-key#generating-a-gpg-key)
+
+**Note:** Create one for personal and one for professional
+
+* `gpg --full-generate-key`
+* ENTER three times to accept the default
+* Enter user credentials. 
+* `gpg --list-secret-keys --keyid-format=long`
+```
+home/ash/.gnupg/pubring.kbx
+----------------------------
+sec   ed25519/4D07CFD11ED9D 2026-10-08 [SC]
+      6C2C4CA9FEDE01785F63E5734D07CFD11F8FED9D
+uid                 [ultimate] ash (headlight email for verified commits) <ash.abu@heaht.ai>
+ssb   cv25519/083FB611FA0FD171 2026-10-08 [E]
+```
+* `gpg --armor --export 4D07CFD11ED9D`
+* `Github --> Settings --> SSH & GPG Keys --> New GPG Key`
+
+
+
 ### Making `.gitconfigs`
 * Create appropriate folders. For example `mkdir -p ~/Ash/repo/personal ~/Ash/repo/headlight`
 * `nano ~/.gitconfig`
 ```
 [user]
-    name = ashbabu
-    email = shyamashi@gmail.com
+    name = ashabu
+    email = shyashi@gmail.com
 
 [includeIf "gitdir:~/Ash/repo/headlight/"]
     path = ~/.gitconfig-headlight
@@ -29,14 +50,26 @@
 * `nano ~/.gitconfig-headlight`
 ```
 [user]
-    email = ash.babu@headlight.ai
+    email = ash.abu@headlight.ai
+    signingkey = 4D07CFD11F8FED9D
+[commit]
+    gpgsign = true
+[tag]
+    gpgsign = true
 [core]
     sshCommand = ssh -i ~/.ssh/id_ed25519_hai -o IdentitiesOnly=yes
 ```
+
 * `nano ~/.gitconfig-personal`
 ```
 [user]
-    email = shyamashi@gmail.com
+    email = shym@gmail.com
+    signingkey = 5DRt07CFDFED9D
+[commit]
+    gpgsign = true
+[tag]
+    gpgsign = true
 [core]
     sshCommand = ssh -i ~/.ssh/id_ed25519_personal -o IdentitiesOnly=yes
 ```
+
