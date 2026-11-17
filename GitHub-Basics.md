@@ -12,6 +12,16 @@
 * `cd` to the directory
 * `git submodule add -b branch_name https:....url/of/the/repo`
 
+### Fully remove git submodule
+Here the repo name is `tm-imu` that needs to be removed from the path `ros2_ws/src`
+
+* `git submodule deinit -f ros2_ws/src/tm-imu 2>/dev/null`
+* `git rm -f ros2_ws/src/tm-imu 2>/dev/null`
+* `rm -rf ros2_ws/src/tm-imu`
+* `rm -rf .git/modules/ros2_ws/src/tm-imu`
+* `git config --remove-section submodule.ros2_ws/src/tm-imu 2>/dev/null`
+
+
 ### Not able to clone repos
 [solution](https://stackoverflow.com/questions/15589682/ssh-connect-to-host-github-com-port-22-connection-timed-out)
 
